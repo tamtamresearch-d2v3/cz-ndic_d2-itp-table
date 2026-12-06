@@ -7,6 +7,7 @@
          lang="cs"
          modelBaseVersion="3" profileName="cz-ndic_d2-itp-table" profileVersion="2.1"
          xsi:type="prk:ParkingTablePublication">
+	<!-- tag::header[] -->
 	<com:feedDescription>
 		<com:values>
 			<com:value lang="cs">x-source:cz-ndic_d2-itp-table-v2.1</com:value>
@@ -22,6 +23,8 @@
 		<com:confidentiality>noRestriction</com:confidentiality>
 		<com:informationStatus>real</com:informationStatus>
 	</prk:headerInformation>
+	<!-- tag::table-head[] -->
+	<!-- end::header[] -->
 	<prk:parkingTable id="CzechParkingTableRSD"
 	                  version="2606">
 		<prk:name>
@@ -35,6 +38,8 @@
 			<com:country>cz</com:country>
 			<com:nationalIdentifier>CEDA</com:nationalIdentifier>
 		</prk:informationManager>
+		<!-- tag::place-head[] -->
+	<!-- end::table-head[] -->
 		<prk:hierarchyElementGeneral id="restArea-10001"
 		                             version="1"
 		                             xsi:type="prk:Place">
@@ -82,6 +87,8 @@
 					</fac:contactInformation>
 				</fac:organisationUnit>
 			</fac:operator>
+			<!-- tag::poi[] -->
+		<!-- end::place-head[] -->
 			<fac:supplementalFacility id="poi-60104833"
 			                          version="1"
 			                          xsi:type="fac:SupplementalServiceFacility">
@@ -105,6 +112,8 @@
 				<fac:availability>available</fac:availability>
 				<fac:serviceFacilityType>petrolStation</fac:serviceFacilityType>
 			</fac:supplementalFacility>
+			<!-- tag::poi-equip[] -->
+			<!-- end::poi[] -->
 			<fac:supplementalFacility id="poi-60104833-0"
 			                          version="1"
 			                          xsi:type="fac:SupplementalEquipment">
@@ -116,6 +125,7 @@
 				<fac:availability>available</fac:availability>
 				<fac:equipmentType>tollTerminal</fac:equipmentType>
 			</fac:supplementalFacility>
+			<!-- end::poi-equip[] -->
 			<fac:supplementalFacility id="poi-60104833-1"
 			                          version="1"
 			                          xsi:type="fac:SupplementalEquipment">
@@ -193,6 +203,7 @@
 				<fac:availability>available</fac:availability>
 				<fac:equipmentType>shower</fac:equipmentType>
 			</fac:supplementalFacility>
+			<!-- tag::equip[] -->
 			<fac:supplementalFacility id="restArea-10001-equip-0"
 			                          version="1"
 			                          xsi:type="fac:SupplementalEquipment">
@@ -205,6 +216,7 @@
 				<fac:availability>available</fac:availability>
 				<fac:equipmentType>refuseBin</fac:equipmentType>
 			</fac:supplementalFacility>
+			<!-- end::equip[] -->
 			<fac:supplementalFacility id="restArea-10001-equip-1"
 			                          version="1"
 			                          xsi:type="fac:SupplementalEquipment">
@@ -277,6 +289,7 @@
 				<fac:availability>available</fac:availability>
 				<fac:equipmentType>toilet</fac:equipmentType>
 			</fac:supplementalFacility>
+			<!-- tag::place-tail[] -->
 			<prk:layer>0</prk:layer>
 			<prk:type>place</prk:type>
 			<prk:commonComponents>
@@ -289,6 +302,8 @@
 				</prk:operatingPattern>
 			</prk:commonComponents>
 		</prk:hierarchyElementGeneral>
+		<!-- tag::access[] -->
+			<!-- end::place-tail[] -->
 		<prk:hierarchyElementGeneral id="restArea-10001-access-0"
 		                             version="1"
 		                             xsi:type="prk:VehicularAccess">
@@ -316,6 +331,8 @@
 			              version="1"/>
 			<prk:accessType>entryOnly</prk:accessType>
 		</prk:hierarchyElementGeneral>
+		<!-- tag::statistical[] -->
+		<!-- end::access[] -->
 		<prk:hierarchyElementGeneral id="restArea-10001-statisticalGroup"
 		                             version="1"
 		                             xsi:type="prk:SubplaceElement">
@@ -326,6 +343,7 @@
 			              version="1"/>
 			<prk:subplaceType>statisticsOnly</prk:subplaceType>
 		</prk:hierarchyElementGeneral>
+		<!-- end::statistical[] -->
 		<prk:hierarchyElementGeneral id="restArea-10001-statisticalGroup-car"
 		                             version="1"
 		                             xsi:type="prk:SpecificArea">
@@ -342,6 +360,7 @@
 				<prk:spacesTotal>0</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
+		<!-- tag::logical[] -->
 		<prk:hierarchyElementGeneral id="restArea-10001-statisticalGroup-lorry"
 		                             version="1"
 		                             xsi:type="prk:SpecificArea">
@@ -358,6 +377,7 @@
 				<prk:spacesTotal>0</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
+		<!-- end::logical[] -->
 		<prk:hierarchyElementGeneral id="restArea-10001-statisticalGroup-bus"
 		                             version="1"
 		                             xsi:type="prk:SpecificArea">
@@ -438,6 +458,7 @@
 				<prk:spacesTotal>0</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
+		<!-- tag::parking[] -->
 		<prk:hierarchyElementGeneral id="parking-100107"
 		                             version="1"
 		                             xsi:type="prk:SubplaceElement">
@@ -472,6 +493,8 @@
 				</prk:operatingPattern>
 			</prk:commonComponents>
 		</prk:hierarchyElementGeneral>
+		<!-- tag::physical[] -->
+		<!-- end::parking[] -->
 		<prk:hierarchyElementGeneral id="parkingGroup-100074-0"
 		                             version="1"
 		                             xsi:type="prk:SpecificArea">
@@ -497,6 +520,8 @@
 				<prk:spacesTotal>15</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
+		<!-- tag::space[] -->
+		<!-- end::physical[] -->
 		<prk:hierarchyElementGeneral id="parkingSpace-100950"
 		                             version="1"
 		                             xsi:type="prk:Space">
@@ -518,6 +543,7 @@
 			              id="parkingGroup-100074-0"
 			              version="1"/>
 		</prk:hierarchyElementGeneral>
+		<!-- end::space[] -->
 		<prk:hierarchyElementGeneral id="parkingSpace-100947"
 		                             version="1"
 		                             xsi:type="prk:Space">

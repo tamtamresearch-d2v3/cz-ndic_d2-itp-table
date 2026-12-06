@@ -1,7 +1,7 @@
 # Metadata české dokumentace. Verze dokumentace = <FORMAT.yaml version>.<revision> (tag docs-cs-vX.Y.N)
 format: ../../FORMAT.yaml     # právě jeden formát, který dokumentace popisuje
 revision: 0                   # zvyšovat při změně textu beze změny formátu (každý jazyk zvlášť)
-date: '2026-10-14'
+date: '2026-12-07'
 author:                       # autor dokumentace (může se lišit od správce formátu)
   name: Petr Bureš
   company: TamTam Research s.r.o.

@@ -3,4 +3,10 @@
 // Revize dokumentace (MAJOR.MINOR.REVIZE). Změny formátu viz CHANGELOG.adoc ve specifikaci.
 === 2.1.0
 
-* první vydání dokumentace
+* Dokumentace formátu `cz-ndic_d2-itp-table` verze 2.1 (DATEX II 3.4), převzatá z dokumentace verze 2.0
+  (vydání 2.0.2) do jednotné podoby dokumentace formátů NDIC.
+* Popis odpovídá datům poskytovaným ve verzi tabulky 2606 (síť GN 26.06):
+** logická skupina pro dodávky se uvádí typem vozidla `van`,
+** parkovací lokality mají bod pro zobrazení,
+** nové kategorie vybavení zapisované jako `other` s popisem (viz <<sluzby>>).
+* Změny formátu 2.1: typ vozidla `heavyVehicle`, kategorie vybavení `other` s popisem.

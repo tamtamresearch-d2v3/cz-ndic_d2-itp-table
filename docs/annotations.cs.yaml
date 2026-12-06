@@ -1,19 +1,24 @@
-# Ruční texty k tabulkám elementů – jediný ručně psaný vstup tabulek.
-# Klíč = název třídy ve schématu (např. SituationRecord), pod ním element:
-#
-# SituationRecord:
-#   _: Úvodní věta tabulky (nepovinné).
-#   probabilityOfOccurrence:
-#     note: Popis z pohledu NDIC.
-#     card: "1..1"      # pravidlo NDIC nad rámec schématu (tmavě modře)
-#     required: true    # NDIC vždy vyplňuje
-#     values:           # překlad/upřesnění hodnot výčtu jen pro tento element
-#       certain: jistě nastalo
-#   locationReference:
-#     variants: reduced # u elementu s více typy: výčet typů je zúžený profilem (popisek „zúžený výčet – N“);
-#                       # seznam názvů tříd ([A, B]) uvede jen tyto typy
-#
-# _enum:                # překlady hodnot výčtů pro celý formát (přepisují sdílený slovník kitu)
-#   ProbabilityEnum.certain: jistá
-# _unused_types: [LinearLocation]   # třídy, které schéma připouští, ale formát nepoužívá (ve výčtech variant se neuvádějí)
-{}
+# Ruční texty k tabulkám elementů – viz popis klíčů v kitu (annotations.cs.yaml).
+
+ParkingTable:
+  _: Jediná tabulka odpočívek `CzechParkingTableRSD`.
+  versionTime:
+    ndic: Čas vydání verze sítě Global Network, ze které je obsah tabulky odvozen.
+  informationManager:
+    ndic: Tvůrce obsahu tabulky.
+HierarchyElementGeneral:
+  layer:
+    ndic: Úroveň v hierarchii – 0 odpočívka, 1 vjezd a parkovací lokalita, 2 skupina parkovacích míst, 3 stání.
+  parentId:
+    ndic: Odkaz na nadřízený objekt (identifikátor a verze); u odpočívky se neuvádí.
+FacilityObject:
+  externalIdentifier:
+    ndic: Identifikátor objektu v síti Global Network.
+  supplementalFacility:
+    ndic: Služby a vybavení se uvádějí jen u odpočívky.
+SubplaceElement:
+  subplaceType:
+    ndic: Statistická parkovací lokalita má `statisticsOnly`; u parkovacích lokalit se neuvádí.
+Characteristics:
+  spacesTotal:
+    ndic: Počet míst pro jeden typ vozidla; u logické skupiny celkem za odpočívku, uvádí se i 0.

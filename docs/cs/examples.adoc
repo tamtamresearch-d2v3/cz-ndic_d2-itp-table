@@ -1,5 +1,28 @@
-== Příklady
+== Příklady zpráv
 
-// Výřezy vzorků přes tagy – ve vzorku: <!-- tag::location[] --> … <!-- end::location[] -->
-// Celý vzorek: include::{samplesdir}/example.xml[]
-Vzorky jsou součástí balíčku specifikace `{schema-uri}.zip`.
+Vzorky jsou součástí balíčku specifikace `{schema-uri}.zip` (adresář `samples`).
+
+=== rest-area-vrazne.xml – odpočívka Vražné
+
+Výřez tabulky odpočívek (verze 2606, síť GN 26.06): odpočívky Vražné na dálnici D1 v obou směrech
+(`restArea-10001` a `restArea-10002`) se všemi podřízenými objekty.
+
+[source,xml]
+----
+include::{samplesdir}/rest-area-vrazne.xml[tags=**]
+----
+
+Obálka a hlavička::
+Kořen `d2:payload` typu `prk:ParkingTablePublication` s atributy `@profileName` a `@profileVersion`; `feedDescription`
+s identifikátorem zdroje a `feedType` s identifikátorem formátu.
+
+Odpočívka::
+* Název, identifikátor GN, provozovatel (ŘSD), vzdálenost od hlavní komunikace a způsob využití `truckParking`.
+* Poloha bodem pro zobrazení a lokací ALERT-C.
+* Čerpací stanice jako bod zájmu s vybavením (platební terminál mýtného systému) a vybavení mimo bod zájmu
+  (koše, místa pro piknik, WC, výdejní místo vody).
+
+Struktura::
+* Vjezd s polohou na dálnici D1 (staničení 317 792 m).
+* Statistická lokalita se sedmi logickými skupinami.
+* Parkovací lokality s fyzickými skupinami a jednotlivými stáními.

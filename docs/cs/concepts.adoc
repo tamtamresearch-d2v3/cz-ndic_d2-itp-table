@@ -1,4 +1,277 @@
 == Koncepty
 
-Popis konceptů formátu: co publikace obsahuje, statická vs. dynamická část, popis polohy,
-verzování záznamů. Odkazy na normy: <<EN16157-3>>.
+Formát poskytuje dlouhodobě platný (statický) popis dálničních odpočívek a parkovišť pro nákladní vozidla:
+uspořádání odpočívky, vjezdy, počty parkovacích míst podle typu vozidla, jednotlivá parkovací stání, služby
+a vybavení. Aktuální stav a obsazenost poskytuje samostatný formát `x-format:cz-ndic_d2-itp-situation-v2.0`,
+který na tabulku odpočívek odkazuje.
+
+Formát vychází z DATEX II publikace `prk:ParkingTablePublication` <<TS16157-6>>; služby a vybavení popisuje
+třídami jmenného prostoru `fac` (Facilities). Obsah tabulky je odvozen z databáze silniční sítě Global Network
+(dále GN), ze které pochází i identifikátory objektů.
+
+[[obalka]]
+=== Obálka a hlavička publikace
+
+Každá zpráva je dokument DATEX II 3 s kořenovým elementem `d2:payload`. Atribut `@xsi:type` kořenového elementu
+určuje typ publikace (`prk:ParkingTablePublication`), atribut `modelBaseVersion="3"` verzi modelu a atribut
+`@lang` výchozí jazyk textů. Formát zprávy identifikují atributy `@profileName` (`cz-ndic_d2-itp-table`)
+a `@profileVersion` (`2.1`).
+
+Hlavička publikace obsahuje:
+
+* `feedDescription` – identifikátor zdroje dat v registru národního přístupového bodu <<nap>>
+  (`x-source:cz-ndic_d2-itp-table-v2.1`),
+* `feedType` – identifikátor formátu (`x-format:cz-ndic_d2-itp-table-v2.1`),
+* `publicationTime` – čas vygenerování publikace,
+* `publicationCreator` – poskytovatel publikace: kód země malými písmeny (`cz`) a zkratka poskytovatele
+  (`NDIC`),
+* `headerInformation` – vždy `confidentiality` = `noRestriction` a `informationStatus` = `real`.
+
+NOTE: Formát zachovává hlavičku verze 2.0, ve které `feedDescription` nese identifikátor zdroje a `feedType`
+identifikátor formátu.
+
+.Kořenový element a hlavička publikace (vzorek `rest-area-vrazne.xml`)
+[source,xml]
+----
+include::{samplesdir}/rest-area-vrazne.xml[lines=1..10]
+include::{samplesdir}/rest-area-vrazne.xml[tag=header,indent=2]
+  ...
+----
+
+[[tabulka]]
+=== Tabulka odpočívek
+
+Publikace obsahuje jednu tabulku odpočívek `parkingTable` s identifikátorem `CzechParkingTableRSD`:
+
+* `@version` – verze tabulky; odpovídá vydání sítě GN, ze kterého je tabulka odvozena, ve tvaru `RRMM`
+  (síť 26.06 → `2606`),
+* `name` – název tabulky česky a anglicky,
+* `versionTime` – čas vydání verze sítě GN, ze kterého je obsah tabulky odvozen,
+* `informationManager` – tvůrce obsahu tabulky (kód země a zkratka),
+* `hierarchyElementGeneral` – objekty odpočívek (viz <<hierarchie>>).
+
+Na identifikátor a verzi tabulky odkazuje stavová publikace (`x-format:cz-ndic_d2-itp-situation-v2.0`).
+
+.Tabulka odpočívek (vzorek `rest-area-vrazne.xml`)
+[source,xml]
+----
+include::{samplesdir}/rest-area-vrazne.xml[tag=table-head,indent=0]
+  ...
+</prk:parkingTable>
+----
+
+[[hierarchie]]
+=== Hierarchie objektů odpočívky
+
+Tabulka popisuje odpočívky plochou posloupností elementů `hierarchyElementGeneral`. Nadřízenost a podřízenost
+objektů není dána zanořením, ale odkazem `parentId` na nadřízený objekt (identifikátor a verze). Úroveň v
+hierarchii udává element `layer`, druh objektu element `type`:
+
+[cols="1,3,3,2",options="header"]
+|===
+|Úroveň |Objekt |Typ (`@xsi:type`) |`type`
+|0 |odpočívka |`prk:Place` |`place`
+|1 |vjezd na odpočívku |`prk:VehicularAccess` |`identifiedArea`
+|1 |statistická parkovací lokalita |`prk:SubplaceElement` |`subplaceElement`
+|1 |parkovací lokalita |`prk:SubplaceElement` |`subplaceElement`
+|2 |logická skupina parkovacích míst |`prk:SpecificArea` |`identifiedArea`
+|2 |fyzická skupina parkovacích míst |`prk:SpecificArea` |`identifiedArea`
+|3 |parkovací stání |`prk:Space` |`space`
+|===
+
+* *Odpočívka* je dálniční odpočívka jako celek. Obsahuje vjezdy, jednu statistickou a jednu či více
+  parkovacích lokalit. Služby a vybavení se uvádějí vždy u odpočívky (viz <<sluzby>>).
+* *Parkovací lokalita* je souvislý celek odpočívky, např. jedno parkoviště nebo řada na parkovišti. Dále se
+  nedělí; skládá se z fyzických skupin parkovacích míst.
+* *Fyzická skupina parkovacích míst* sdružuje přilehlá stání pro stejný typ vozidla se stejným způsobem
+  parkování a uvádí jejich počet.
+* *Parkovací stání* je jedno místo pro jedno vozidlo, vyznačené vodorovným značením.
+
+.Hierarchie parkovacích objektů a struktura identifikátorů
+image::parking-identifiers.png[Hierarchie objektů a identifikátory,width=640,align="center"]
+
+.Odpočívka – úvod a provozovatel (vzorek `rest-area-vrazne.xml`)
+[source,xml]
+----
+include::{samplesdir}/rest-area-vrazne.xml[tag=place-head,indent=0]
+      ...
+include::{samplesdir}/rest-area-vrazne.xml[tag=place-tail,indent=0]
+----
+
+Odpočívka uvádí název (dálnice, kilometr a strana), identifikátor v síti GN (`externalIdentifier`), provozovatele,
+vzdálenost od hlavní komunikace (`distanceFromPrimaryRoad`, v metrech) a způsob využití (`operatingPattern`
+typu `prk:UsageScenario`, `type` = `truckParking`).
+
+[[statistika]]
+=== Počty míst odpočívky podle typu vozidla
+
+Každá odpočívka má jednu *statistickou parkovací lokalitu* (`subplaceType` = `statisticsOnly`). Ta obsahuje
+sedm *logických skupin parkovacích míst*, které uvádějí celkový počet míst (`spacesTotal`) pro jeden typ
+vozidla v rámci celé odpočívky:
+
+[cols="2,3,3",options="header"]
+|===
+|Skupina |Typ vozidla |Element
+|`car` |osobní automobil |`vehicleType` = `car`
+|`lorry` |nákladní vozidlo |`vehicleType` = `lorry`
+|`bus` |autobus |`vehicleType` = `bus`
+|`caravan` |obytný přívěs, obytný automobil |`vehicleType` = `caravan`
+|`motorcycle` |motocykl |`vehicleType` = `motorcycle`
+|`van` |dodávka |`vehicleType` = `van`
+|`refrig` |vozidlo s chlazeným nákladem |`loadType` = `refrigeratedGoods`
+|===
+
+Logické skupiny se uvádějí pro všech sedm typů vždy, i když odpočívka pro daný typ žádná místa nemá
+(`spacesTotal` = `0`). Počet míst logické skupiny je součtem fyzických skupin téhož typu na odpočívce.
+
+.Statistická lokalita a logická skupina (vzorek `rest-area-vrazne.xml`)
+[source,xml]
+----
+include::{samplesdir}/rest-area-vrazne.xml[tag=statistical,indent=0]
+include::{samplesdir}/rest-area-vrazne.xml[tag=logical,indent=0]
+----
+
+[[lokality]]
+=== Parkovací lokality, skupiny a stání
+
+*Parkovací lokalita* uvádí název, identifikátor v síti GN, bod pro zobrazení, zpoplatnění (`rates`),
+bezpečnostní prvky (`safetyStandardClassification`, např. kamerový dohled `cctv` a osvětlení `lighting`) a
+způsob využití (`restArea`, `serviceArea` nebo `truckParking`).
+
+*Fyzická skupina parkovacích míst* uvádí:
+
+* typ vozidla, pro který jsou místa určena (`assignment`, viz níže),
+* způsob parkování (`parkingMode`, např. kolmé, šikmé, podélné),
+* typ stavby (`structureType` = `offStreetSurface`) a počet míst (`spacesTotal`).
+
+Typ vozidla se uvádí jedním ze dvou způsobů:
+
+* `exclusivelyAssignedFor` – místa jsou vyhrazena dopravní značkou,
+* `applicableFor` – místa nejsou vyhrazena značkou, typ vozidla vyplývá z jejich rozměrů (typicky osobní
+  automobily nebo nákladní vozidla).
+
+Vyhrazení značkou má přednost. Každá skupina a každé stání slouží jedinému typu vozidla. Vykazují se jen
+stání vyznačená vodorovným značením.
+
+*Parkovací stání* uvádí jen polohu a odkaz na skupinu. Společné vlastnosti (typ vozidla, způsob parkování,
+typ stavby) se uvádějí na nejvyšší možné úrovni hierarchie a na nižší úrovni se opakují jen tam, kde se liší.
+
+.Parkovací lokalita, fyzická skupina a stání (vzorek `rest-area-vrazne.xml`)
+[source,xml]
+----
+include::{samplesdir}/rest-area-vrazne.xml[tag=parking,indent=0]
+include::{samplesdir}/rest-area-vrazne.xml[tag=physical,indent=0]
+include::{samplesdir}/rest-area-vrazne.xml[tag=space,indent=0]
+----
+
+[[vjezd]]
+=== Vjezd na odpočívku
+
+Každá odpočívka má alespoň jeden vjezd (`prk:VehicularAccess`, `accessType` = `entryOnly`), odkázaný přímo na
+odpočívku. Vjezd leží na hlavní komunikaci v místě, kde se od ní odděluje jízdní pruh vedoucí na odpočívku.
+Výjezdy z odpočívky se neuvádějí.
+
+.Vjezd (vzorek `rest-area-vrazne.xml`)
+[source,xml]
+----
+include::{samplesdir}/rest-area-vrazne.xml[tag=access,indent=0]
+----
+
+[[sluzby]]
+=== Služby a vybavení
+
+Služby a vybavení se uvádějí u odpočívky (`supplementalFacility`), protože je sdílejí všechny její parkovací
+lokality. Rozlišují se tři druhy:
+
+* *body zájmu* – samostatné objekty, např. čerpací stanice nebo restaurace (`fac:SupplementalServiceFacility`
+  s `serviceFacilityType`); mají název a bod pro zobrazení,
+* *vybavení bodu zájmu* – např. WC na čerpací stanici, bankomat v restauraci (`fac:SupplementalEquipment` s
+  `equipmentType`); polohu nemá, na bod zájmu odkazuje `associatedFacility`,
+* *vybavení mimo bod zájmu* – např. koš, dětské hřiště, místo pro piknik (`fac:SupplementalEquipment`); místo
+  odkazu má bod pro zobrazení.
+
+Služby a vybavení, pro které číselník DATEX II nemá hodnotu, se uvádějí jako `other` s popisem
+(`description`) česky a anglicky:
+
+[cols="2,2",options="header"]
+|===
+|Česky |Anglicky
+|lavička |bench
+|el. přípojka 400 V |electric connection 400 V
+|el. přípojka 230 V |electric connection 230 V
+|cvičební prvky |exercise equipment
+|vysavač |vacuum cleaner
+|dobíjecí kiosek |charging kiosk
+|směnárna |exchange office
+|přebalovací koutek |baby changing room
+|WC s přebalovacím koutkem |toilet with baby changing room
+|===
+
+.Bod zájmu, jeho vybavení a vybavení mimo bod zájmu (vzorek `rest-area-vrazne.xml`)
+[source,xml]
+----
+include::{samplesdir}/rest-area-vrazne.xml[tag=poi,indent=0]
+include::{samplesdir}/rest-area-vrazne.xml[tag=poi-equip,indent=0]
+include::{samplesdir}/rest-area-vrazne.xml[tag=equip,indent=0]
+----
+
+[[identifikace]]
+=== Identifikace a verzování
+
+Všechny objekty mají identifikátor a verzi (`@id`, `@version`). Identifikátor se skládá z klíčového slova,
+identifikátoru objektu v síti GN a případně přípony; identifikátor GN je jedinečný jen v rámci jedné třídy
+objektů:
+
+[cols="3,4,3",options="header"]
+|===
+|Objekt |Identifikátor |Příklad
+|tabulka |pevný řetězec |`CzechParkingTableRSD`
+|odpočívka |`restArea-<GN odpočívky>` |`restArea-10001`
+|vjezd |`restArea-<GN odpočívky>-access-<pořadí>` |`restArea-10001-access-0`
+|statistická lokalita |`restArea-<GN odpočívky>-statisticalGroup` |`restArea-10001-statisticalGroup`
+|logická skupina |`restArea-<GN odpočívky>-statisticalGroup-<typ>` |`restArea-10001-statisticalGroup-lorry`
+|parkovací lokalita |`parking-<GN lokality>` |`parking-100107`
+|fyzická skupina |`parkingGroup-<GN skupiny>-<pořadí>` |`parkingGroup-100074-0`
+|parkovací stání |`parkingSpace-<GN stání>` |`parkingSpace-100950`
+|bod zájmu |`poi-<GN bodu zájmu>` |`poi-60104833`
+|vybavení bodu zájmu |`poi-<GN bodu zájmu>-<pořadí>` |`poi-60104833-0`
+|vybavení mimo bod zájmu |`restArea-<GN odpočívky>-equip-<pořadí>` |`restArea-10001-equip-0`
+|===
+
+Pořadí ve fyzické skupině rozlišuje skupiny téže řady v síti GN podle typu vozidla. Vybavení mimo bod zájmu
+nemá v síti GN vlastní identifikátor, proto se váže na odpočívku.
+
+Pravidla verzování:
+
+* Nová verze objektu (stejný identifikátor, verze o jedna vyšší) vzniká jen při trvalé změně objektu; změna
+  podřízeného objektu zvyšuje verzi i všech nadřízených objektů až po odpočívku.
+* Nová verze sítě GN nebo lokační tabulky ALERT-C, při které se mění jen označení verze, verze objektů nemění.
+* Nová verze tabulky vzniká s každým vydáním sítě GN. Nezměněné objekty si v nové verzi tabulky ponechávají
+  identifikátor i verzi.
+* Krátkodobé změny (uzavření, stavba, obsazenost) nejsou součástí tabulky; poskytuje je stavová publikace.
+
+[[polohy]]
+== Popisování poloh
+
+Všechny polohy jsou bodové (`loc:PointLocation`) v souřadnicovém systému ETRS89 (pro zobrazení shodný
+s WGS 84):
+
+[cols="3,5",options="header"]
+|===
+|Objekt |Metody
+|odpočívka |`coordinatesForDisplay` – přibližný střed odpočívky; `alertCPoint` (`loc:AlertCMethod2Point`) – lokace
+odpočívky v lokační tabulce ALERT-C, jen pokud v ní odpočívka je
+|vjezd |`pointByCoordinates` – bod oddělení jízdního pruhu na hlavní komunikaci; `pointAlongLinearElement` – číslo
+komunikace (`roadNumber`), staničení v metrech od počátku komunikace (`distanceAlong`) a směr vůči staničení
+(`directionRelativeAtPoint`)
+|bod zájmu, vybavení mimo bod zájmu |`coordinatesForDisplay` – přibližný střed objektu
+|parkovací lokalita |`coordinatesForDisplay` – přibližný střed lokality
+|logická a fyzická skupina |bez polohy
+|parkovací stání |`coordinatesForDisplay` – přibližný střed stání; `pointByCoordinates` – vjezd na stání
+promítnutý na síť GN
+|===
+
+[[alertc]]
+=== Popis polohy pomocí ALERT-C
+
+include::{kitdir}/shared/cs/poloha/alertc.adoc[]
