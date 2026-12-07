@@ -7,9 +7,33 @@ Vzorky jsou součástí balíčku specifikace `{schema-uri}.zip` (adresář `sam
 Výřez tabulky odpočívek (verze 2606, síť GN 26.06): odpočívky Vražné na dálnici D1 v obou směrech
 (`restArea-10001` a `restArea-10002`) se všemi podřízenými objekty.
 
+Výpis je zkrácený: obsahuje obálku, hlavičku a odpočívku `restArea-10001` s jedním objektem každého druhu
+(bod zájmu, vybavení, vjezd, statistická lokalita, logická skupina, parkovací lokalita, fyzická skupina,
+stání). Vynechané části označuje komentář `<!-- … -->`. Úplný vzorek je v balíčku specifikace.
+
 [source,xml]
 ----
-include::{samplesdir}/rest-area-vrazne.xml[tags=**]
+include::{samplesdir}/rest-area-vrazne.xml[lines=1..9]
+include::{samplesdir}/rest-area-vrazne.xml[tag=header]
+include::{samplesdir}/rest-area-vrazne.xml[tag=table-head]
+include::{samplesdir}/rest-area-vrazne.xml[tag=place-head]
+include::{samplesdir}/rest-area-vrazne.xml[tag=poi]
+include::{samplesdir}/rest-area-vrazne.xml[tag=poi-equip]
+			<!-- … další body zájmu a vybavení … -->
+include::{samplesdir}/rest-area-vrazne.xml[tag=equip]
+			<!-- … -->
+include::{samplesdir}/rest-area-vrazne.xml[tag=place-tail]
+include::{samplesdir}/rest-area-vrazne.xml[tag=access]
+include::{samplesdir}/rest-area-vrazne.xml[tag=statistical]
+		<!-- … -->
+include::{samplesdir}/rest-area-vrazne.xml[tag=logical]
+		<!-- … další logické skupiny … -->
+include::{samplesdir}/rest-area-vrazne.xml[tag=parking]
+include::{samplesdir}/rest-area-vrazne.xml[tag=physical]
+include::{samplesdir}/rest-area-vrazne.xml[tag=space]
+		<!-- … další stání, skupiny, lokality a odpočívka restArea-10002 … -->
+	</prk:parkingTable>
+</payload>
 ----
 
 Obálka a hlavička::

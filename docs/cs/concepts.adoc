@@ -30,7 +30,7 @@ Hlavička publikace obsahuje:
 .Kořenový element a hlavička publikace (vzorek `rest-area-vrazne.xml`)
 [source,xml]
 ----
-include::{samplesdir}/rest-area-vrazne.xml[lines=1..10]
+include::{samplesdir}/rest-area-vrazne.xml[lines=1..9]
 include::{samplesdir}/rest-area-vrazne.xml[tag=header,indent=2]
   ...
 ----
