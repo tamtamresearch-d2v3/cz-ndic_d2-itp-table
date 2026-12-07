@@ -5,7 +5,7 @@
          xmlns:loc="http://datex2.eu/schema/3/locationReferencing"
          xmlns="http://datex2.eu/schema/3/d2Payload"
          lang="cs"
-         modelBaseVersion="3" profileName="cz-ndic_d2-itp-table" profileVersion="2.1"
+         modelBaseVersion="3"
          xsi:type="prk:ParkingTablePublication">
 	<!-- tag::header[] -->
 	<com:feedDescription>

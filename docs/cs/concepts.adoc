@@ -14,21 +14,18 @@ třídami jmenného prostoru `fac` (Facilities). Obsah tabulky je odvozen z data
 
 Každá zpráva je dokument DATEX II 3 s kořenovým elementem `d2:payload`. Atribut `@xsi:type` kořenového elementu
 určuje typ publikace (`prk:ParkingTablePublication`), atribut `modelBaseVersion="3"` verzi modelu a atribut
-`@lang` výchozí jazyk textů. Formát zprávy identifikují atributy `@profileName` (`cz-ndic_d2-itp-table`)
-a `@profileVersion` (`2.1`).
+`@lang` výchozí jazyk textů. Zdroj a formát zprávy identifikují položky hlavičky `feedDescription`
+a `feedType`.
 
 Hlavička publikace obsahuje:
 
 * `feedDescription` – identifikátor zdroje dat v registru národního přístupového bodu <<nap>>
   (`x-source:cz-ndic_d2-itp-table-v2.1`),
 * `feedType` – identifikátor formátu (`x-format:cz-ndic_d2-itp-table-v2.1`),
-* `publicationTime` – čas vygenerování publikace,
+* `publicationTime` – čas vygenerování publikace (uváděn bez časové zóny),
 * `publicationCreator` – poskytovatel publikace: kód země malými písmeny (`cz`) a zkratka poskytovatele
   (`NDIC`),
 * `headerInformation` – vždy `confidentiality` = `noRestriction` a `informationStatus` = `real`.
-
-NOTE: Formát zachovává hlavičku verze 2.0, ve které `feedDescription` nese identifikátor zdroje a `feedType`
-identifikátor formátu.
 
 .Kořenový element a hlavička publikace (vzorek `rest-area-vrazne.xml`)
 [source,xml]

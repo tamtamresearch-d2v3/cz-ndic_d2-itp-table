@@ -13,7 +13,7 @@ include::{samplesdir}/rest-area-vrazne.xml[tags=**]
 ----
 
 Obálka a hlavička::
-Kořen `d2:payload` typu `prk:ParkingTablePublication` s atributy `@profileName` a `@profileVersion`; `feedDescription`
+Kořen `d2:payload` typu `prk:ParkingTablePublication`; `feedDescription`
 s identifikátorem zdroje a `feedType` s identifikátorem formátu.
 
 Odpočívka::
