@@ -8,4 +8,4 @@ author:                       # autor dokumentace (může se lišit od správce 
 perex: 'Tento dokument popisuje datový formát, používaný pro poskytování statického popisu dálničních odpočívek a parkovišť pro nákladní vozidla. Na tabulku odpočívek se odkazují zprávy formátu x-format:cz-ndic_d2-itp-situation-v2.0 s aktuálním stavem a obsazeností. Formát vychází z publikace prk:ParkingTablePublication modelu DATEX II 3.4.'
 keywords: DATEX II, NDIC, ParkingTablePublication, odpočívky, parkování nákladních vozidel
 tables:
-  scope: all                  # all = tabulky všech tříd profilu, samples = jen tříd ze vzorků
+  scope: samples              # all = tabulky všech tříd profilu, samples = jen tříd ze vzorků

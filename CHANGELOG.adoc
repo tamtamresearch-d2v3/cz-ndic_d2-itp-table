@@ -9,6 +9,8 @@
 * Pevný seznam kategorií vybavení zapisovaných jako `other` s popisem v češtině a angličtině (lavička, směnárna,
   vysavač, cvičební prvky, el. přípojka 400 V a 230 V, dobíjecí kiosek, přebalovací koutek, WC s přebalovacím koutkem).
 * Vzorek Vražné (P, L) podle GN 2026.06.
+* Vzorek Varvažov a Radonice: vyhrazení skupiny značkou, skupiny uživatelů, nabíjecí stanice jako bod zájmu,
+  provozní doba, platby, vybavení `other` s popisem.
 
 == 2.0
 

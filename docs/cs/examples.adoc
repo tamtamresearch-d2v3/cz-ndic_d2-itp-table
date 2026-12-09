@@ -37,11 +37,11 @@ include::{samplesdir}/rest-area-vrazne.xml[tag=space]
 ----
 
 Obálka a hlavička::
-Kořen `d2:payload` typu `prk:ParkingTablePublication`; `feedDescription`
-s identifikátorem zdroje a `feedType` s identifikátorem formátu.
+Kořen `d2:payload` typu `prk:ParkingTablePublication` s identifikací formátu (`@profileName`,
+`@profileVersion`); `feedType` s identifikátorem zdroje.
 
 Odpočívka::
-* Název, identifikátor GN, provozovatel (ŘSD), vzdálenost od hlavní komunikace a způsob využití `truckParking`.
+* Název, identifikátor v evidenci ŘSD, provozovatel (ŘSD), vzdálenost od hlavní komunikace a způsob využití `truckParking`.
 * Poloha bodem pro zobrazení a lokací ALERT-C.
 * Čerpací stanice jako bod zájmu s vybavením (platební terminál mýtného systému) a vybavení mimo bod zájmu
   (koše, místa pro piknik, WC, výdejní místo vody).
@@ -50,3 +50,19 @@ Struktura::
 * Vjezd s polohou na dálnici D1 (staničení 317 792 m).
 * Statistická lokalita se sedmi logickými skupinami.
 * Parkovací lokality s fyzickými skupinami a jednotlivými stáními.
+
+=== rest-area-varvazov-radonice.xml – odpočívky Varvažov a Radonice
+
+Úplný výřez tabulky odpočívek (verze 2606, síť GN 26.06) s odpočívkami Varvažov (D8, km 78.1, L) a Radonice
+(D10, km 2.8, P) se všemi podřízenými objekty. Vzorek doplňuje případy, které vzorek Vražné nemá; výpis není
+součástí dokumentace, vzorek je v balíčku specifikace.
+
+Varvažov::
+* Fyzická skupina vyhrazená značkou pro typ vozidla (`exclusivelyAssignedFor`).
+* Nabíjecí stanice jako bod zájmu (`fac:SupplementalEquipment` s názvem), bod zájmu s provozní dobou nonstop
+  (`fac:OpenAllHours`) a s platbou hotovostí a kartou.
+* Vybavení `other` s popisem česky a anglicky.
+
+Radonice::
+* Stání určená pro rodiny s dětmi a pro ženy (`applicableFor`, `userGroup` = `families`, `women`).
+* Vybavení `other` s popisem, platba hotovostí a kartou.

@@ -1,0 +1,3485 @@
+<payload xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com="http://datex2.eu/schema/3/common" xmlns:prk="http://datex2.eu/schema/3/parking" xmlns:fac="http://datex2.eu/schema/3/facilities" xmlns:loc="http://datex2.eu/schema/3/locationReferencing" xmlns="http://datex2.eu/schema/3/d2Payload" lang="cs" modelBaseVersion="3" profileName="cz-ndic_d2-itp-table" profileVersion="2.1" xsi:type="prk:ParkingTablePublication">
+	<com:feedType>x-source:cz-ndic_d2-itp-table-v2</com:feedType>
+	<com:publicationTime>2026-09-01T13:59:15.493945</com:publicationTime>
+	<com:publicationCreator>
+		<com:country>cz</com:country>
+		<com:nationalIdentifier>NDIC</com:nationalIdentifier>
+	</com:publicationCreator>
+	<prk:headerInformation>
+		<com:confidentiality>noRestriction</com:confidentiality>
+		<com:informationStatus>real</com:informationStatus>
+	</prk:headerInformation>
+	<prk:parkingTable id="CzechParkingTableRSD" version="2606">
+		<prk:name>
+			<com:values>
+				<com:value lang="cs">České dálniční odpočívky</com:value>
+				<com:value lang="en">Czech Rest Areas</com:value>
+			</com:values>
+		</prk:name>
+		<prk:versionTime>2026-09-01T13:59:15.493945</prk:versionTime>
+		<prk:informationManager>
+			<com:country>cz</com:country>
+			<com:nationalIdentifier>CEDA</com:nationalIdentifier>
+		</prk:informationManager>
+		<prk:hierarchyElementGeneral id="restArea-10030" version="1" xsi:type="prk:Place">
+      <fac:name>
+        <com:values>
+          <com:value lang="cs">Varvažov, D8, km 78.1 (L)</com:value>
+        </com:values>
+      </fac:name>
+      <fac:externalIdentifier>60021496</fac:externalIdentifier>
+      <fac:lastUpdated>2026-09-01T13:59:15.722453</fac:lastUpdated>
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71279297268032</loc:latitude>
+          <loc:longitude>13.969112019879532</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:alertCPoint xsi:type="loc:AlertCMethod2Point">
+          <loc:alertCLocationCountryCode>2</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>11</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>11.0</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>negative</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>opposite</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>13770</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+        </loc:alertCPoint>
+      </fac:locationReference>
+      <fac:operator id="CZ-01-01" version="1" xsi:type="fac:OrganisationSpecification">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">Ředitelství silnic a dálnic ČR</com:value>
+            <com:value lang="en">Road and Motorway Directorate of the Czech Republic</com:value>
+          </com:values>
+        </fac:name>
+        <fac:publishingAgreement>true</fac:publishingAgreement>
+        <fac:organisationUnit>
+          <fac:contactInformation>
+            <fac:telephoneNumber>+420241084111</fac:telephoneNumber>
+            <fac:eMail>posta@rsd.cz</fac:eMail>
+          </fac:contactInformation>
+        </fac:organisationUnit>
+      </fac:operator>
+      <fac:supplementalFacility id="poi-60250210" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">MOL Varvažov (L)</com:value>
+          </com:values>
+        </fac:name>
+        <fac:operatingHours xsi:type="fac:UnknownOperatingHours"/>
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.71298808241332</loc:latitude>
+            <loc:longitude>13.969241167400819</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:rates xsi:type="fac:GeneralRateInformation">
+          <fac:paymentMethod>
+            <fac:paymentMeans>unknown</fac:paymentMeans>
+          </fac:paymentMethod>
+        </fac:rates>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>electricChargingStation</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60082199" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">MONETA Money Bank MOL D8 směr Praha</com:value>
+          </com:values>
+        </fac:name>
+        <fac:operatingHours xsi:type="fac:UnknownOperatingHours"/>
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.712814052016775</loc:latitude>
+            <loc:longitude>13.96965696072463</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:rates xsi:type="fac:GeneralRateInformation">
+          <fac:paymentMethod>
+            <fac:paymentMeans>unknown</fac:paymentMeans>
+          </fac:paymentMethod>
+        </fac:rates>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>cashMachine</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60021690" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">MOL Varvažov (L)</com:value>
+          </com:values>
+        </fac:name>
+        <fac:operatingHours xsi:type="fac:OpenAllHours"/>
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.71293995297451</loc:latitude>
+            <loc:longitude>13.969605267659635</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:rates xsi:type="fac:GeneralRateInformation">
+          <fac:paymentMethod>
+            <fac:paymentMeans>cashCoinsAndBills</fac:paymentMeans>
+            <fac:paymentMeans>paymentDebitCard</fac:paymentMeans>
+          </fac:paymentMethod>
+        </fac:rates>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>petrolStation</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60021690-0" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60021690" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>vendingMachine</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60021690-1" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60021690" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>internetWireless</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60021690-2" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60021690" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>restaurantSelfService</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60021690-3" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60021690" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>foodShopping</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60021690-4" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60021690" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>pharmacy</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60021690-5" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60021690" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>toilet</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60021690-6" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60021690" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>shower</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-61000027" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">Směnárna Varvažov</com:value>
+          </com:values>
+        </fac:name>
+        <fac:description>
+          <com:values>
+            <com:value lang="cs">směnárna</com:value>
+            <com:value lang="en">exchange office</com:value>
+          </com:values>
+        </fac:description>
+        <fac:operatingHours xsi:type="fac:UnknownOperatingHours"/>
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.71267550674488</loc:latitude>
+            <loc:longitude>13.968897443946235</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:rates xsi:type="fac:GeneralRateInformation">
+          <fac:paymentMethod>
+            <fac:paymentMeans>unknown</fac:paymentMeans>
+          </fac:paymentMethod>
+        </fac:rates>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>other</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10030-equip-0" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.71302612817475</loc:latitude>
+            <loc:longitude>13.969391508552432</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>refuseBin</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10030-equip-1" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.713025154301725</loc:latitude>
+            <loc:longitude>13.969010969689812</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>toilet</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10030-equip-2" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.71273386904161</loc:latitude>
+            <loc:longitude>13.968439191110772</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>refuseBin</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10030-equip-3" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.71302226084584</loc:latitude>
+            <loc:longitude>13.97026785580828</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>refuseBin</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10030-equip-4" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.71259854610998</loc:latitude>
+            <loc:longitude>13.96856255591538</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>toilet</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10030-equip-5" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.71281773588628</loc:latitude>
+            <loc:longitude>13.968936818528167</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>picnicFacilities</fac:equipmentType>
+      </fac:supplementalFacility>
+      <prk:layer>0</prk:layer>
+      <prk:type>place</prk:type>
+      <prk:commonComponents>
+        <prk:additionalCharacteristics>
+          <prk:distanceFromPrimaryRoad>52</prk:distanceFromPrimaryRoad>
+        </prk:additionalCharacteristics>
+        <prk:operatingPattern operatingPatternIndex="0" xsi:type="prk:UsageScenario">
+          <prk:type>truckParking</prk:type>
+        </prk:operatingPattern>
+      </prk:commonComponents>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-access-0" version="1" xsi:type="prk:VehicularAccess">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.713068255076415</loc:latitude>
+            <loc:longitude>13.972959117924944</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+        <loc:pointAlongLinearElement>
+          <loc:directionRelativeAtPoint>opposite</loc:directionRelativeAtPoint>
+          <loc:linearElement>
+            <loc:roadNumber>D8</loc:roadNumber>
+          </loc:linearElement>
+          <loc:distanceAlongLinearElement xsi:type="loc:DistanceFromLinearElementStart">
+            <loc:distanceAlong>78160</loc:distanceAlong>
+          </loc:distanceAlongLinearElement>
+        </loc:pointAlongLinearElement>
+      </fac:locationReference>
+      <prk:layer>1</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030" version="1"/>
+      <prk:accessType>entryOnly</prk:accessType>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-statisticalGroup" version="1" xsi:type="prk:SubplaceElement">
+      <prk:layer>1</prk:layer>
+      <prk:type>subplaceElement</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030" version="1"/>
+      <prk:subplaceType>statisticsOnly</prk:subplaceType>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-statisticalGroup-car" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>car</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>36</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-statisticalGroup-lorry" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>lorry</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>23</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-statisticalGroup-bus" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>bus</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>6</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-statisticalGroup-caravan" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>caravan</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-statisticalGroup-motorcycle" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>motorcycle</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-statisticalGroup-refrig" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:loadType>refrigeratedGoods</com:loadType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10030-statisticalGroup-van" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>van</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parking-100190" version="1" xsi:type="prk:SubplaceElement">
+      <fac:name>
+        <com:values>
+          <com:value lang="cs">D8 Varvažov (L)</com:value>
+        </com:values>
+      </fac:name>
+      <fac:externalIdentifier>60021496</fac:externalIdentifier>
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71273196236465</loc:latitude>
+          <loc:longitude>13.968695942948735</loc:longitude>
+        </loc:coordinatesForDisplay>
+      </fac:locationReference>
+      <fac:rates xsi:type="fac:FreeOfCharge"/>
+      <prk:layer>1</prk:layer>
+      <prk:type>subplaceElement</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030" version="1"/>
+      <prk:commonComponents>
+        <prk:safetyStandardClassification>
+          <prk:securityFeature>lighting</prk:securityFeature>
+        </prk:safetyStandardClassification>
+        <prk:safetyStandardClassification>
+          <prk:securityFeature>fences</prk:securityFeature>
+        </prk:safetyStandardClassification>
+        <prk:operatingPattern operatingPatternIndex="0" xsi:type="prk:UsageScenario">
+          <prk:type>restArea</prk:type>
+        </prk:operatingPattern>
+      </prk:commonComponents>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100700-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100190" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>lorry</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>13</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106416" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71282123461236</loc:latitude>
+          <loc:longitude>13.968137528923876</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71295289726806</loc:latitude>
+            <loc:longitude>13.968240564631149</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106420" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71278241087964</loc:latitude>
+          <loc:longitude>13.967896475541977</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712998454637045</loc:latitude>
+            <loc:longitude>13.9684824328127</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106415" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71283094009584</loc:latitude>
+          <loc:longitude>13.968197791594832</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71294150829261</loc:latitude>
+            <loc:longitude>13.968180097557276</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106411" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712869762029925</loc:latitude>
+          <loc:longitude>13.968438844976788</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71289594953661</loc:latitude>
+            <loc:longitude>13.967938231556833</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106421" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712772704496786</loc:latitude>
+          <loc:longitude>13.967836212870964</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71300984421814</loc:latitude>
+            <loc:longitude>13.968542898428105</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106422" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71276299901325</loc:latitude>
+          <loc:longitude>13.967775950200007</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71302123300607</loc:latitude>
+            <loc:longitude>13.968603365675422</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106410" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71287946751346</loc:latitude>
+          <loc:longitude>13.968499108547064</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.7128845604049</loc:latitude>
+            <loc:longitude>13.967877764627563</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106418" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712801821846654</loc:latitude>
+          <loc:longitude>13.968017002682586</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71297567588712</loc:latitude>
+            <loc:longitude>13.96836149726261</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106414" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71284064557938</loc:latitude>
+          <loc:longitude>13.968258054265846</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71293011852397</loc:latitude>
+            <loc:longitude>13.968119632115311</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106419" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71279211636312</loc:latitude>
+          <loc:longitude>13.967956740011573</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71298706476884</loc:latitude>
+            <loc:longitude>13.968421964423152</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106412" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71286005654645</loc:latitude>
+          <loc:longitude>13.968378582305775</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71290733939903</loc:latitude>
+            <loc:longitude>13.967998696912133</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106417" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71281152822951</loc:latitude>
+          <loc:longitude>13.968077266252863</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71296428621227</loc:latitude>
+            <loc:longitude>13.96830103173388</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106413" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71285035106291</loc:latitude>
+          <loc:longitude>13.968318318735498</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712918728468246</loc:latitude>
+            <loc:longitude>13.968059163899225</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100700-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100701-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100190" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>lorry</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>10</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106428" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712562104857284</loc:latitude>
+          <loc:longitude>13.96799900365113</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71247439244395</loc:latitude>
+            <loc:longitude>13.968218171148672</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106429" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712550486515795</loc:latitude>
+          <loc:longitude>13.967931260419391</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.7124621359348</loc:latitude>
+            <loc:longitude>13.968148966596582</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106432" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71251563328991</loc:latitude>
+          <loc:longitude>13.967728028925421</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71242536514396</loc:latitude>
+            <loc:longitude>13.96794135195392</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106431" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71252725073208</loc:latitude>
+          <loc:longitude>13.967795773955856</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71243762190385</loc:latitude>
+            <loc:longitude>13.9680105578007</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106430" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712538869073626</loc:latitude>
+          <loc:longitude>13.967863516288276</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712449879384714</loc:latitude>
+            <loc:longitude>13.96807976208013</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106427" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71257372229951</loc:latitude>
+          <loc:longitude>13.968066747782245</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712486649929936</loc:latitude>
+            <loc:longitude>13.968287376936312</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106425" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712596958083225</loc:latitude>
+          <loc:longitude>13.9682022351451</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71251116274363</loc:latitude>
+            <loc:longitude>13.96842578621838</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106424" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712608576424714</loc:latitude>
+          <loc:longitude>13.968269978376838</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71252341997894</loc:latitude>
+            <loc:longitude>13.968494990711353</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106426" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712585340641</loc:latitude>
+          <loc:longitude>13.968134491013984</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71249890635724</loc:latitude>
+            <loc:longitude>13.968356581559577</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106423" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71262019296756</loc:latitude>
+          <loc:longitude>13.968337722507954</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71253567641138</loc:latitude>
+            <loc:longitude>13.968564196842813</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100701-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100702-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100190" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>bus</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>3</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106436" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712684157248134</loc:latitude>
+          <loc:longitude>13.968647261961621</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71292322241888</loc:latitude>
+            <loc:longitude>13.968757819014128</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100702-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106437" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712805938943006</loc:latitude>
+          <loc:longitude>13.968671655172784</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712801161548164</loc:latitude>
+            <loc:longitude>13.968735768239455</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100702-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106438" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71292772063788</loc:latitude>
+          <loc:longitude>13.968696048383947</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71267915455739</loc:latitude>
+            <loc:longitude>13.968713004462009</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100702-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100703-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100190" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>bus</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>3</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106435" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71268401515522</loc:latitude>
+          <loc:longitude>13.968781792445839</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71268910744726</loc:latitude>
+            <loc:longitude>13.96871488214531</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100703-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106433" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71293431356776</loc:latitude>
+          <loc:longitude>13.968827831439341</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71293920166782</loc:latitude>
+            <loc:longitude>13.968760705403291</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100703-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106434" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71280916391186</loc:latitude>
+          <loc:longitude>13.96880481239225</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71281413134668</loc:latitude>
+            <loc:longitude>13.968738111521795</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100703-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100704-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100190" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>14</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106443" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71291356530884</loc:latitude>
+          <loc:longitude>13.969053937189472</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71279643733364</loc:latitude>
+            <loc:longitude>13.96912792910742</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106451" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71273639526851</loc:latitude>
+          <loc:longitude>13.969023319770429</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71297363633599</loc:latitude>
+            <loc:longitude>13.969158124574072</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106442" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712935712013575</loc:latitude>
+          <loc:longitude>13.969057764704132</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71277428661518</loc:latitude>
+            <loc:longitude>13.969124155417314</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106441" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712957857818935</loc:latitude>
+          <loc:longitude>13.969061592218736</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71275213665835</loc:latitude>
+            <loc:longitude>13.969120380127837</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106449" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71278068777855</loc:latitude>
+          <loc:longitude>13.969030973001054</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712929336555185</loc:latitude>
+            <loc:longitude>13.969150575335423</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106452" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71271424946309</loc:latitude>
+          <loc:longitude>13.969019492255825</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71299578616201</loc:latitude>
+            <loc:longitude>13.969161898498083</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106446" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71284712609406</loc:latitude>
+          <loc:longitude>13.969042455544923</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71286288694572</loc:latitude>
+            <loc:longitude>13.969139252205222</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106439" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71300215032903</loc:latitude>
+          <loc:longitude>13.969069246348681</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71270783699962</loc:latitude>
+            <loc:longitude>13.969112832362695</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106448" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712802834483284</loc:latitude>
+          <loc:longitude>13.969034800515658</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71290718583846</loc:latitude>
+            <loc:longitude>13.969146801623722</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106450" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71275854107387</loc:latitude>
+          <loc:longitude>13.96902714548645</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71295148650969</loc:latitude>
+            <loc:longitude>13.969154350653694</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106440" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712980003624295</loc:latitude>
+          <loc:longitude>13.969065418834077</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71272998682911</loc:latitude>
+            <loc:longitude>13.969116606243478</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106444" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71289141950348</loc:latitude>
+          <loc:longitude>13.969050109674868</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71281858627215</loc:latitude>
+            <loc:longitude>13.969131703204104</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106445" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71286927279874</loc:latitude>
+          <loc:longitude>13.969046282160264</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712840736228124</loc:latitude>
+            <loc:longitude>13.969135478504322</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106447" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712824980288644</loc:latitude>
+          <loc:longitude>13.969038628030319</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712885036901085</loc:latitude>
+            <loc:longitude>13.969143027512702</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100704-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100705-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100190" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>10</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106465" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712742605986534</loc:latitude>
+          <loc:longitude>13.969202594224384</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71294775653695</loc:latitude>
+            <loc:longitude>13.96915371461148</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106458" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71289881822594</loc:latitude>
+          <loc:longitude>13.9692271403203</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71279262255419</loc:latitude>
+            <loc:longitude>13.96912727936955</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106464" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71276492176378</loc:latitude>
+          <loc:longitude>13.96920609978173</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71292559463087</loc:latitude>
+            <loc:longitude>13.969149937708348</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106459" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712876502448694</loc:latitude>
+          <loc:longitude>13.969223634763011</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712814783572206</loc:latitude>
+            <loc:longitude>13.969131056452525</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106457" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71292113400318</loc:latitude>
+          <loc:longitude>13.969230646776964</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71277045988417</loc:latitude>
+            <loc:longitude>13.969123504094561</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106460" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71285418667145</loc:latitude>
+          <loc:longitude>13.969220127407027</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71283694547973</loc:latitude>
+            <loc:longitude>13.969134833337696</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106456" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712943449780425</loc:latitude>
+          <loc:longitude>13.969234154132948</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712748297975715</loc:latitude>
+            <loc:longitude>13.969119727220264</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106462" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712809554217586</loc:latitude>
+          <loc:longitude>13.969213113594378</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71288127005588</loc:latitude>
+            <loc:longitude>13.969142385515815</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106463" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71278723754102</loc:latitude>
+          <loc:longitude>13.969209608037033</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71290343196256</loc:latitude>
+            <loc:longitude>13.969146162411732</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106461" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712831869994886</loc:latitude>
+          <loc:longitude>13.969216620950363</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712859108148926</loc:latitude>
+            <loc:longitude>13.969138608623494</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100705-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-102320-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100190" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:exclusivelyAssignedFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:exclusivelyAssignedFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>1</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106453" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71301039891085</loc:latitude>
+          <loc:longitude>13.969244673502942</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71301484912309</loc:latitude>
+            <loc:longitude>13.969165146831497</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-102320-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:exclusivelyAssignedFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>personsWithDisabilities</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:exclusivelyAssignedFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parking-100189" version="1" xsi:type="prk:SubplaceElement">
+      <fac:name>
+        <com:values>
+          <com:value lang="cs">MOL Varvažov (L)</com:value>
+        </com:values>
+      </fac:name>
+      <fac:externalIdentifier>60021496</fac:externalIdentifier>
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71293550005192</loc:latitude>
+          <loc:longitude>13.969746482627494</loc:longitude>
+        </loc:coordinatesForDisplay>
+      </fac:locationReference>
+      <fac:rates xsi:type="fac:FreeOfCharge"/>
+      <prk:layer>1</prk:layer>
+      <prk:type>subplaceElement</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10030" version="1"/>
+      <prk:commonComponents>
+        <prk:operatingPattern operatingPatternIndex="0" xsi:type="prk:UsageScenario">
+          <prk:type>serviceArea</prk:type>
+        </prk:operatingPattern>
+      </prk:commonComponents>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100706-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100189" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>9</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106468" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71285869497285</loc:latitude>
+          <loc:longitude>13.969734552207854</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71287016377071</loc:latitude>
+            <loc:longitude>13.96979954421222</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106467" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71283698983524</loc:latitude>
+          <loc:longitude>13.969743406932707</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712848565475724</loc:latitude>
+            <loc:longitude>13.96980899835587</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106466" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71281528469768</loc:latitude>
+          <loc:longitude>13.969752259858979</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71282696540013</loc:latitude>
+            <loc:longitude>13.969818452893835</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106471" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71294551732183</loc:latitude>
+          <loc:longitude>13.969699136905717</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712956561135165</loc:latitude>
+            <loc:longitude>13.969761723741756</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:exclusivelyAssignedFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>personsWithDisabilities</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:exclusivelyAssignedFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106472" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.7129672233587</loc:latitude>
+          <loc:longitude>13.969690283979446</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71297816107744</loc:latitude>
+            <loc:longitude>13.969752267750865</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106469" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71288040100973</loc:latitude>
+          <loc:longitude>13.96972569838232</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71289176371658</loc:latitude>
+            <loc:longitude>13.969790088255609</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106470" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71290210704666</loc:latitude>
+          <loc:longitude>13.969716845456105</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.7129133628996</loc:latitude>
+            <loc:longitude>13.969780633893375</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106474" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.71301063363387</loc:latitude>
+          <loc:longitude>13.969672575429058</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.71302135930762</loc:latitude>
+            <loc:longitude>13.96973335754784</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-106473" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.712988927596996</loc:latitude>
+          <loc:longitude>13.969681429254592</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.712999760256935</loc:latitude>
+            <loc:longitude>13.969742813354365</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100706-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096" version="1" xsi:type="prk:Place">
+      <fac:name>
+        <com:values>
+          <com:value lang="cs">Radonice, D10, km 2.8 (P)</com:value>
+        </com:values>
+      </fac:name>
+      <fac:externalIdentifier>60072643</fac:externalIdentifier>
+      <fac:lastUpdated>2026-09-01T13:59:15.768739</fac:lastUpdated>
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12467191817222</loc:latitude>
+          <loc:longitude>14.613973871804006</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:alertCPoint xsi:type="loc:AlertCMethod2Point">
+          <loc:alertCLocationCountryCode>2</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>11</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>11.0</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>aligned</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>37313</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+        </loc:alertCPoint>
+      </fac:locationReference>
+      <fac:operator id="CZ-01-01" version="1" xsi:type="fac:OrganisationSpecification">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">Ředitelství silnic a dálnic ČR</com:value>
+            <com:value lang="en">Road and Motorway Directorate of the Czech Republic</com:value>
+          </com:values>
+        </fac:name>
+        <fac:publishingAgreement>true</fac:publishingAgreement>
+        <fac:organisationUnit>
+          <fac:contactInformation>
+            <fac:telephoneNumber>+420241084111</fac:telephoneNumber>
+            <fac:eMail>posta@rsd.cz</fac:eMail>
+          </fac:contactInformation>
+        </fac:organisationUnit>
+      </fac:operator>
+      <fac:supplementalFacility id="poi-60101921" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">McDonald's Novopacká</com:value>
+          </com:values>
+        </fac:name>
+        <fac:operatingHours xsi:type="fac:UnknownOperatingHours"/>
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.12452310489637</loc:latitude>
+            <loc:longitude>14.613233106118525</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:rates xsi:type="fac:GeneralRateInformation">
+          <fac:paymentMethod>
+            <fac:paymentMeans>cashCoinsAndBills</fac:paymentMeans>
+            <fac:paymentMeans>paymentDebitCard</fac:paymentMeans>
+          </fac:paymentMethod>
+        </fac:rates>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>restaurantSelfService</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60101921-0" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60101921" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>internetWireless</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60101921-1" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60101921" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>playground</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60101921-2" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60101921" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>toilet</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-61000017" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">ORLEN Novopacká</com:value>
+          </com:values>
+        </fac:name>
+        <fac:operatingHours xsi:type="fac:UnknownOperatingHours"/>
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.12490776744421</loc:latitude>
+            <loc:longitude>14.61458409705849</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:rates xsi:type="fac:GeneralRateInformation">
+          <fac:paymentMethod>
+            <fac:paymentMeans>unknown</fac:paymentMeans>
+          </fac:paymentMethod>
+        </fac:rates>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>carWash</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60054744" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:name>
+          <com:values>
+            <com:value lang="cs">ORLEN Novopacká</com:value>
+          </com:values>
+        </fac:name>
+        <fac:operatingHours xsi:type="fac:UnknownOperatingHours"/>
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.12475584074524</loc:latitude>
+            <loc:longitude>14.61436288178199</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:rates xsi:type="fac:GeneralRateInformation">
+          <fac:paymentMethod>
+            <fac:paymentMeans>unknown</fac:paymentMeans>
+          </fac:paymentMethod>
+        </fac:rates>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>petrolStation</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60054744-0" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60054744" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>tollTerminal</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60054744-1" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60054744" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>internetWireless</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60054744-2" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60054744" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>vendingMachine</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60054744-3" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60054744" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>pharmacy</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60054744-4" version="1" xsi:type="fac:SupplementalServiceFacility">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60054744" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:serviceFacilityType>foodShopping</fac:serviceFacilityType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="poi-60054744-5" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:associatedFacility>
+          <fac:facilityReference targetClass="fac:FacilityObject" id="poi-60054744" version="1"/>
+        </fac:associatedFacility>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>shower</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10096-equip-0" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:description>
+          <com:values>
+            <com:value lang="cs">vysavač</com:value>
+            <com:value lang="en">vacuum cleaner</com:value>
+          </com:values>
+        </fac:description>
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.124897490203615</loc:latitude>
+            <loc:longitude>14.614343207148192</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>other</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10096-equip-1" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.12487239268908</loc:latitude>
+            <loc:longitude>14.614274623622874</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>refuseBin</fac:equipmentType>
+      </fac:supplementalFacility>
+      <fac:supplementalFacility id="restArea-10096-equip-2" version="1" xsi:type="fac:SupplementalEquipment">
+        <fac:locationReference xsi:type="loc:PointLocation">
+          <loc:coordinatesForDisplay>
+            <loc:latitude>50.124851475529645</loc:latitude>
+            <loc:longitude>14.614801353015249</loc:longitude>
+          </loc:coordinatesForDisplay>
+        </fac:locationReference>
+        <fac:availability>available</fac:availability>
+        <fac:equipmentType>picnicFacilities</fac:equipmentType>
+      </fac:supplementalFacility>
+      <prk:layer>0</prk:layer>
+      <prk:type>place</prk:type>
+      <prk:commonComponents>
+        <prk:additionalCharacteristics>
+          <prk:distanceFromPrimaryRoad>82</prk:distanceFromPrimaryRoad>
+        </prk:additionalCharacteristics>
+        <prk:operatingPattern operatingPatternIndex="0" xsi:type="prk:UsageScenario">
+          <prk:type>truckParking</prk:type>
+        </prk:operatingPattern>
+      </prk:commonComponents>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-access-0" version="1" xsi:type="prk:VehicularAccess">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12465846685634</loc:latitude>
+            <loc:longitude>14.61244915391233</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+        <loc:pointAlongLinearElement>
+          <loc:directionRelativeAtPoint>aligned</loc:directionRelativeAtPoint>
+          <loc:linearElement>
+            <loc:roadNumber>D10</loc:roadNumber>
+          </loc:linearElement>
+          <loc:distanceAlongLinearElement xsi:type="loc:DistanceFromLinearElementStart">
+            <loc:distanceAlong>2784</loc:distanceAlong>
+          </loc:distanceAlongLinearElement>
+        </loc:pointAlongLinearElement>
+      </fac:locationReference>
+      <prk:layer>1</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096" version="1"/>
+      <prk:accessType>entryOnly</prk:accessType>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-statisticalGroup" version="1" xsi:type="prk:SubplaceElement">
+      <prk:layer>1</prk:layer>
+      <prk:type>subplaceElement</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096" version="1"/>
+      <prk:subplaceType>statisticsOnly</prk:subplaceType>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-statisticalGroup-car" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>car</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>71</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-statisticalGroup-lorry" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>lorry</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-statisticalGroup-bus" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>bus</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-statisticalGroup-caravan" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>caravan</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-statisticalGroup-motorcycle" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>motorcycle</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-statisticalGroup-refrig" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:loadType>refrigeratedGoods</com:loadType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="restArea-10096-statisticalGroup-van" version="1" xsi:type="prk:SpecificArea">
+      <fac:applicableForVehicles>
+        <com:vehicleType>van</com:vehicleType>
+      </fac:applicableForVehicles>
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096-statisticalGroup" version="1"/>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>0</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parking-100098" version="1" xsi:type="prk:SubplaceElement">
+      <fac:name>
+        <com:values>
+          <com:value lang="cs">D10 Radonice (P)</com:value>
+        </com:values>
+      </fac:name>
+      <fac:externalIdentifier>60072643</fac:externalIdentifier>
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12506247191384</loc:latitude>
+          <loc:longitude>14.61510231381532</loc:longitude>
+        </loc:coordinatesForDisplay>
+      </fac:locationReference>
+      <fac:rates xsi:type="fac:FreeOfCharge"/>
+      <prk:layer>1</prk:layer>
+      <prk:type>subplaceElement</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096" version="1"/>
+      <prk:commonComponents>
+        <prk:safetyStandardClassification>
+          <prk:securityFeature>lighting</prk:securityFeature>
+        </prk:safetyStandardClassification>
+        <prk:operatingPattern operatingPatternIndex="0" xsi:type="prk:UsageScenario">
+          <prk:type>restArea</prk:type>
+        </prk:operatingPattern>
+      </prk:commonComponents>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100390-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100098" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>13</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103729" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124982262421554</loc:latitude>
+          <loc:longitude>14.614636162029285</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12509572270975</loc:latitude>
+            <loc:longitude>14.61489726848902</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103721" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12507777941602</loc:latitude>
+          <loc:longitude>14.615019129329426</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124997332716035</loc:latitude>
+            <loc:longitude>14.614516095835693</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103726" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12501808151927</loc:latitude>
+          <loc:longitude>14.614779774766816</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12505882677132</loc:latitude>
+            <loc:longitude>14.614754327822046</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103732" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12494644242446</loc:latitude>
+          <loc:longitude>14.614492550191073</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.125132619363214</loc:latitude>
+            <loc:longitude>14.615040209187582</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:exclusivelyAssignedFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>personsWithDisabilities</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:exclusivelyAssignedFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103727" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12500614122047</loc:latitude>
+          <loc:longitude>14.614731903854306</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12507112577413</loc:latitude>
+            <loc:longitude>14.614801975086394</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103731" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124958382723264</loc:latitude>
+          <loc:longitude>14.614540421103584</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12512032045816</loc:latitude>
+            <loc:longitude>14.614992561801797</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:exclusivelyAssignedFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>personsWithDisabilities</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:exclusivelyAssignedFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103720" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.1250897188155</loc:latitude>
+          <loc:longitude>14.615067000241936</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12498503359597</loc:latitude>
+            <loc:longitude>14.614468448717119</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103723" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12505389971773</loc:latitude>
+          <loc:longitude>14.614923387504405</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12502193077727</loc:latitude>
+            <loc:longitude>14.614611388759677</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103724" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12504196121756</loc:latitude>
+          <loc:longitude>14.614875516591894</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12503422882739</loc:latitude>
+            <loc:longitude>14.614659034752224</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103730" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12497032212275</loc:latitude>
+          <loc:longitude>14.614588292016094</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12510802165387</loc:latitude>
+            <loc:longitude>14.614944915826253</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103728" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12499420182104</loc:latitude>
+          <loc:longitude>14.614684032941796</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12508342475731</loc:latitude>
+            <loc:longitude>14.614849622374994</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103722" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12506584001653</loc:latitude>
+          <loc:longitude>14.614971258416915</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.125009631696294</loc:latitude>
+            <loc:longitude>14.614563741592557</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103725" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12503002091876</loc:latitude>
+          <loc:longitude>14.614827645679327</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12504652786929</loc:latitude>
+            <loc:longitude>14.61470668196798</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100390-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100391-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100098" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>7</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103738" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12500225704855</loc:latitude>
+          <loc:longitude>14.615032057083795</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.1248383827231</loc:latitude>
+            <loc:longitude>14.61500783412998</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100391-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103735" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124914816865385</loc:latitude>
+          <loc:longitude>14.614970902285336</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12493981512023</loc:latitude>
+            <loc:longitude>14.61508211169188</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100391-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103736" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12494396389286</loc:latitude>
+          <loc:longitude>14.614991287218174</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12490600428669</loc:latitude>
+            <loc:longitude>14.615057352007774</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100391-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103734" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12488567073717</loc:latitude>
+          <loc:longitude>14.614950517352554</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124973625827984</loc:latitude>
+            <loc:longitude>14.615106870024801</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100391-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103739" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12503140317676</loc:latitude>
+          <loc:longitude>14.615052442016633</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12480457187284</loc:latitude>
+            <loc:longitude>14.614983074550391</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100391-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103737" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12497311092039</loc:latitude>
+          <loc:longitude>14.615011672151013</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12487219344758</loc:latitude>
+            <loc:longitude>14.615032592358503</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100391-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103733" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12485652460896</loc:latitude>
+          <loc:longitude>14.614930133319035</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12500743665039</loc:latitude>
+            <loc:longitude>14.615131629778524</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100391-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100396-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100098" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>5</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103785" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.125001382907556</loc:latitude>
+          <loc:longitude>14.61519354024972</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.125017820439716</loc:latitude>
+            <loc:longitude>14.615139233710615</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100396-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103784" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12492478315227</loc:latitude>
+          <loc:longitude>14.61514027790156</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12494192231039</loc:latitude>
+            <loc:longitude>14.615083654873496</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100396-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103783" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12484818339698</loc:latitude>
+          <loc:longitude>14.6150870155534</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12486602403272</loc:latitude>
+            <loc:longitude>14.615028074825881</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100396-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103786" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.125077981763525</loc:latitude>
+          <loc:longitude>14.615246803497257</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.125093718540995</loc:latitude>
+            <loc:longitude>14.615194812723146</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100396-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103787" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12515458151876</loc:latitude>
+          <loc:longitude>14.615300066744737</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12516961673438</loc:latitude>
+            <loc:longitude>14.615250393297108</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100396-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parking-100099" version="1" xsi:type="prk:SubplaceElement">
+      <fac:name>
+        <com:values>
+          <com:value lang="cs">McDonald's Novopacká</com:value>
+        </com:values>
+      </fac:name>
+      <fac:externalIdentifier>60072643</fac:externalIdentifier>
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12461184811971</loc:latitude>
+          <loc:longitude>14.61325815829682</loc:longitude>
+        </loc:coordinatesForDisplay>
+      </fac:locationReference>
+      <fac:rates xsi:type="fac:FreeOfCharge"/>
+      <prk:layer>1</prk:layer>
+      <prk:type>subplaceElement</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096" version="1"/>
+      <prk:commonComponents>
+        <prk:operatingPattern operatingPatternIndex="0" xsi:type="prk:UsageScenario">
+          <prk:type>serviceArea</prk:type>
+        </prk:operatingPattern>
+      </prk:commonComponents>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100392-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100099" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>25</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103745" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12455420311403</loc:latitude>
+          <loc:longitude>14.612785243943904</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12461274726159</loc:latitude>
+            <loc:longitude>14.613266208127001</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103761" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12468491417752</loc:latitude>
+          <loc:longitude>14.613308919171345</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12448290090287</loc:latitude>
+            <loc:longitude>14.612751546750953</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103747" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124570541996945</loc:latitude>
+          <loc:longitude>14.612850703796994</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124596517043116</loc:latitude>
+            <loc:longitude>14.61320187397385</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103744" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12454603367257</loc:latitude>
+          <loc:longitude>14.612752514017359</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12462086262259</loc:latitude>
+            <loc:longitude>14.613298373047323</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103749" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12458688087992</loc:latitude>
+          <loc:longitude>14.612916163650084</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124580286018265</loc:latitude>
+            <loc:longitude>14.613137541437025</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103742" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12452969478966</loc:latitude>
+          <loc:longitude>14.612687055962908</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12463709355834</loc:latitude>
+            <loc:longitude>14.613362705692369</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103764" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124709421602574</loc:latitude>
+          <loc:longitude>14.61340710895098</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12445855397804</loc:latitude>
+            <loc:longitude>14.612655048416496</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103762" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12469308271966</loc:latitude>
+          <loc:longitude>14.61334164909789</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12447478527014</loc:latitude>
+            <loc:longitude>14.61271938062864</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103756" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12464406697018</loc:latitude>
+          <loc:longitude>14.61314527133726</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12452347804167</loc:latitude>
+            <loc:longitude>14.612912377711941</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103755" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12463589752872</loc:latitude>
+          <loc:longitude>14.613112540511395</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12453159362093</loc:latitude>
+            <loc:longitude>14.612944543899182</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103760" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12467674473601</loc:latitude>
+          <loc:longitude>14.61327619014412</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12449101563563</loc:latitude>
+            <loc:longitude>14.612783713071197</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103743" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124537864231115</loc:latitude>
+          <loc:longitude>14.612719784990134</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12462897809493</loc:latitude>
+            <loc:longitude>14.613330539364439</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103748" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12457871233778</loc:latitude>
+          <loc:longitude>14.61288343282422</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12458840153515</loc:latitude>
+            <loc:longitude>14.613169707700035</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103751" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12460321976283</loc:latitude>
+          <loc:longitude>14.612981621704535</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12456405495777</loc:latitude>
+            <loc:longitude>14.613073208943488</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103754" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12462772808726</loc:latitude>
+          <loc:longitude>14.61307981148417</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12453970919123</loc:latitude>
+            <loc:longitude>14.612976710097257</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103746" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12456237345481</loc:latitude>
+          <loc:longitude>14.612817973870449</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124604631651174</loc:latitude>
+            <loc:longitude>14.613234040445555</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103741" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12452152534814</loc:latitude>
+          <loc:longitude>14.612654325137044</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12464405636323</loc:latitude>
+            <loc:longitude>14.61339543158663</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103753" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12461955864575</loc:latitude>
+          <loc:longitude>14.613047081557625</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12454782386165</loc:latitude>
+            <loc:longitude>14.613008876493245</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103763" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12470125306044</loc:latitude>
+          <loc:longitude>14.613374379923755</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12446666962857</loc:latitude>
+            <loc:longitude>14.612687214517155</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103758" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12466040585309</loc:latitude>
+          <loc:longitude>14.61321073029103</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12450724685646</loc:latitude>
+            <loc:longitude>14.612848045369924</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103759" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12466857529455</loc:latitude>
+          <loc:longitude>14.613243461116895</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12449913125047</loc:latitude>
+            <loc:longitude>14.612815879215145</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103752" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12461139010361</loc:latitude>
+          <loc:longitude>14.6130143525304</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12455593941417</loc:latitude>
+            <loc:longitude>14.613041042712952</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103757" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124652236411634</loc:latitude>
+          <loc:longitude>14.613178000364485</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12451536245353</loc:latitude>
+            <loc:longitude>14.61288021153551</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103750" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124595051220695</loc:latitude>
+          <loc:longitude>14.61294889267731</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124572170492485</loc:latitude>
+            <loc:longitude>14.613105375184853</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103740" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124513355906686</loc:latitude>
+          <loc:longitude>14.612621596109818</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124649120994484</loc:latitude>
+            <loc:longitude>14.613429075390647</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100392-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100393-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100099" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>15</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103766" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.1245902983037</loc:latitude>
+          <loc:longitude>14.61343665437812</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124647092163656</loc:latitude>
+            <loc:longitude>14.61341559817242</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>women</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103767" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124581449874086</loc:latitude>
+          <loc:longitude>14.613399611303066</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12464076001901</loc:latitude>
+            <loc:longitude>14.613377238955882</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>women</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103775" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12449676791158</loc:latitude>
+          <loc:longitude>14.613045098552504</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12455162979822</loc:latitude>
+            <loc:longitude>14.613023960430212</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103779" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124423582882116</loc:latitude>
+          <loc:longitude>14.612738721115136</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12447460132557</loc:latitude>
+            <loc:longitude>14.612718651559947</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103769" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12456445898266</loc:latitude>
+          <loc:longitude>14.61332848212379</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12462287749922</loc:latitude>
+            <loc:longitude>14.613306357940163</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>families</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103774" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124505916714725</loc:latitude>
+          <loc:longitude>14.613083395282501</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12456125841223</loc:latitude>
+            <loc:longitude>14.613062124084136</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103777" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12444037412399</loc:latitude>
+          <loc:longitude>14.612809012126263</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12449227394772</loc:latitude>
+            <loc:longitude>14.612788698521921</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103773" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124512901749085</loc:latitude>
+          <loc:longitude>14.613112638537473</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12456861073762</loc:latitude>
+            <loc:longitude>14.613091266901577</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103772" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124522735835626</loc:latitude>
+          <loc:longitude>14.613153810400092</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12457896238717</loc:latitude>
+            <loc:longitude>14.61313229450179</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>families</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103778" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12443273168526</loc:latitude>
+          <loc:longitude>14.612777017845133</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12448423003993</loc:latitude>
+            <loc:longitude>14.612756815092009</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103768" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12457359519533</loc:latitude>
+          <loc:longitude>14.61336672669313</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12463249241916</loc:latitude>
+            <loc:longitude>14.613344469525712</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>women</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103776" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.1244876200077</loc:latitude>
+          <loc:longitude>14.613006800923188</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12454200129192</loc:latitude>
+            <loc:longitude>14.612985798177442</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103770" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12454250833014</loc:latitude>
+          <loc:longitude>14.613236584900505</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.124599772863206</loc:latitude>
+            <loc:longitude>14.613214780238245</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:exclusivelyAssignedFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>personsWithDisabilities</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:exclusivelyAssignedFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103765" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124597395753256</loc:latitude>
+          <loc:longitude>14.61346636887788</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.1246517551346</loc:latitude>
+            <loc:longitude>14.613446568817231</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>women</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103771" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12453335952699</loc:latitude>
+          <loc:longitude>14.613198287271189</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12459014429937</loc:latitude>
+            <loc:longitude>14.613176616523337</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100393-0" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:exclusivelyAssignedFor>
+            <fac:qualification>
+              <fac:userQualification>
+                <fac:userGroup>personsWithDisabilities</fac:userGroup>
+              </fac:userQualification>
+            </fac:qualification>
+          </prk:exclusivelyAssignedFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingGroup-100394-0" version="1" xsi:type="prk:SpecificArea">
+      <prk:layer>2</prk:layer>
+      <prk:type>identifiedArea</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parking-100099" version="1"/>
+      <prk:additionalCharacteristics>
+        <prk:assignment>
+          <prk:applicableFor>
+            <fac:qualification>
+              <fac:vehicleCharacteristics>
+                <com:vehicleType>car</com:vehicleType>
+              </fac:vehicleCharacteristics>
+            </fac:qualification>
+          </prk:applicableFor>
+        </prk:assignment>
+      </prk:additionalCharacteristics>
+      <prk:characteristics>
+        <prk:structureType>offStreetSurface</prk:structureType>
+        <prk:spacesTotal>3</prk:spacesTotal>
+      </prk:characteristics>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103780" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12436213130735</loc:latitude>
+          <loc:longitude>14.613445702457227</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12438836328498</loc:latitude>
+            <loc:longitude>14.613430190483996</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100394-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-105590" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12438291194189</loc:latitude>
+          <loc:longitude>14.613529691941778</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12440892423688</loc:latitude>
+            <loc:longitude>14.613514308918113</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100394-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parkingSpace-103781" version="1" xsi:type="prk:Space">
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.12440428343098</loc:latitude>
+          <loc:longitude>14.61361607452227</loc:longitude>
+        </loc:coordinatesForDisplay>
+        <loc:pointByCoordinates>
+          <loc:pointCoordinates>
+            <loc:latitude>50.12443007138658</loc:latitude>
+            <loc:longitude>14.6136008233202</loc:longitude>
+          </loc:pointCoordinates>
+        </loc:pointByCoordinates>
+      </fac:locationReference>
+      <prk:layer>3</prk:layer>
+      <prk:type>space</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100394-0" version="1"/>
+    </prk:hierarchyElementGeneral>
+		<prk:hierarchyElementGeneral id="parking-100167" version="1" xsi:type="prk:SubplaceElement">
+      <fac:name>
+        <com:values>
+          <com:value lang="cs">Benzina Novopacká</com:value>
+        </com:values>
+      </fac:name>
+      <fac:externalIdentifier>60072643</fac:externalIdentifier>
+      <fac:locationReference xsi:type="loc:PointLocation">
+        <loc:coordinatesForDisplay>
+          <loc:latitude>50.124879956101346</loc:latitude>
+          <loc:longitude>14.614350708781583</loc:longitude>
+        </loc:coordinatesForDisplay>
+      </fac:locationReference>
+      <fac:rates xsi:type="fac:FreeOfCharge"/>
+      <prk:layer>1</prk:layer>
+      <prk:type>subplaceElement</prk:type>
+      <prk:parentId targetClass="fac:FacilityObject" id="restArea-10096" version="1"/>
+      <prk:commonComponents>
+        <prk:operatingPattern operatingPatternIndex="0" xsi:type="prk:UsageScenario">
+          <prk:type>serviceArea</prk:type>
+        </prk:operatingPattern>
+      </prk:commonComponents>
+    </prk:hierarchyElementGeneral>
+	</prk:parkingTable>
+</payload>

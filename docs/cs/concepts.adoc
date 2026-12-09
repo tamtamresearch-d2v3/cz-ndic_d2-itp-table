@@ -316,6 +316,42 @@ Pravidla verzování:
   identifikátor i verzi. Předchozí verze tabulky se už nemění.
 * Krátkodobé změny (uzavření, stavba, obsazenost) nejsou součástí tabulky; poskytuje je stavová publikace.
 
+[[zpracovani]]
+=== Zpracování u odběratele
+
+* *Sestavení odpočívky:* objekty se spojují podle `parentId` (identifikátor a verze nadřízeného objektu).
+  Nadřízený objekt je v tabulce vždy uveden před podřízenými, takže strom lze sestavit jedním průchodem.
+  Služby a vybavení jsou zanořené přímo v odpočívce; služby a vybavení bodu zájmu se k bodu zájmu přiřazují
+  podle `associatedFacility`.
+* *Typ vozidla stání* se odvozuje od fyzické skupiny, do které stání patří; u stání může být navíc skupina
+  uživatelů.
+* *Nová verze tabulky:* každá publikace obsahuje celou tabulku. Objekty se porovnávají podle identifikátoru
+  a verze: stejný identifikátor s vyšší verzí nahrazuje původní objekt, nový identifikátor je nový objekt,
+  objekt, který v nové verzi tabulky chybí, se zrušil. Nezměněné objekty si ponechávají identifikátor i verzi.
+* *Stavová publikace* (`x-format:cz-ndic_d2-itp-situation-v2.0`) odkazuje na identifikátor a verzi tabulky
+  a na objekty tabulky jejich identifikátorem a verzí. Odkazuje-li na jinou verzi tabulky, než má odběratel
+  načtenou, má odběratel načíst aktuální tabulku; stav objektu, který v tabulce není, nelze spárovat.
+* *Neznámé hodnoty:* služby a vybavení typu `other` nesou popis česky a anglicky (viz <<sluzby>>); hodnoty
+  výčtů mimo popis v této dokumentaci (včetně `_extended`) má odběratel bez chyby přeskočit nebo zobrazit
+  obecně.
+* *Polohy* jsou bodové (viz <<polohy>>); pro zobrazení odpočívky stačí `coordinatesForDisplay`, pro navázání na
+  dopravní informace kód ALERT-C, pokud ho odpočívka má.
+
+[[validace]]
+=== Validace
+
+Strukturu zprávy ověřuje W3C XML schéma z balíčku specifikace `{schema-uri}.zip`; vstupním souborem je
+`schema/DATEXII_3_D2Payload.xsd`. Schéma ověří strukturu, datové typy a povolené hodnoty výčtů. Neověří
+pravidla tohoto formátu, která musí zkontrolovat poskytovatel (a může zkontrolovat odběratel):
+
+* hlavičku: `@profileName` = `cz-ndic_d2-itp-table`, `@profileVersion` = `2.1`, `feedType` = identifikátor zdroje,
+* jedinečnost dvojice identifikátor a verze a tvar identifikátorů (viz <<identifikace>>),
+* existenci objektu, na který odkazuje `parentId` nebo `associatedFacility`, včetně verze,
+* úrovně (`layer`) a druhy objektů (`type`) podle hierarchie (viz <<hierarchie>>),
+* u každé odpočívky alespoň jeden vjezd, jednu statistickou lokalitu se sedmi logickými skupinami a shodu počtu
+  míst logické skupiny se součtem fyzických skupin téhož typu vozidla,
+* popisy služeb a vybavení typu `other` ze seznamu v <<sluzby>>.
+
 [[polohy]]
 == Popisování poloh
 
