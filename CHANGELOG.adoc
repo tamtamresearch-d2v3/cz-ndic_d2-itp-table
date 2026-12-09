@@ -5,7 +5,10 @@
 
 * Hlavička zprávy jednotně s ostatními formáty NDIC: formát identifikují atributy kořene `@profileName`
   (`cz-ndic_d2-itp-table`) a `@profileVersion` (`2.1`), `feedType` nese identifikátor zdroje z registru NAP
-  (`x-source:cz-ndic_d2-itp-table-v2`), `feedDescription` se neuvádí. Schéma ani výběr se nemění.
+  (`x-source:cz-ndic_d2-itp-table-v2`), `feedDescription` se neuvádí.
+* Výběr a schéma zúženy na obsah, který tabulka skutečně publikuje: vypnuto 128 nepoužitých tříd, 66 nepoužitých
+  volitelných členů a literály, které vylučuje dokumentace. Číselníky služeb, vybavení a skupin uživatelů zůstávají
+  celé. Data verze 2.0 tím nejsou dotčena, vypnuté části nikdy neobsahovala.
 * Pevný seznam kategorií vybavení zapisovaných jako `other` s popisem v češtině a angličtině (lavička, směnárna,
   vysavač, cvičební prvky, el. přípojka 400 V a 230 V, dobíjecí kiosek, přebalovací koutek, WC s přebalovacím koutkem).
 * Vzorek Vražné (P, L) podle GN 2026.06.

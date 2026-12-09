@@ -1,18 +1,10 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
-<xs:schema elementFormDefault="qualified" attributeFormDefault="unqualified" xmlns:fac="http://datex2.eu/schema/3/facilities" version="3.4" targetNamespace="http://datex2.eu/schema/3/facilities" xmlns:com="http://datex2.eu/schema/3/common" xmlns:loc="http://datex2.eu/schema/3/locationReferencing" xmlns:egi="http://datex2.eu/schema/3/energyInfrastructure" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:import namespace="http://datex2.eu/schema/3/energyInfrastructure" schemaLocation="DATEXII_3_EnergyInfrastructure.xsd" />
+<xs:schema elementFormDefault="qualified" attributeFormDefault="unqualified" xmlns:fac="http://datex2.eu/schema/3/facilities" version="3.4" targetNamespace="http://datex2.eu/schema/3/facilities" xmlns:com="http://datex2.eu/schema/3/common" xmlns:loc="http://datex2.eu/schema/3/locationReferencing" xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <xs:import namespace="http://datex2.eu/schema/3/locationReferencing" schemaLocation="DATEXII_3_LocationReferencing.xsd" />
   <xs:import namespace="http://datex2.eu/schema/3/common" schemaLocation="DATEXII_3_Common.xsd" />
   <xs:complexType name="_AvailabilityEnum">
     <xs:simpleContent>
       <xs:extension base="fac:AvailabilityEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_CredentialTypeEnum">
-    <xs:simpleContent>
-      <xs:extension base="fac:CredentialTypeEnum">
         <xs:attribute name="_extendedValue" type="xs:string" />
       </xs:extension>
     </xs:simpleContent>
@@ -38,104 +30,6 @@
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
-  <xs:complexType name="_OperatingHoursSpecificationVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="fac:OperatingHoursSpecification" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="_OperatingHoursTableVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="fac:OperatingHoursTable" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="_OrganisationSpecificationVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="fac:OrganisationSpecification" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="_OrganisationTableVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="fac:OrganisationTable" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="_OrganisationVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="fac:Organisation" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="_PaymentBrandsEnum">
-    <xs:simpleContent>
-      <xs:extension base="fac:PaymentBrandsEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_PaymentTimingEnum">
-    <xs:simpleContent>
-      <xs:extension base="fac:PaymentTimingEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_RateAvailabilityTypeEnum">
-    <xs:simpleContent>
-      <xs:extension base="fac:RateAvailabilityTypeEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_RateLineTypeEnum">
-    <xs:simpleContent>
-      <xs:extension base="fac:RateLineTypeEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_RateMatrixVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="fac:RateMatrix" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="_RateTableVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="fac:RateTable" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="_RateTypeEnum">
-    <xs:simpleContent>
-      <xs:extension base="fac:RateTypeEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_RateUsageConditionsTypeEnum">
-    <xs:simpleContent>
-      <xs:extension base="fac:RateUsageConditionsTypeEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_RightTypeEnum">
-    <xs:simpleContent>
-      <xs:extension base="fac:RightTypeEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
   <xs:complexType name="_ServiceFacilityTypeEnum">
     <xs:simpleContent>
       <xs:extension base="fac:ServiceFacilityTypeEnum">
@@ -150,181 +44,286 @@
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
-  <xs:complexType name="AmountInCurrency">
-    <xs:sequence>
-      <xs:element name="currencyValue" type="fac:AmountOfMoney" minOccurs="1" maxOccurs="1" />
-      <xs:element name="currencyType" type="fac:CurrencyCode" minOccurs="1" maxOccurs="1" />
-      <xs:element name="_amountInCurrencyExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:simpleType name="AmountOfMoney">
-    <xs:restriction base="com:Decimal">
-      <xs:totalDigits value="8" />
-      <xs:fractionDigits value="2" />
-    </xs:restriction>
-  </xs:simpleType>
   <xs:complexType name="AssociatedFacility">
+    <xs:annotation>
+      <xs:documentation>Infrastructure this site is associated with, i.e. they are located on the same property and may share entrance and exit.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="facilityReference" type="fac:_FacilityObjectVersionedReference" minOccurs="0" maxOccurs="1" />
+      <xs:element name="facilityReference" type="fac:_FacilityObjectVersionedReference" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>A reference to the associated facility.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="_associatedFacilityExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
   <xs:simpleType name="AvailabilityEnum">
+    <xs:annotation>
+      <xs:documentation>An enumeration which states if something is available or not.</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="available" />
-      <xs:enumeration value="notAvailable" />
-      <xs:enumeration value="unknown" />
+      <xs:enumeration value="available">
+        <xs:annotation>
+          <xs:documentation>The element in question is available.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="notAvailable">
+        <xs:annotation>
+          <xs:documentation>The element in question is not available.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="unknown">
+        <xs:annotation>
+          <xs:documentation>There is no information about whether the element in question is available or not.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
-  <xs:complexType name="BrandsAcceptedCodeList">
-    <xs:sequence>
-      <xs:element name="brandsAcceptedList" type="fac:_PaymentBrandsEnum" minOccurs="1" maxOccurs="1" />
-      <xs:element name="_brandsAcceptedCodeListExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="BrandsAcceptedText">
-    <xs:sequence>
-      <xs:element name="brandsAccepted" type="com:String" minOccurs="1" maxOccurs="1" />
-      <xs:element name="_brandsAcceptedTextExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="ClosureInformation">
-    <xs:sequence>
-      <xs:element name="permananentlyClosed" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-      <xs:element name="temporarilyClosed" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-      <xs:element name="closedFrom" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-      <xs:element name="temporarilyClosedUntil" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-      <xs:element name="_closureInformationExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:complexType name="ContactInformation">
+    <xs:annotation>
+      <xs:documentation>Contact information</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="language" type="com:Language" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="telephoneNumber" type="com:String" minOccurs="0" maxOccurs="1" />
-      <xs:element name="faxNumber" type="com:String" minOccurs="0" maxOccurs="1" />
-      <xs:element name="eMail" type="com:String" minOccurs="0" maxOccurs="1" />
+      <xs:element name="telephoneNumber" type="com:String" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>Telephone number, which can be a general number or the number of a specific contact person.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="eMail" type="com:String" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>E-Mail address, which can be a general mail address or the mail address of a specific contact person.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="_contactInformationExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="ContactPerson">
-    <xs:complexContent>
-      <xs:extension base="fac:ContactInformation">
-        <xs:sequence>
-          <xs:element name="name" type="com:String" minOccurs="1" maxOccurs="1" />
-          <xs:element name="firstName" type="com:String" minOccurs="0" maxOccurs="1" />
-          <xs:element name="title" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-          <xs:element name="position" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-          <xs:element name="_contactPersonExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="Credential">
-    <xs:sequence>
-      <xs:element name="type" type="fac:_CredentialTypeEnum" minOccurs="1" maxOccurs="1" />
-      <xs:element name="otherType" type="com:String" minOccurs="0" maxOccurs="1" />
-      <xs:element name="_credentialExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="CredentialAssigned">
-    <xs:complexContent>
-      <xs:extension base="fac:Credential">
-        <xs:sequence>
-          <xs:element name="localIdentifier" type="com:String" minOccurs="0" maxOccurs="1" />
-          <xs:element name="issuer" type="fac:_OrganisationVersionedReference" minOccurs="1" maxOccurs="1" />
-          <xs:element name="_credentialAssignedExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:simpleType name="CredentialTypeEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="hangtag" />
-      <xs:enumeration value="permit" />
-      <xs:enumeration value="licensePlate" />
-      <xs:enumeration value="ticket" />
-      <xs:enumeration value="eticket" />
-      <xs:enumeration value="barcode" />
-      <xs:enumeration value="bluetooth" />
-      <xs:enumeration value="rfid" />
-      <xs:enumeration value="qrCode" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="CurrencyCode">
-    <xs:restriction base="com:String">
-      <xs:pattern value="[A-Z][A-Z][A-Z]" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:complexType name="Dimension">
-    <xs:sequence>
-      <xs:element name="length" type="com:MetresAsFloat" minOccurs="0" maxOccurs="1" />
-      <xs:element name="width" type="com:MetresAsFloat" minOccurs="0" maxOccurs="1" />
-      <xs:element name="height" type="com:MetresAsFloat" minOccurs="0" maxOccurs="1" />
-      <xs:element name="usableArea" type="fac:SquareMetres" minOccurs="0" maxOccurs="1" />
-      <xs:element name="_dimensionExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:simpleType name="Duration">
-    <xs:restriction base="xs:duration" />
-  </xs:simpleType>
   <xs:complexType name="Eligibility">
+    <xs:annotation>
+      <xs:documentation>Class support concepts for defining eligibility criteria.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="eligibilityName" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="description" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
       <xs:element name="qualification" type="fac:Qualification" minOccurs="0" maxOccurs="unbounded" />
       <xs:element name="_eligibilityExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
   <xs:simpleType name="EquipmentTypeEnum">
+    <xs:annotation>
+      <xs:documentation>Types of equipment.</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="bikeParking" />
-      <xs:enumeration value="cashMachine" />
-      <xs:enumeration value="copyMachineOrService" />
-      <xs:enumeration value="defibrillator" />
-      <xs:enumeration value="dsrcReceiver" />
-      <xs:enumeration value="dumpingStation" />
-      <xs:enumeration value="electricChargingStation" />
-      <xs:enumeration value="elevator" />
-      <xs:enumeration value="faxMachineOrService" />
-      <xs:enumeration value="fireExtinguisher" />
-      <xs:enumeration value="fireHose" />
-      <xs:enumeration value="fireHydrant" />
-      <xs:enumeration value="firstAidEquipment" />
-      <xs:enumeration value="iceFreeScaffold" />
-      <xs:enumeration value="informationPoint" />
-      <xs:enumeration value="informationStele" />
-      <xs:enumeration value="internetTerminal" />
-      <xs:enumeration value="internetWireless" />
-      <xs:enumeration value="luggageLocker" />
-      <xs:enumeration value="paymentMachine" />
-      <xs:enumeration value="picnicFacilities" />
-      <xs:enumeration value="playground" />
-      <xs:enumeration value="publicCardPhone" />
-      <xs:enumeration value="publicCoinPhone" />
-      <xs:enumeration value="publicPhone" />
-      <xs:enumeration value="refuseBin" />
-      <xs:enumeration value="safeDeposit" />
-      <xs:enumeration value="shelter" />
-      <xs:enumeration value="shower" />
-      <xs:enumeration value="snowAndIceRemovalEquipment" />
-      <xs:enumeration value="toilet" />
-      <xs:enumeration value="tollTerminal" />
-      <xs:enumeration value="tyreAirPressureEquipment" />
-      <xs:enumeration value="waterBasin" />
-      <xs:enumeration value="vendingMachine" />
-      <xs:enumeration value="waterSupply" />
-      <xs:enumeration value="wasteDisposal" />
-      <xs:enumeration value="waterTap" />
-      <xs:enumeration value="none" />
-      <xs:enumeration value="unknown" />
-      <xs:enumeration value="other" />
+      <xs:enumeration value="bikeParking">
+        <xs:annotation>
+          <xs:documentation>Bike parking.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="cashMachine">
+        <xs:annotation>
+          <xs:documentation>Cash machine.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="copyMachineOrService">
+        <xs:annotation>
+          <xs:documentation>A possibility to create copies of documents.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="defibrillator">
+        <xs:annotation>
+          <xs:documentation>Medical equipment to provide first aid after heart attacks.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="dsrcReceiver">
+        <xs:annotation>
+          <xs:documentation>A system to manage digital short range communication (radio beacon transceivers), e.g. for tolling roadside equipment.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="dumpingStation">
+        <xs:annotation>
+          <xs:documentation>Possibility to get rid of sewage (especially for motorhomes).</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="electricChargingStation">
+        <xs:annotation>
+          <xs:documentation>For charging vehicles, motorhome supply etc. The quantity attribute specifies the number of charging stations.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="elevator">
+        <xs:annotation>
+          <xs:documentation>Indication of the availability of elevators.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="faxMachineOrService">
+        <xs:annotation>
+          <xs:documentation>A possibility to send and/or receive faxes.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="fireExtinguisher">
+        <xs:annotation>
+          <xs:documentation>Fire extinguisher</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="fireHose">
+        <xs:annotation>
+          <xs:documentation>A hose for water transport in case of fire.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="fireHydrant">
+        <xs:annotation>
+          <xs:documentation>Fire hydrant</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="firstAidEquipment">
+        <xs:annotation>
+          <xs:documentation>Equipment to support first aid on injured people. Note that 'defibrillator' is a separate literal.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="iceFreeScaffold">
+        <xs:annotation>
+          <xs:documentation>A technical equipment to remove ice and snow from the roof of lorries.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="informationPoint">
+        <xs:annotation>
+          <xs:documentation>An information point with employees.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="informationStele">
+        <xs:annotation>
+          <xs:documentation>An unmanned information point.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="internetTerminal">
+        <xs:annotation>
+          <xs:documentation>Public internet terminal. Charges may be specified using the TariffsAndPayment section.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="internetWireless">
+        <xs:annotation>
+          <xs:documentation>Public wireless internet. Specifying an amount would be the number of hotspots/access points. Charges may be specified using the TariffsAndPayment section.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="luggageLocker">
+        <xs:annotation>
+          <xs:documentation>Possibility to deposit luggage in a safe way.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="paymentMachine">
+        <xs:annotation>
+          <xs:documentation>A payment machine, for example a parking ticket machine.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="picnicFacilities">
+        <xs:annotation>
+          <xs:documentation>Indication of whether any picnicking facilities, such as tables, chairs and shaded areas, are available.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="playground">
+        <xs:annotation>
+          <xs:documentation>A playground for children.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="publicCardPhone">
+        <xs:annotation>
+          <xs:documentation>Indicates whether there is a public telephone available that can be used with a card.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="publicCoinPhone">
+        <xs:annotation>
+          <xs:documentation>Indicates whether there is a public telephone available that can be used with coins.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="publicPhone">
+        <xs:annotation>
+          <xs:documentation>Indicates whether there is a public telephone available.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="refuseBin">
+        <xs:annotation>
+          <xs:documentation>Refuse bins for small amounts of garbage (see also 'wasteDisposal').</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="safeDeposit">
+        <xs:annotation>
+          <xs:documentation>A possibility to store valuable possession in a safe way. </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="shelter">
+        <xs:annotation>
+          <xs:documentation>A shelter (against wind, sun, ....).</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="shower">
+        <xs:annotation>
+          <xs:documentation>Indicates whether there are shower facilities available.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="snowAndIceRemovalEquipment">
+        <xs:annotation>
+          <xs:documentation>Equipment to remove snow and ice.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="toilet">
+        <xs:annotation>
+          <xs:documentation>Indicates whether there are toilets available.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="tollTerminal">
+        <xs:annotation>
+          <xs:documentation>A terminal, where toll charges can be paid manually (this does not mean a toll gate on the road)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="tyreAirPressureEquipment">
+        <xs:annotation>
+          <xs:documentation>Equipment to measure and refill tyre air pressure.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="waterBasin">
+        <xs:annotation>
+          <xs:documentation>A water basin to wash hands, clothes or dishes.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="vendingMachine">
+        <xs:annotation>
+          <xs:documentation>A vending machine for snacks, coffee etc. (without manpower).</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="waterSupply">
+        <xs:annotation>
+          <xs:documentation>Supply of fresh water, e.g. for motorhomes.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="wasteDisposal">
+        <xs:annotation>
+          <xs:documentation>Possibility to get rid of waste in a legal way (e.g. for truckers or motorhomes). Normal refuse bins are not intended here.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="waterTap">
+        <xs:annotation>
+          <xs:documentation>Fresh water out of a tap.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="none">
+        <xs:annotation>
+          <xs:documentation>None.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="unknown">
+        <xs:annotation>
+          <xs:documentation>Unknown.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="other">
+        <xs:annotation>
+          <xs:documentation>Some other equipment. Use the description attribute to specify it.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
   <xs:complexType name="Facility" abstract="true">
+    <xs:annotation>
+      <xs:documentation>Provides information about a facility, which may represent any kind of site, building, or structure, and may be a composite facility that includes supplemental facilities.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:FacilityObject">
         <xs:sequence>
@@ -335,25 +334,53 @@
     </xs:complexContent>
   </xs:complexType>
   <xs:complexType name="FacilityObject" abstract="true">
+    <xs:annotation>
+      <xs:documentation>Provides information about a facility object, which may represent any kind of site, building, or structure, including those which supplement a main facility.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="name" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="alias" type="com:MultilingualString" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="externalIdentifier" type="com:String" minOccurs="0" maxOccurs="1" />
-      <xs:element name="lastUpdated" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-      <xs:element name="description" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="additionalInformation" type="com:MultilingualString" minOccurs="0" maxOccurs="unbounded" />
+      <xs:element name="name" type="com:MultilingualString" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>The name of this facility.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="externalIdentifier" type="com:String" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>An external identifier for this facility.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="lastUpdated" type="com:DateTime" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>Information on the time when the information has been updated the last time</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="description" type="com:MultilingualString" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>A description for this facility.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="operatingHours" type="fac:OperatingHours" minOccurs="0" />
       <xs:element name="locationReference" type="loc:LocationReference" minOccurs="0" />
-      <xs:element name="operator" type="fac:Organisation" minOccurs="0" />
+      <xs:element name="operator" type="fac:Organisation" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>The operator of this facility.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="associatedFacility" type="fac:AssociatedFacility" minOccurs="0" maxOccurs="unbounded" />
       <xs:element name="rates" type="fac:Rates" minOccurs="0" />
-      <xs:element name="applicableForVehicles" type="com:VehicleCharacteristics" minOccurs="0" maxOccurs="unbounded" />
+      <xs:element name="applicableForVehicles" type="com:VehicleCharacteristics" minOccurs="0" maxOccurs="unbounded">
+        <xs:annotation>
+          <xs:documentation>A set of vehicles, for which this facility is appropriate, specified by its characteristics.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="_facilityObjectExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
     <xs:attribute name="id" type="xs:string" use="required" />
     <xs:attribute name="version" type="xs:string" use="required" />
   </xs:complexType>
   <xs:complexType name="FreeOfCharge">
+    <xs:annotation>
+      <xs:documentation>There are no rates or fees to be paid.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:Rates">
         <xs:sequence>
@@ -363,6 +390,9 @@
     </xs:complexContent>
   </xs:complexType>
   <xs:complexType name="GeneralRateInformation">
+    <xs:annotation>
+      <xs:documentation>Some general rates and payment information without specifying rates as such.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:Rates">
         <xs:sequence>
@@ -372,21 +402,67 @@
     </xs:complexContent>
   </xs:complexType>
   <xs:simpleType name="MeansOfPaymentEnum">
+    <xs:annotation>
+      <xs:documentation>Means of payment</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="paymentCreditCard" />
-      <xs:enumeration value="cashBillsOnly" />
-      <xs:enumeration value="cashCoinsOnly" />
-      <xs:enumeration value="tollTag" />
-      <xs:enumeration value="mobileAccount" />
-      <xs:enumeration value="cashCoinsAndBills" />
-      <xs:enumeration value="prepay" />
-      <xs:enumeration value="paymentDebitCard" />
-      <xs:enumeration value="paymentValueCard" />
-      <xs:enumeration value="unknown" />
+      <xs:enumeration value="paymentCreditCard">
+        <xs:annotation>
+          <xs:documentation>Payment by electronic payment credit card which is a small plastic card issued by a bank, building society, or other financial institution (ISO/IEC 7813 and other related standards), allowing the holder to purchase goods or services on credit.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="cashBillsOnly">
+        <xs:annotation>
+          <xs:documentation>Cash payment using bills only.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="cashCoinsOnly">
+        <xs:annotation>
+          <xs:documentation>Cash payment with coins only.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="tollTag">
+        <xs:annotation>
+          <xs:documentation>Toll tag (RFID) or similar, with associated account.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="mobileAccount">
+        <xs:annotation>
+          <xs:documentation>Payment method using an app or other functions typically via a smartphone to a linked bank or card account.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="cashCoinsAndBills">
+        <xs:annotation>
+          <xs:documentation>Cash payment using bills and/or coins only.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="prepay">
+        <xs:annotation>
+          <xs:documentation>Advanced payment for parking right.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="paymentDebitCard">
+        <xs:annotation>
+          <xs:documentation>Payment by electronic payment debit card which is a small plastic card (ISO/IEC 7813 and other related standards), allowing the holder to transfer money electronically from their bank account when making a purchase.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="paymentValueCard">
+        <xs:annotation>
+          <xs:documentation>Payment by electronic payment debit card which is a small plastic card (ISO/IEC 7813 and other related standards) with a monetary value stored on the card itself, that may not be linked to an external account maintained by a financial institution.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="unknown">
+        <xs:annotation>
+          <xs:documentation>Unknown.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
   <xs:complexType name="OpenAllHours">
+    <xs:annotation>
+      <xs:documentation>Open or available all the time (24/7)</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:OperatingHours">
         <xs:sequence>
@@ -396,66 +472,39 @@
     </xs:complexContent>
   </xs:complexType>
   <xs:complexType name="OperatingHours" abstract="true">
+    <xs:annotation>
+      <xs:documentation>Operating hours, either by reference or by specification.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="closureInformation" type="fac:ClosureInformation" minOccurs="0" />
       <xs:element name="_operatingHoursExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="OperatingHoursByReference">
-    <xs:complexContent>
-      <xs:extension base="fac:OperatingHours">
-        <xs:sequence>
-          <xs:element name="operatingHoursReference" type="fac:_OperatingHoursSpecificationVersionedReference" minOccurs="1" maxOccurs="1" />
-          <xs:element name="operatingHoursTableReference" type="fac:_OperatingHoursTableVersionedReference" minOccurs="0" maxOccurs="1" />
-          <xs:element name="_operatingHoursByReferenceExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="OperatingHoursSpecification">
-    <xs:complexContent>
-      <xs:extension base="fac:OperatingHours">
-        <xs:sequence>
-          <xs:element name="lastUpdated" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-          <xs:element name="label" type="com:String" minOccurs="0" maxOccurs="1" />
-          <xs:element name="operatingAllYear" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-          <xs:element name="urlLinkAddress" type="com:Url" minOccurs="0" maxOccurs="1" />
-          <xs:element name="overallPeriod" type="com:OverallPeriod" />
-          <xs:element name="_operatingHoursSpecificationExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-        <xs:attribute name="id" type="xs:string" use="required" />
-        <xs:attribute name="version" type="xs:string" use="required" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
   <xs:complexType name="Organisation" abstract="true">
+    <xs:annotation>
+      <xs:documentation>Information about an organisation including its units and contact information.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="generalTimeValidity" type="com:OverallPeriod" minOccurs="0" />
       <xs:element name="_organisationExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="OrganisationByReference">
-    <xs:complexContent>
-      <xs:extension base="fac:Organisation">
-        <xs:sequence>
-          <xs:element name="organisationReference" type="fac:_OrganisationSpecificationVersionedReference" minOccurs="1" maxOccurs="1" />
-          <xs:element name="organisationTableReference" type="fac:_OrganisationTableVersionedReference" minOccurs="0" maxOccurs="1" />
-          <xs:element name="_organisationByReferenceExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
   <xs:complexType name="OrganisationSpecification">
+    <xs:annotation>
+      <xs:documentation>Specification of an organisation. It must contain at least one unit.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:Organisation">
         <xs:sequence>
-          <xs:element name="lastUpdated" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-          <xs:element name="name" type="com:MultilingualString" minOccurs="1" maxOccurs="1" />
-          <xs:element name="externalCode" type="com:String" minOccurs="0" maxOccurs="1" />
-          <xs:element name="legalName" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-          <xs:element name="publishingAgreement" type="com:Boolean" minOccurs="0" maxOccurs="1" />
+          <xs:element name="name" type="com:MultilingualString" minOccurs="1" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>Name of the organisation.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="publishingAgreement" type="com:Boolean" minOccurs="0" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>Indication whether the organisation accepted publishing its information.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
           <xs:element name="organisationUnit" type="fac:OrganisationUnit" maxOccurs="unbounded" />
-          <xs:element name="subOrganisation" type="fac:Organisation" minOccurs="0" maxOccurs="unbounded" />
           <xs:element name="_organisationSpecificationExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
         <xs:attribute name="id" type="xs:string" use="required" />
@@ -464,324 +513,269 @@
     </xs:complexContent>
   </xs:complexType>
   <xs:complexType name="OrganisationUnit">
+    <xs:annotation>
+      <xs:documentation>A unit within the organisation, which has got seperate location, operating hours, address and/or contacts.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="name" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="function" type="com:MultilingualString" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="locationReference" type="loc:LocationReference" minOccurs="0" />
       <xs:element name="contactInformation" type="fac:ContactInformation" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="operatingHours" type="fac:OperatingHours" minOccurs="0" />
       <xs:element name="_organisationUnitExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
-  <xs:simpleType name="PaymentBrandsEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="americanExpress" />
-      <xs:enumeration value="applePay" />
-      <xs:enumeration value="cirrus" />
-      <xs:enumeration value="dinersClub" />
-      <xs:enumeration value="discoverCard" />
-      <xs:enumeration value="giroCard" />
-      <xs:enumeration value="maestro" />
-      <xs:enumeration value="masterCard" />
-      <xs:enumeration value="visa" />
-      <xs:enumeration value="vpay" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
   <xs:complexType name="PaymentMethod">
+    <xs:annotation>
+      <xs:documentation>Provides information on the means of payment available</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="paymentMeans" type="fac:_MeansOfPaymentEnum" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="paymentMode" type="fac:_PaymentTimingEnum" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="brandsAcceptedText" type="fac:BrandsAcceptedText" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="brandsAcceptedCodeList" type="fac:BrandsAcceptedCodeList" minOccurs="0" maxOccurs="unbounded" />
+      <xs:element name="paymentMeans" type="fac:_MeansOfPaymentEnum" minOccurs="0" maxOccurs="unbounded">
+        <xs:annotation>
+          <xs:documentation>The means of payment available</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="_paymentMethodExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
-  <xs:simpleType name="PaymentTimingEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="prepay" />
-      <xs:enumeration value="payOnEntry" />
-      <xs:enumeration value="payPriorToExit" />
-      <xs:enumeration value="payAfterExit" />
-      <xs:enumeration value="payAndExit" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
   <xs:complexType name="Qualification">
+    <xs:annotation>
+      <xs:documentation>A singular set of criteria used to test eligibility for use of a rate table.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
       <xs:element name="vehicleCharacteristics" type="com:VehicleCharacteristics" minOccurs="0" maxOccurs="unbounded" />
       <xs:element name="userQualification" type="fac:UserQualification" minOccurs="0" maxOccurs="unbounded" />
       <xs:element name="_qualificationExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
-  <xs:simpleType name="RateAvailabilityTypeEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="private" />
-      <xs:enumeration value="public" />
-      <xs:enumeration value="restricted" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:complexType name="RateDiscount">
-    <xs:sequence>
-      <xs:element name="discountRate" type="com:Percentage" minOccurs="0" maxOccurs="1" />
-      <xs:element name="fixedValue" type="fac:AmountInCurrency" minOccurs="0" />
-      <xs:element name="_rateDiscountExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="RateEligibility">
-    <xs:sequence>
-      <xs:element name="priority" type="com:Integer" minOccurs="0" maxOccurs="1" />
-      <xs:element name="combinable" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-      <xs:element name="rateDiscount" type="fac:RateDiscount" minOccurs="0" />
-      <xs:element name="eligibility" type="fac:Eligibility" />
-      <xs:element name="rightSpecification" type="fac:RightSpecification" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="_rateEligibilityExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="RateLine">
-    <xs:sequence>
-      <xs:element name="rateLineType" type="fac:_RateLineTypeEnum" minOccurs="1" maxOccurs="1" />
-      <xs:element name="description" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="durationStart" type="com:Time" minOccurs="0" maxOccurs="1" />
-      <xs:element name="durationEnd" type="com:Time" minOccurs="0" maxOccurs="1" />
-      <xs:element name="incrementPeriod" type="fac:Duration" minOccurs="0" maxOccurs="1" />
-      <xs:element name="value" type="fac:AmountOfMoney" minOccurs="1" maxOccurs="1" />
-      <xs:element name="minValue" type="fac:AmountOfMoney" minOccurs="0" maxOccurs="1" />
-      <xs:element name="maxValue" type="fac:AmountOfMoney" minOccurs="0" maxOccurs="1" />
-      <xs:element name="usageCondition" type="fac:_RateUsageConditionsTypeEnum" minOccurs="0" maxOccurs="1" />
-      <xs:element name="_rateLineExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-    <xs:attribute name="sequence" type="com:Integer" use="required" />
-  </xs:complexType>
-  <xs:complexType name="RateLineCollection">
-    <xs:sequence>
-      <xs:element name="applicableCurrency" type="fac:CurrencyCode" minOccurs="0" maxOccurs="1" />
-      <xs:element name="minValueCollection" type="fac:AmountOfMoney" minOccurs="0" maxOccurs="1" />
-      <xs:element name="maxValueCollection" type="fac:AmountOfMoney" minOccurs="0" maxOccurs="1" />
-      <xs:element name="validStart" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-      <xs:element name="validEnd" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-      <xs:element name="minTime" type="fac:Duration" minOccurs="0" maxOccurs="1" />
-      <xs:element name="maxTime" type="fac:Duration" minOccurs="0" maxOccurs="1" />
-      <xs:element name="resetTime" type="com:Time" minOccurs="0" maxOccurs="1" />
-      <xs:element name="taxIncluded" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-      <xs:element name="taxRate" type="com:Percentage" minOccurs="0" maxOccurs="1" />
-      <xs:element name="taxValue" type="fac:AmountOfMoney" minOccurs="0" maxOccurs="1" />
-      <xs:element name="relativeTimes" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-      <xs:element name="rateLine" type="fac:RateLine" maxOccurs="unbounded" />
-      <xs:element name="_rateLineCollectionExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-    <xs:attribute name="collectionSequence" type="com:Integer" use="required" />
-  </xs:complexType>
-  <xs:simpleType name="RateLineTypeEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="flatRate" />
-      <xs:enumeration value="incrementingRate" />
-      <xs:enumeration value="flatRateTier" />
-      <xs:enumeration value="perUnit" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
   <xs:complexType name="Rates" abstract="true">
+    <xs:annotation>
+      <xs:documentation>Information about rates, either by reference or by a table specification.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="applicableCurrency" type="fac:CurrencyCode" minOccurs="0" maxOccurs="unbounded" />
       <xs:element name="paymentMethod" type="fac:PaymentMethod" minOccurs="0" />
-      <xs:element name="overallPeriod" type="com:OverallPeriod" minOccurs="0" />
-      <xs:element name="energyPricingPolicy" type="egi:EnergyPricingPolicy" minOccurs="0" />
       <xs:element name="_ratesExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="RatesByReference">
-    <xs:complexContent>
-      <xs:extension base="fac:Rates">
-        <xs:sequence>
-          <xs:element name="rateTableReference" type="fac:_RateTableVersionedReference" minOccurs="1" maxOccurs="1" />
-          <xs:element name="rateMatrixReference" type="fac:_RateMatrixVersionedReference" minOccurs="0" maxOccurs="1" />
-          <xs:element name="_ratesByReferenceExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="RateTable">
-    <xs:complexContent>
-      <xs:extension base="fac:Rates">
-        <xs:sequence>
-          <xs:element name="lastUpdated" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-          <xs:element name="rateTableName" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-          <xs:element name="activeTimes" type="fac:Duration" minOccurs="0" maxOccurs="unbounded" />
-          <xs:element name="availability" type="fac:_RateAvailabilityTypeEnum" minOccurs="0" maxOccurs="1" />
-          <xs:element name="rateResponsibleParty" type="fac:_OrganisationVersionedReference" minOccurs="0" maxOccurs="1" />
-          <xs:element name="rateSupersedeLink" type="fac:_RateTableVersionedReference" minOccurs="0" maxOccurs="1" />
-          <xs:element name="validation" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-          <xs:element name="rateType" type="fac:_RateTypeEnum" minOccurs="0" maxOccurs="1" />
-          <xs:element name="validityStart" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-          <xs:element name="validityEnd" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-          <xs:element name="additionalInformation" type="com:Url" minOccurs="0" maxOccurs="1" />
-          <xs:element name="rateLineCollection" type="fac:RateLineCollection" minOccurs="0" maxOccurs="unbounded" />
-          <xs:element name="rateEligibility" type="fac:RateEligibility" minOccurs="0" />
-          <xs:element name="_rateTableExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-        <xs:attribute name="id" type="xs:string" use="required" />
-        <xs:attribute name="version" type="xs:string" use="required" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:simpleType name="RateTypeEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="contract" />
-      <xs:enumeration value="daily" />
-      <xs:enumeration value="event" />
-      <xs:enumeration value="hourly" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="RateUsageConditionsTypeEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="fixedDuration" />
-      <xs:enumeration value="fixedNumber" />
-      <xs:enumeration value="once" />
-      <xs:enumeration value="unlimited" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:complexType name="RelativeTimeRates">
-    <xs:complexContent>
-      <xs:extension base="fac:RateLineCollection">
-        <xs:sequence>
-          <xs:element name="referenceTimeStart" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-          <xs:element name="referenceTimeEnd" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-          <xs:element name="_relativeTimeRatesExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="RightSpecification">
-    <xs:sequence>
-      <xs:element name="type" type="fac:_RightTypeEnum" minOccurs="0" maxOccurs="1" />
-      <xs:element name="description" type="com:MultilingualString" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="expiry" type="com:DateTime" minOccurs="0" maxOccurs="1" />
-      <xs:element name="financialReference" type="com:String" minOccurs="0" maxOccurs="1" />
-      <xs:element name="issuer" type="fac:_OrganisationVersionedReference" minOccurs="0" maxOccurs="1" />
-      <xs:element name="noFeeToUse" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-      <xs:element name="credential" type="fac:Credential" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="validity" type="com:Validity" minOccurs="0" />
-      <xs:element name="_rightSpecificationExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:simpleType name="RightTypeEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="oneTimeUseParking" />
-      <xs:enumeration value="permitParking" />
-      <xs:enumeration value="loadingUnloading" />
-      <xs:enumeration value="setdownPickup" />
-      <xs:enumeration value="waiting" />
-      <xs:enumeration value="accessPermission" />
-      <xs:enumeration value="doingReservation" />
-      <xs:enumeration value="electricCharging" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
   <xs:simpleType name="ServiceFacilityTypeEnum">
+    <xs:annotation>
+      <xs:documentation>A service facility. In distinction to equipment, a service is usually manned.</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="bikeGarage" />
-      <xs:enumeration value="bikeSharing" />
-      <xs:enumeration value="cafe" />
-      <xs:enumeration value="carWash" />
-      <xs:enumeration value="docstop" />
-      <xs:enumeration value="foodShopping" />
-      <xs:enumeration value="hotel" />
-      <xs:enumeration value="kiosk" />
-      <xs:enumeration value="laundry" />
-      <xs:enumeration value="leisureActivities" />
-      <xs:enumeration value="medicalFacility" />
-      <xs:enumeration value="motel" />
-      <xs:enumeration value="motorcycleGarage" />
-      <xs:enumeration value="motorwayRestaurant" />
-      <xs:enumeration value="motorwayRestaurantSmall" />
-      <xs:enumeration value="overnightAccommodation" />
-      <xs:enumeration value="petrolStation" />
-      <xs:enumeration value="pharmacy" />
-      <xs:enumeration value="payDesk" />
-      <xs:enumeration value="police" />
-      <xs:enumeration value="restaurant" />
-      <xs:enumeration value="restaurantSelfService" />
-      <xs:enumeration value="shop" />
-      <xs:enumeration value="snackBar" />
-      <xs:enumeration value="sparePartsShopping" />
-      <xs:enumeration value="touristInformation" />
-      <xs:enumeration value="truckRepair" />
-      <xs:enumeration value="truckWash" />
-      <xs:enumeration value="tyreRepair" />
-      <xs:enumeration value="vehicleMaintenance" />
-      <xs:enumeration value="unknown" />
-      <xs:enumeration value="other" />
+      <xs:enumeration value="bikeGarage">
+        <xs:annotation>
+          <xs:documentation>A place where bikes are repaired.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="bikeSharing">
+        <xs:annotation>
+          <xs:documentation>Bike Sharing.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="cafe">
+        <xs:annotation>
+          <xs:documentation>Cafe.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="carWash">
+        <xs:annotation>
+          <xs:documentation>Car wash.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="docstop">
+        <xs:annotation>
+          <xs:documentation>The site is part of the Docstop project, http://www.docstoponline.eu, which means medical assistance for professional drivers.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="foodShopping">
+        <xs:annotation>
+          <xs:documentation>Food shopping.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="hotel">
+        <xs:annotation>
+          <xs:documentation>A hotel.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="kiosk">
+        <xs:annotation>
+          <xs:documentation>Kiosk.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="laundry">
+        <xs:annotation>
+          <xs:documentation>A possibility for washing clothes (might also be a laundromat with coins).</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="leisureActivities">
+        <xs:annotation>
+          <xs:documentation>There are leisure activities offered on the site or in the very near surrounding. Use the additional description attribute to give details.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="medicalFacility">
+        <xs:annotation>
+          <xs:documentation>Medical facility.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="motel">
+        <xs:annotation>
+          <xs:documentation>Hotel located aside a motorway.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="motorcycleGarage">
+        <xs:annotation>
+          <xs:documentation>A place where motorcycles are repaired.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="motorwayRestaurant">
+        <xs:annotation>
+          <xs:documentation>Restaurant located on a motorway rest area.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="motorwayRestaurantSmall">
+        <xs:annotation>
+          <xs:documentation>Smaller type of restaurant located on a motorway rest area. Might be with limited offers.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="overnightAccommodation">
+        <xs:annotation>
+          <xs:documentation>An accommodation to stay overnight.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="petrolStation">
+        <xs:annotation>
+          <xs:documentation>Indicates whether it is possible to get petrol.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="pharmacy">
+        <xs:annotation>
+          <xs:documentation>Pharmacy.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="payDesk">
+        <xs:annotation>
+          <xs:documentation>A manned possibility to pay.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="police">
+        <xs:annotation>
+          <xs:documentation>Indicates whether a police station is on site or very close.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="restaurant">
+        <xs:annotation>
+          <xs:documentation>Restaurant.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="restaurantSelfService">
+        <xs:annotation>
+          <xs:documentation>A restaurant where people arrange and fetch their meal themselves, this might enclose a buffet.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="shop">
+        <xs:annotation>
+          <xs:documentation>A shop of unspecified kind.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="snackBar">
+        <xs:annotation>
+          <xs:documentation>A snack bar.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="sparePartsShopping">
+        <xs:annotation>
+          <xs:documentation>Spare parts shopping.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="touristInformation">
+        <xs:annotation>
+          <xs:documentation>Tourist information with employees.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="truckRepair">
+        <xs:annotation>
+          <xs:documentation>Truck repair.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="truckWash">
+        <xs:annotation>
+          <xs:documentation>Truck wash.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="tyreRepair">
+        <xs:annotation>
+          <xs:documentation>A tyre repair service.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="vehicleMaintenance">
+        <xs:annotation>
+          <xs:documentation>Garage repair service.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="unknown">
+        <xs:annotation>
+          <xs:documentation>Unknown.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="other">
+        <xs:annotation>
+          <xs:documentation>Some other service facility. Use the description attribute to specify it.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="SquareMetres">
-    <xs:restriction base="com:NonNegativeInteger" />
   </xs:simpleType>
   <xs:complexType name="SupplementalEquipment">
+    <xs:annotation>
+      <xs:documentation>One type of  supplemental equipment, which is available on some site, for example on a rest area.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:SupplementalFacility">
         <xs:sequence>
-          <xs:element name="equipmentType" type="fac:_EquipmentTypeEnum" minOccurs="1" maxOccurs="1" />
+          <xs:element name="equipmentType" type="fac:_EquipmentTypeEnum" minOccurs="1" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>One type of equipment.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
           <xs:element name="_supplementalEquipmentExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
   <xs:complexType name="SupplementalFacility" abstract="true">
+    <xs:annotation>
+      <xs:documentation>One type of supplemental facility which can be supplemental equipment or a supplemental service facility.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:FacilityObject">
         <xs:sequence>
-          <xs:element name="availability" type="fac:_AvailabilityEnum" minOccurs="0" maxOccurs="1" />
-          <xs:element name="quantity" type="com:NonNegativeInteger" minOccurs="0" maxOccurs="1" />
-          <xs:element name="regularlyCleaned" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-          <xs:element name="applicableForUser" type="fac:_UserTypeEnum" minOccurs="0" maxOccurs="unbounded" />
+          <xs:element name="availability" type="fac:_AvailabilityEnum" minOccurs="0" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>Specifies whether the supplemental facility is available or not. Note that this is no dynamic information!</xs:documentation>
+            </xs:annotation>
+          </xs:element>
           <xs:element name="_supplementalFacilityExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
   <xs:complexType name="SupplementalServiceFacility">
+    <xs:annotation>
+      <xs:documentation>One type of supplemental service facility. You can specify the number of this service facility type (e.g. 5 restaurants) as well as the number of subitems (e.g. 200 restaurant places).</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:SupplementalFacility">
         <xs:sequence>
-          <xs:element name="serviceFacilityType" type="fac:_ServiceFacilityTypeEnum" minOccurs="1" maxOccurs="1" />
-          <xs:element name="numberOfSubitems" type="com:NonNegativeInteger" minOccurs="0" maxOccurs="1" />
-          <xs:element name="distanceFromOriginFacility" type="com:MetresAsNonNegativeInteger" minOccurs="0" maxOccurs="1" />
+          <xs:element name="serviceFacilityType" type="fac:_ServiceFacilityTypeEnum" minOccurs="1" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>One type of service.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
           <xs:element name="_supplementalServiceFacilityExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
-  <xs:simpleType name="TimeZone">
-    <xs:restriction base="com:String">
-      <xs:pattern value="[-+][0-9][0-9]:[0-9][0-9]|Z" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:complexType name="UndefinedOperatingHours">
-    <xs:complexContent>
-      <xs:extension base="fac:OperatingHours">
-        <xs:sequence>
-          <xs:element name="_undefinedOperatingHoursExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="UndefinedOrganisation">
-    <xs:complexContent>
-      <xs:extension base="fac:Organisation">
-        <xs:sequence>
-          <xs:element name="_undefinedOrganisationExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
   <xs:complexType name="UnknownOperatingHours">
+    <xs:annotation>
+      <xs:documentation>The operating hours are not known.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:OperatingHours">
         <xs:sequence>
@@ -790,76 +784,199 @@
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
-  <xs:complexType name="UnknownOrganisation">
-    <xs:complexContent>
-      <xs:extension base="fac:Organisation">
-        <xs:sequence>
-          <xs:element name="_unknownOrganisationExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="UnknownRates">
-    <xs:complexContent>
-      <xs:extension base="fac:Rates">
-        <xs:sequence>
-          <xs:element name="_unknownRatesExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="UnspecifiedRates">
-    <xs:complexContent>
-      <xs:extension base="fac:Rates">
-        <xs:sequence>
-          <xs:element name="_unspecifiedRatesExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
   <xs:complexType name="UserQualification">
+    <xs:annotation>
+      <xs:documentation>Class supporting the definition of user group characteristics</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="userGroup" type="fac:_UserTypeEnum" minOccurs="1" maxOccurs="1" />
+      <xs:element name="userGroup" type="fac:_UserTypeEnum" minOccurs="1" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>Indicates the user-defined user group qualification</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="_userQualificationExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
   <xs:simpleType name="UserTypeEnum">
+    <xs:annotation>
+      <xs:documentation>Types of different users, for example used in the context of parking.</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="allUsers" />
-      <xs:enumeration value="commuters" />
-      <xs:enumeration value="customers" />
-      <xs:enumeration value="elderlyUsers" />
-      <xs:enumeration value="employees" />
-      <xs:enumeration value="families" />
-      <xs:enumeration value="personsWithDisabilities" />
-      <xs:enumeration value="hearingImpaired" />
-      <xs:enumeration value="hotelGuests" />
-      <xs:enumeration value="longTermParkers" />
-      <xs:enumeration value="members" />
-      <xs:enumeration value="men" />
-      <xs:enumeration value="overnightParkers" />
-      <xs:enumeration value="parkAndCycleUser" />
-      <xs:enumeration value="parkAndRideUsers" />
-      <xs:enumeration value="parkAndWalkUser" />
-      <xs:enumeration value="pensioners" />
-      <xs:enumeration value="pregnantWomen" />
-      <xs:enumeration value="registeredDisabledUsers" />
-      <xs:enumeration value="reservationHolders" />
-      <xs:enumeration value="residents" />
-      <xs:enumeration value="seasonTicketHolders" />
-      <xs:enumeration value="shoppers" />
-      <xs:enumeration value="shortTermParkers" />
-      <xs:enumeration value="sportEventAwaySupporters" />
-      <xs:enumeration value="sportEventHomeSupporters" />
-      <xs:enumeration value="students" />
-      <xs:enumeration value="staff" />
-      <xs:enumeration value="subscribers" />
-      <xs:enumeration value="visitors" />
-      <xs:enumeration value="visuallyImpaired" />
-      <xs:enumeration value="wheelchairUsers" />
-      <xs:enumeration value="women" />
-      <xs:enumeration value="unknown" />
-      <xs:enumeration value="other" />
+      <xs:enumeration value="allUsers">
+        <xs:annotation>
+          <xs:documentation>All users.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="commuters">
+        <xs:annotation>
+          <xs:documentation>Commuters.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="customers">
+        <xs:annotation>
+          <xs:documentation>Customers.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="elderlyUsers">
+        <xs:annotation>
+          <xs:documentation>Elderly users.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="employees">
+        <xs:annotation>
+          <xs:documentation>Employees.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="families">
+        <xs:annotation>
+          <xs:documentation>Families.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="personsWithDisabilities">
+        <xs:annotation>
+          <xs:documentation>Persons with disabilities</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="hearingImpaired">
+        <xs:annotation>
+          <xs:documentation>People with hearing loss</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="hotelGuests">
+        <xs:annotation>
+          <xs:documentation>Hotel guests.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="longTermParkers">
+        <xs:annotation>
+          <xs:documentation>Long-term parker.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="members">
+        <xs:annotation>
+          <xs:documentation>Members.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="men">
+        <xs:annotation>
+          <xs:documentation>Men.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="overnightParkers">
+        <xs:annotation>
+          <xs:documentation>Overnight parker.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="parkAndCycleUser">
+        <xs:annotation>
+          <xs:documentation>Park and cycle user.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="parkAndRideUsers">
+        <xs:annotation>
+          <xs:documentation>Users that are exchanging into public transport at a park and ride station.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="parkAndWalkUser">
+        <xs:annotation>
+          <xs:documentation>Park and walk user.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="pensioners">
+        <xs:annotation>
+          <xs:documentation>Pensioners.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="pregnantWomen">
+        <xs:annotation>
+          <xs:documentation>Pregnant women.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="registeredDisabledUsers">
+        <xs:annotation>
+          <xs:documentation>Registered disabled persons.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="reservationHolders">
+        <xs:annotation>
+          <xs:documentation>Those who have a valid reservation, e.g. for the duration of parking.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="residents">
+        <xs:annotation>
+          <xs:documentation>Local residents.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="seasonTicketHolders">
+        <xs:annotation>
+          <xs:documentation>Season ticket holders.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="shoppers">
+        <xs:annotation>
+          <xs:documentation>Shoppers.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="shortTermParkers">
+        <xs:annotation>
+          <xs:documentation>Short-term parker.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="sportEventAwaySupporters">
+        <xs:annotation>
+          <xs:documentation>Sport event away supporters.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="sportEventHomeSupporters">
+        <xs:annotation>
+          <xs:documentation>Sport event home supporters.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="students">
+        <xs:annotation>
+          <xs:documentation>Students.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="staff">
+        <xs:annotation>
+          <xs:documentation>Staff.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="subscribers">
+        <xs:annotation>
+          <xs:documentation>Subscribers.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="visitors">
+        <xs:annotation>
+          <xs:documentation>Visitors.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="visuallyImpaired">
+        <xs:annotation>
+          <xs:documentation>People with vision impairment</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="wheelchairUsers">
+        <xs:annotation>
+          <xs:documentation>Wheelchair users.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="women">
+        <xs:annotation>
+          <xs:documentation>Women.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="unknown">
+        <xs:annotation>
+          <xs:documentation>Unknown.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="other">
+        <xs:annotation>
+          <xs:documentation>Other.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>

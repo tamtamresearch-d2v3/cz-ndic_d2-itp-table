@@ -10,23 +10,9 @@
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
-  <xs:complexType name="_ActivityEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:ActivityEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
   <xs:complexType name="_ElementDescriptorEnum">
     <xs:simpleContent>
       <xs:extension base="prk:ElementDescriptorEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_EsporgStandardLevelEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:EsporgStandardLevelEnum">
         <xs:attribute name="_extendedValue" type="xs:string" />
       </xs:extension>
     </xs:simpleContent>
@@ -52,58 +38,9 @@
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
-  <xs:complexType name="_ParkingPlaceStatusEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:ParkingPlaceStatusEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_ParkingRouteDetailsVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="prk:ParkingRouteDetails" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="_ParkingRouteOrientationEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:ParkingRouteOrientationEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_ParkingRouteTypeEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:ParkingRouteTypeEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_ParkingSafetyEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:ParkingSafetyEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
   <xs:complexType name="_ParkingSecurityEnum">
     <xs:simpleContent>
       <xs:extension base="prk:ParkingSecurityEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_ParkingStructuralCharacteristicsEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:ParkingStructuralCharacteristicsEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
-  <xs:complexType name="_ParkingSupervisionEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:ParkingSupervisionEnum">
         <xs:attribute name="_extendedValue" type="xs:string" />
       </xs:extension>
     </xs:simpleContent>
@@ -115,13 +52,6 @@
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
-  <xs:complexType name="_RegulationEnum">
-    <xs:simpleContent>
-      <xs:extension base="prk:RegulationEnum">
-        <xs:attribute name="_extendedValue" type="xs:string" />
-      </xs:extension>
-    </xs:simpleContent>
-  </xs:complexType>
   <xs:complexType name="_StructureTypeEnum">
     <xs:simpleContent>
       <xs:extension base="prk:StructureTypeEnum">
@@ -129,344 +59,322 @@
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
-  <xs:complexType name="_VmsControllerVersionedReference">
-    <xs:complexContent>
-      <xs:extension base="com:VersionedReference">
-        <xs:attribute name="targetClass" type="xs:string" use="required" fixed="vms:VmsController" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
   <xs:complexType name="Access" abstract="true">
+    <xs:annotation>
+      <xs:documentation>An identified area defining a vehicular or a pedestrian access area.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="prk:IdentifiedArea">
         <xs:sequence>
-          <xs:element name="accessType" type="prk:_AccessTypeEnum" minOccurs="1" maxOccurs="1" />
-          <xs:element name="primaryRoad" type="prk:AccessRoad" minOccurs="0" maxOccurs="unbounded" />
+          <xs:element name="accessType" type="prk:_AccessTypeEnum" minOccurs="1" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>Provides characterisation of the nature of this access area.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
           <xs:element name="_accessExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
-  <xs:complexType name="AccessJunction">
-    <xs:sequence>
-      <xs:element name="distance" type="com:MetresAsNonNegativeInteger" minOccurs="0" maxOccurs="1" />
-      <xs:element name="junctionInformation" type="prk:JunctionInformation" />
-      <xs:element name="_accessJunctionExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="AccessRoad">
-    <xs:sequence>
-      <xs:element name="distance" type="com:MetresAsNonNegativeInteger" minOccurs="0" maxOccurs="1" />
-      <xs:element name="roadInformation" type="loc:RoadInformation" />
-      <xs:element name="_accessRoadExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:simpleType name="AccessTypeEnum">
+    <xs:annotation>
+      <xs:documentation>A list of the supported access area types.</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="entryAndExit" />
-      <xs:enumeration value="entryOnly" />
-      <xs:enumeration value="exitOnly" />
-      <xs:enumeration value="reversible" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="ActivityEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="openFire" />
-      <xs:enumeration value="overnightParking" />
-      <xs:enumeration value="picnic" />
-      <xs:enumeration value="smoking" />
-      <xs:enumeration value="camping" />
-      <xs:enumeration value="handlingHazardousMaterial" />
-      <xs:enumeration value="barbecue" />
-      <xs:enumeration value="other" />
+      <xs:enumeration value="entryOnly">
+        <xs:annotation>
+          <xs:documentation>A zone or area that is a place for access into a facility.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
   <xs:complexType name="AdditionalCharacteristics">
+    <xs:annotation>
+      <xs:documentation>Common additional characteristics for campus, (sub)places and spaces.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="structuralCharacteristics" type="prk:_ParkingStructuralCharacteristicsEnum" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="parkingMode" type="prk:_ParkingModeEnum" minOccurs="0" maxOccurs="1" />
-      <xs:element name="distanceFromPrimaryRoad" type="com:MetresAsNonNegativeInteger" minOccurs="0" maxOccurs="1" />
+      <xs:element name="parkingMode" type="prk:_ParkingModeEnum" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>The arrangement of the parking space(s) in relation to the road.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="distanceFromPrimaryRoad" type="com:MetresAsNonNegativeInteger" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>Specifies the distance from the primary road in metres. Especially useful, if parking is located on a smaller type of road.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="assignment" type="prk:Assignment" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="totalDimension" type="fac:Dimension" minOccurs="0" />
       <xs:element name="_additionalCharacteristicsExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="Assignment">
+    <xs:annotation>
+      <xs:documentation>An assignment for parking, optionally limited to a validity in time.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="exclusivelyAssignedFor" type="fac:Eligibility" minOccurs="0" />
-      <xs:element name="prohibitedFor" type="fac:Eligibility" minOccurs="0" />
-      <xs:element name="applicableFor" type="fac:Eligibility" minOccurs="0" />
+      <xs:element name="exclusivelyAssignedFor" type="fac:Eligibility" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Parking is only allowed for the assignment specified here, i.e. other assignments are not allowed. By using this role, it is not allowed to use 'applicableFor' and 'prohibitedFor' for the same type of attributes.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="applicableFor" type="fac:Eligibility" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Assignments for parking. Other assignments are allowed as well, i.e. the parking spaces are convenient for this kind of assignment.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="_assignmentExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="AvailableSpacesThresholds">
-    <xs:complexContent>
-      <xs:extension base="prk:Thresholds">
-        <xs:sequence>
-          <xs:element name="_availableSpacesThresholdsExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="CertifiedSecureParking">
-    <xs:sequence>
-      <xs:element name="typeOfCertification" type="com:MultilingualString" minOccurs="1" maxOccurs="1" />
-      <xs:element name="dateOfCertification" type="com:Date" minOccurs="1" maxOccurs="1" />
-      <xs:element name="_certifiedSecureParkingExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:complexType name="Characteristics">
+    <xs:annotation>
+      <xs:documentation>A class defining information concerning characteristics relating to a parking facility.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="structureType" type="prk:_StructureTypeEnum" minOccurs="1" maxOccurs="1" />
-      <xs:element name="spacesTotal" type="com:NonNegativeInteger" minOccurs="0" maxOccurs="1" />
+      <xs:element name="structureType" type="prk:_StructureTypeEnum" minOccurs="1" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>Defines the type of parking structure.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="spacesTotal" type="com:NonNegativeInteger" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>Total number of parking spaces.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="_characteristicsExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="CommonComponents">
+    <xs:annotation>
+      <xs:documentation>A class defining information concerning multiple features relating to place hierarchy elements.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="rgbColour" type="prk:RgbColour" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="characteristics" type="prk:Characteristics" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="parkingRoute" type="prk:ParkingRoute" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="marketing" type="prk:Marketing" minOccurs="0" />
       <xs:element name="safetyStandardClassification" type="prk:SafetyStandardClassification" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="parkingVms" type="prk:ParkingVms" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="permitsAndProhibitions" type="prk:PermitsAndProhibitions" minOccurs="0" maxOccurs="unbounded" />
       <xs:element name="additionalCharacteristics" type="prk:AdditionalCharacteristics" minOccurs="0" />
       <xs:element name="operatingPattern" type="prk:OperatingPattern" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="thresholdConfiguration" type="prk:ThresholdConfiguration" minOccurs="0" />
       <xs:element name="_commonComponentsExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
   <xs:simpleType name="ElementDescriptorEnum">
+    <xs:annotation>
+      <xs:documentation>A list of the supported parking element descriptors (e.g. floor,row).</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="floorOrLevel" />
-      <xs:enumeration value="row" />
-      <xs:enumeration value="street" />
-      <xs:enumeration value="building" />
-      <xs:enumeration value="statisticsOnly" />
-      <xs:enumeration value="mixedUsage" />
-      <xs:enumeration value="singleParameters" />
-      <xs:enumeration value="logicalStructure" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="EsporgStandardLevelEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="bronze" />
-      <xs:enumeration value="silver" />
-      <xs:enumeration value="gold" />
-      <xs:enumeration value="platinum" />
+      <xs:enumeration value="statisticsOnly">
+        <xs:annotation>
+          <xs:documentation>This area provides statistical figures only, for example 60 spaces for lorries in total. Usually, this kind of group does not use georeference information.  It is not a complete description of parking spaces.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
   <xs:complexType name="HierarchyElementGeneral" abstract="true">
+    <xs:annotation>
+      <xs:documentation>A generalised component of a place hierarchy, that forms one element in the tree-like hierarchy.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="fac:Facility">
         <xs:sequence>
-          <xs:element name="layer" type="com:NonNegativeInteger" minOccurs="1" maxOccurs="1" />
-          <xs:element name="type" type="prk:_HierarchyElementTypeEnum" minOccurs="1" maxOccurs="1" />
-          <xs:element name="parentId" type="prk:_FacilityObjectVersionedReference" minOccurs="0" maxOccurs="1" />
-          <xs:element name="childId" type="prk:_FacilityObjectVersionedReference" minOccurs="0" maxOccurs="unbounded" />
+          <xs:element name="layer" type="com:NonNegativeInteger" minOccurs="1" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>Indicator of the position of this hierarchy element in the specific hierarchy, with the top of the hierarchy numbered layer 0.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="type" type="prk:_HierarchyElementTypeEnum" minOccurs="1" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>Identifies the type of the hierarchy element</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="parentId" type="prk:_FacilityObjectVersionedReference" minOccurs="0" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>The identity of a parent node in the next layer up of the hierarchy - for the hierarchy element at layer 0 no parent id shall be defined.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
           <xs:element name="_hierarchyElementGeneralExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
   <xs:simpleType name="HierarchyElementTypeEnum">
+    <xs:annotation>
+      <xs:documentation>Defines the supported lists of types of parking hierarchy elements permissible</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="campus" />
-      <xs:enumeration value="place" />
-      <xs:enumeration value="subplaceElement" />
-      <xs:enumeration value="identifiedArea" />
-      <xs:enumeration value="space" />
+      <xs:enumeration value="place">
+        <xs:annotation>
+          <xs:documentation>A place or location used for parking, loading, unloading, standing, or some other mobility or transport related activity.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="subplaceElement">
+        <xs:annotation>
+          <xs:documentation>A sub-division of a place for the convenience of the operator to segment the place and identify varied uses for parking and mobility related operations or other purposes.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="identifiedArea">
+        <xs:annotation>
+          <xs:documentation>An identifiable discrete bounded geographic zone that shares common characteristics and is used for parking and mobility related operations  or other purposes.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="space">
+        <xs:annotation>
+          <xs:documentation>A single space for parking or other mobility related purposes, usually designed for one vehicle, which may, but not necessarily, be denoted by painted or other road surface marker.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
   <xs:complexType name="IdentifiedArea" abstract="true">
+    <xs:annotation>
+      <xs:documentation>An identifiable discrete bounded geographic zone that shares common characteristics and is used for parking and mobility related operations or other purposes.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="prk:HierarchyElementGeneral">
         <xs:sequence>
-          <xs:element name="operatingPattern" type="prk:OperatingPattern" minOccurs="0" maxOccurs="unbounded" />
           <xs:element name="additionalCharacteristics" type="prk:AdditionalCharacteristics" minOccurs="0" />
           <xs:element name="_identifiedAreaExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
-  <xs:complexType name="ImageAlbum">
-    <xs:sequence>
-      <xs:element name="logoImage" type="com:Url" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="photo" type="com:Url" minOccurs="0" maxOccurs="1" />
-      <xs:element name="caption" type="com:MultilingualString" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="_imageAlbumExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="JunctionInformation">
-    <xs:sequence>
-      <xs:element name="junctionName" type="com:MultilingualString" minOccurs="1" maxOccurs="1" />
-      <xs:element name="junctionNumber" type="com:String" minOccurs="0" maxOccurs="1" />
-      <xs:element name="_junctionInformationExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="Marketing">
-    <xs:sequence>
-      <xs:element name="webUrl" type="com:Url" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="imageAlbum" type="prk:ImageAlbum" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="_marketingExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="OccupiedSpacesThresholds">
-    <xs:complexContent>
-      <xs:extension base="prk:Thresholds">
-        <xs:sequence>
-          <xs:element name="_occupiedSpacesThresholdsExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
   <xs:complexType name="OperatingPattern" abstract="true">
+    <xs:annotation>
+      <xs:documentation>Specifies a usage scenario or operator restriction, optional with a validity and related location.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="relatedLocation" type="prk:RelatedLocation" minOccurs="0" maxOccurs="unbounded" />
       <xs:element name="_operatingPatternExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
-    <xs:attribute name="operatingPatternIndex" type="com:Integer" use="required" />
+    <xs:attribute name="operatingPatternIndex" type="com:Integer" use="required">
+      <xs:annotation>
+        <xs:documentation>An index to link this element between the static and dynamic publications.</xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
   </xs:complexType>
   <xs:simpleType name="ParkingModeEnum">
+    <xs:annotation>
+      <xs:documentation>The arrangement of the parking space or the group of parking spaces in relation to the road.</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="perpendicularParking" />
-      <xs:enumeration value="parallelParking" />
-      <xs:enumeration value="echelonParking" />
-      <xs:enumeration value="parkingOnOppositeSideOfRoad" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="ParkingPlaceStatusEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="full" />
-      <xs:enumeration value="fullAtEntrance" />
-      <xs:enumeration value="spacesAvailable" />
-      <xs:enumeration value="almostFull" />
-      <xs:enumeration value="overcrowding" />
-      <xs:enumeration value="overcrowdingLevel1" />
-      <xs:enumeration value="overcrowdingLevel2" />
-      <xs:enumeration value="noOvercrowding" />
-      <xs:enumeration value="unknown" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:complexType name="ParkingRoute" abstract="true">
-    <xs:sequence>
-      <xs:element name="parkingRouteColour" type="prk:RgbColour" minOccurs="0" />
-      <xs:element name="_parkingRouteExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="ParkingRouteByReference">
-    <xs:complexContent>
-      <xs:extension base="prk:ParkingRoute">
-        <xs:sequence>
-          <xs:element name="parkingRouteReference" type="prk:_ParkingRouteDetailsVersionedReference" minOccurs="1" maxOccurs="1" />
-          <xs:element name="_parkingRouteByReferenceExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="ParkingRouteDetails">
-    <xs:complexContent>
-      <xs:extension base="prk:ParkingRoute">
-        <xs:sequence>
-          <xs:element name="name" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-          <xs:element name="type" type="prk:_ParkingRouteTypeEnum" minOccurs="0" maxOccurs="1" />
-          <xs:element name="dynamicRouteManagement" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-          <xs:element name="iconIndex" type="com:String" minOccurs="0" maxOccurs="1" />
-          <xs:element name="direction" type="loc:_DirectionEnum" minOccurs="0" maxOccurs="1" />
-          <xs:element name="orientation" type="prk:_ParkingRouteOrientationEnum" minOccurs="0" maxOccurs="2" />
-          <xs:element name="locationReference" type="loc:LocationReference" minOccurs="0" />
-          <xs:element name="parkingVms" type="prk:ParkingVms" minOccurs="0" maxOccurs="unbounded" />
-          <xs:element name="_parkingRouteDetailsExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-        <xs:attribute name="id" type="xs:string" use="required" />
-        <xs:attribute name="version" type="xs:string" use="required" />
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:simpleType name="ParkingRouteOrientationEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="towardsParkingSite" />
-      <xs:enumeration value="awayFromParkingSite" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="ParkingRouteTypeEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="pedestrian" />
-      <xs:enumeration value="bicycle" />
-      <xs:enumeration value="lorry" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="ParkingSafetyEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="pedestrianSafety" />
-      <xs:enumeration value="clearSafetySigns" />
-      <xs:enumeration value="safeDecelerationAndAcceleration" />
-      <xs:enumeration value="clearDistinctionCarsHGV" />
-      <xs:enumeration value="emergencySafety" />
-      <xs:enumeration value="seperatedDangerousGood" />
+      <xs:enumeration value="perpendicularParking">
+        <xs:annotation>
+          <xs:documentation>Parking spaces are located in an angle of nearly 90 degrees to the road.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="parallelParking">
+        <xs:annotation>
+          <xs:documentation>Parking spaces are located parallel to the road.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="echelonParking">
+        <xs:annotation>
+          <xs:documentation>Parking spaces are located in a diagonal relation to the road.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="parkingOnOppositeSideOfRoad">
+        <xs:annotation>
+          <xs:documentation>Parking is possible on the other side of the road.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="other">
+        <xs:annotation>
+          <xs:documentation>Other.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
   <xs:simpleType name="ParkingSecurityEnum">
+    <xs:annotation>
+      <xs:documentation>Specifies security measures related to the parking site or particular spaces.</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="socialControl" />
-      <xs:enumeration value="securityStaff" />
-      <xs:enumeration value="externalSecurity" />
-      <xs:enumeration value="cctv" />
-      <xs:enumeration value="dog" />
-      <xs:enumeration value="guard24hours" />
-      <xs:enumeration value="lighting" />
-      <xs:enumeration value="floodLight" />
-      <xs:enumeration value="fences" />
-      <xs:enumeration value="areaSeperatedFromSurroundings" />
-      <xs:enumeration value="none" />
-      <xs:enumeration value="unknown" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="ParkingStructuralCharacteristicsEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="driveThrough" />
-      <xs:enumeration value="openAir" />
-      <xs:enumeration value="evenSurface" />
-      <xs:enumeration value="kerbside" />
-      <xs:enumeration value="softShoulder" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="ParkingSupervisionEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="remote" />
-      <xs:enumeration value="onSite" />
-      <xs:enumeration value="controlCentreOnSite" />
-      <xs:enumeration value="controlCentreOffSite" />
-      <xs:enumeration value="patrol" />
-      <xs:enumeration value="none" />
-      <xs:enumeration value="unknown" />
-      <xs:enumeration value="other" />
+      <xs:enumeration value="socialControl">
+        <xs:annotation>
+          <xs:documentation>Social control e.g. parking situated in a neighbourhood.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="securityStaff">
+        <xs:annotation>
+          <xs:documentation>Security staff.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="externalSecurity">
+        <xs:annotation>
+          <xs:documentation>External security, e.g. police or staff not directly belonging to the parking.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="cctv">
+        <xs:annotation>
+          <xs:documentation>CCTV (camera observation).</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="dog">
+        <xs:annotation>
+          <xs:documentation>Dog.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="guard24hours">
+        <xs:annotation>
+          <xs:documentation>24/24 guard.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="lighting">
+        <xs:annotation>
+          <xs:documentation>Site is illuminated in a normal way (but not as strong as 'floodLight').</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="floodLight">
+        <xs:annotation>
+          <xs:documentation>Flood light (stronger than lighting).</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="fences">
+        <xs:annotation>
+          <xs:documentation>Fences.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="areaSeperatedFromSurroundings">
+        <xs:annotation>
+          <xs:documentation>Site is separated from its surroundings. Can also be used to express a space for noise-producing vehicles, e.g. lorries with cooling generators.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="none">
+        <xs:annotation>
+          <xs:documentation>There are no security measures.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="unknown">
+        <xs:annotation>
+          <xs:documentation>Unknown.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="other">
+        <xs:annotation>
+          <xs:documentation>None of the values in this enumeration applies. Use 'parkingAdditionalSecurity' instead.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
   <xs:complexType name="ParkingTable">
+    <xs:annotation>
+      <xs:documentation>Parking information described by a number of tree-like place hierarchies.</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="name" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="versionTime" type="com:DateTime" minOccurs="1" maxOccurs="1" />
-      <xs:element name="informationManager" type="com:InternationalIdentifier" minOccurs="0" />
+      <xs:element name="name" type="com:MultilingualString" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>The name of the parking table.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="versionTime" type="com:DateTime" minOccurs="1" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>The date/time that this version of the parking table was defined by the supplier. The identity and version of the table are defined by the class stereotype implementation.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="informationManager" type="com:InternationalIdentifier" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Organisation that manages the information content (is responsible for updates of this information) typically the organisation that first made the DATEX II publication of this content.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="hierarchyElementGeneral" type="prk:HierarchyElementGeneral" maxOccurs="unbounded" />
       <xs:element name="_parkingTableExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
@@ -474,6 +382,9 @@
     <xs:attribute name="version" type="xs:string" use="required" />
   </xs:complexType>
   <xs:complexType name="ParkingTablePublication">
+    <xs:annotation>
+      <xs:documentation>A publication to define static information about sites or geographic areas designed to park vehicles, organised in tables.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="com:PayloadPublication">
         <xs:sequence>
@@ -485,28 +396,32 @@
     </xs:complexContent>
   </xs:complexType>
   <xs:simpleType name="ParkingUsageScenarioEnum">
+    <xs:annotation>
+      <xs:documentation>Types of parking usage (park &amp; ride, kiss &amp; ride, ...)</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="restArea" />
-      <xs:enumeration value="serviceArea" />
-      <xs:enumeration value="truckParking" />
+      <xs:enumeration value="restArea">
+        <xs:annotation>
+          <xs:documentation>The parking site is associated with a rest area, i.e. people can relax some time outside their car there. Note that the presence of some bench, picnic place or toilet is already sufficient; there is no need for a restaurant or a building.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="serviceArea">
+        <xs:annotation>
+          <xs:documentation>The parking site is associated with a service area.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="truckParking">
+        <xs:annotation>
+          <xs:documentation>The parking site is designed for lorries (other vehicles are allowed as well).</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
-  <xs:complexType name="ParkingVms">
-    <xs:sequence>
-      <xs:element name="vmsUsedToManageParking" type="prk:_VmsControllerVersionedReference" minOccurs="1" maxOccurs="1" />
-      <xs:element name="vmsOperator" type="fac:Organisation" minOccurs="0" />
-      <xs:element name="_parkingVmsExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="PermitsAndProhibitions">
-    <xs:sequence>
-      <xs:element name="activity" type="prk:_ActivityEnum" minOccurs="1" maxOccurs="1" />
-      <xs:element name="regulation" type="prk:_RegulationEnum" minOccurs="1" maxOccurs="1" />
-      <xs:element name="_permitsAndProhibitionsExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:complexType name="Place">
+    <xs:annotation>
+      <xs:documentation>A place or location used for parking, loading, unloading, standing, or some other mobility or transport related activity.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="prk:HierarchyElementGeneral">
         <xs:sequence>
@@ -516,57 +431,23 @@
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
-  <xs:simpleType name="RegulationEnum">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="permitted" />
-      <xs:enumeration value="prohibited" />
-      <xs:enumeration value="punishable" />
-      <xs:enumeration value="seasonalHeterogeneous" />
-      <xs:enumeration value="permittedOnlyAtParticularTimes" />
-      <xs:enumeration value="permittedOnlyOnParticularAreas" />
-      <xs:enumeration value="prohibitedAtParticularTimes" />
-      <xs:enumeration value="prohibitedOnParticularAreas" />
-      <xs:enumeration value="onlyOnRequest" />
-      <xs:enumeration value="heterogeneous" />
-      <xs:enumeration value="onlyOutsideBuildings" />
-      <xs:enumeration value="onlyInsideBuildings" />
-      <xs:enumeration value="unspecified" />
-      <xs:enumeration value="unknown" />
-      <xs:enumeration value="other" />
-      <xs:enumeration value="_extended" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:complexType name="RelatedLocation" abstract="true">
-    <xs:sequence>
-      <xs:element name="name" type="com:MultilingualString" minOccurs="1" maxOccurs="1" />
-      <xs:element name="description" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="locationReference" type="loc:LocationReference" minOccurs="0" />
-      <xs:element name="_relatedLocationExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="RgbColour">
-    <xs:sequence>
-      <xs:element name="red" type="com:NonNegativeInteger" minOccurs="1" maxOccurs="1" />
-      <xs:element name="green" type="com:NonNegativeInteger" minOccurs="1" maxOccurs="1" />
-      <xs:element name="blue" type="com:NonNegativeInteger" minOccurs="1" maxOccurs="1" />
-      <xs:element name="colourName" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="_rgbColourExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:complexType name="SafetyStandardClassification">
+    <xs:annotation>
+      <xs:documentation>Use this class to classification type/level for security schemes for this place</xs:documentation>
+    </xs:annotation>
     <xs:sequence>
-      <xs:element name="securityFeature" type="prk:_ParkingSecurityEnum" minOccurs="0" maxOccurs="1" />
-      <xs:element name="securityLevel" type="prk:_EsporgStandardLevelEnum" minOccurs="0" maxOccurs="1" />
-      <xs:element name="additionalSecurity" type="com:MultilingualString" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="safety" type="prk:_ParkingSafetyEnum" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="additionalSafety" type="com:MultilingualString" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="supervision" type="prk:_ParkingSupervisionEnum" minOccurs="0" maxOccurs="unbounded" />
-      <xs:element name="securityNationalClassification" type="com:MultilingualString" minOccurs="0" maxOccurs="1" />
-      <xs:element name="certifiedSecureParking" type="prk:CertifiedSecureParking" minOccurs="0" maxOccurs="unbounded" />
+      <xs:element name="securityFeature" type="prk:_ParkingSecurityEnum" minOccurs="0" maxOccurs="1">
+        <xs:annotation>
+          <xs:documentation>Security feature identified for this place.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
       <xs:element name="_safetyStandardClassificationExtension" type="com:_ExtensionType" minOccurs="0" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="Space">
+    <xs:annotation>
+      <xs:documentation>A single space for parking or other mobility related purposes, usually designed for one vehicle, which may, but not necessarily, be denoted by painted or other road surface marker</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="prk:HierarchyElementGeneral">
         <xs:sequence>
@@ -577,6 +458,9 @@
     </xs:complexContent>
   </xs:complexType>
   <xs:complexType name="SpecificArea">
+    <xs:annotation>
+      <xs:documentation>An identifiable discrete bounded geographic zone that shares common characteristics and that may be used for a function other than vehicular access.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="prk:IdentifiedArea">
         <xs:sequence>
@@ -586,81 +470,61 @@
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
-  <xs:complexType name="StatusConfiguration">
-    <xs:sequence>
-      <xs:element name="parkingStatus" type="prk:_ParkingPlaceStatusEnum" minOccurs="1" maxOccurs="1" />
-      <xs:element name="thresholds" type="prk:Thresholds" />
-      <xs:element name="statusColourMapping" type="prk:RgbColour" minOccurs="0" />
-      <xs:element name="_statusConfigurationExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:simpleType name="StructureTypeEnum">
+    <xs:annotation>
+      <xs:documentation>A list of types of parking structure.</xs:documentation>
+    </xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="offStreetSurface" />
+      <xs:enumeration value="offStreetSurface">
+        <xs:annotation>
+          <xs:documentation>Off-street ground-level at grade parking.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
       <xs:enumeration value="_extended" />
     </xs:restriction>
   </xs:simpleType>
   <xs:complexType name="SubplaceElement">
+    <xs:annotation>
+      <xs:documentation>A sub-division of a place for the convenience of the operator to segment the place and identify varied uses for parking and mobility related operations or other purposes.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="prk:HierarchyElementGeneral">
         <xs:sequence>
-          <xs:element name="subplaceType" type="prk:_ElementDescriptorEnum" minOccurs="0" maxOccurs="1" />
+          <xs:element name="subplaceType" type="prk:_ElementDescriptorEnum" minOccurs="0" maxOccurs="1">
+            <xs:annotation>
+              <xs:documentation>Hierarchy element type.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
           <xs:element name="commonComponents" type="prk:CommonComponents" minOccurs="0" />
           <xs:element name="_subplaceElementExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
-  <xs:complexType name="SupplementalFacility">
-    <xs:complexContent>
-      <xs:extension base="prk:IdentifiedArea">
-        <xs:sequence>
-          <xs:element name="_supplementalFacilityExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
-  <xs:complexType name="ThresholdConfiguration">
-    <xs:sequence>
-      <xs:element name="lastMaximumOccupancy" type="com:NonNegativeInteger" minOccurs="0" maxOccurs="1" />
-      <xs:element name="statusConfiguration" type="prk:StatusConfiguration" maxOccurs="unbounded" />
-      <xs:element name="_thresholdConfigurationExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="Thresholds" abstract="true">
-    <xs:sequence>
-      <xs:element name="lowerThreshold" type="com:NonNegativeInteger" minOccurs="0" maxOccurs="1" />
-      <xs:element name="upperThreshold" type="com:NonNegativeInteger" minOccurs="0" maxOccurs="1" />
-      <xs:element name="lowerThresholdInPercent" type="com:Percentage" minOccurs="0" maxOccurs="1" />
-      <xs:element name="upperThresholdInPercent" type="com:Percentage" minOccurs="0" maxOccurs="1" />
-      <xs:element name="boundaryValuesExcluded" type="com:Boolean" minOccurs="0" maxOccurs="1" />
-      <xs:element name="_thresholdsExtension" type="com:_ExtensionType" minOccurs="0" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:complexType name="UsageScenario">
+    <xs:annotation>
+      <xs:documentation>A special type of usage available for this campus, (sub)place, space or identified area. In the 'ParkingStatusPublication', the operation type (in operation or not) can be defined.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="prk:OperatingPattern">
         <xs:sequence>
-          <xs:element name="type" type="prk:_ParkingUsageScenarioEnum" minOccurs="1" maxOccurs="unbounded" />
+          <xs:element name="type" type="prk:_ParkingUsageScenarioEnum" minOccurs="1" maxOccurs="unbounded">
+            <xs:annotation>
+              <xs:documentation>A special type of usage available for this campus, (sub)place, space or identified area. In the 'ParkingStatusPublication', the operation type (in operation or not) can be defined.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
           <xs:element name="_usageScenarioExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
-  <xs:complexType name="VehiclesOnSiteThresholds">
-    <xs:complexContent>
-      <xs:extension base="prk:Thresholds">
-        <xs:sequence>
-          <xs:element name="_vehiclesOnSiteThresholdsExtension" type="com:_ExtensionType" minOccurs="0" />
-        </xs:sequence>
-      </xs:extension>
-    </xs:complexContent>
-  </xs:complexType>
   <xs:complexType name="VehicularAccess">
+    <xs:annotation>
+      <xs:documentation>A specialisation of an identified area defining a vehicular access area.</xs:documentation>
+    </xs:annotation>
     <xs:complexContent>
       <xs:extension base="prk:Access">
         <xs:sequence>
-          <xs:element name="correspondingJunction" type="prk:AccessJunction" minOccurs="0" />
           <xs:element name="_vehicularAccessExtension" type="com:_ExtensionType" minOccurs="0" />
         </xs:sequence>
       </xs:extension>
