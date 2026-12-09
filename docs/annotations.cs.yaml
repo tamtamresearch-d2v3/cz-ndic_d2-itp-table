@@ -13,7 +13,9 @@ HierarchyElementGeneral:
     ndic: Odkaz na nadřízený objekt (identifikátor a verze); u odpočívky se neuvádí.
 FacilityObject:
   externalIdentifier:
-    ndic: Identifikátor objektu v síti Global Network.
+    ndic: Identifikátor odpočívky v evidenci objektů ŘSD; parkovací lokalita uvádí identifikátor své odpočívky. Nejde o identifikátor GN použitý v `@id`.
+  lastUpdated:
+    ndic: Čas vydání verze sítě GN, ze které jsou údaje o objektu odvozeny; u nezměněné odpočívky čas prvního vydání.
   supplementalFacility:
     ndic: Služby a vybavení se uvádějí jen u odpočívky.
 SubplaceElement:

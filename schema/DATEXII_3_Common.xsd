@@ -514,7 +514,6 @@
       <xs:enumeration value="bus" />
       <xs:enumeration value="car" />
       <xs:enumeration value="caravan" />
-      <xs:enumeration value="heavyVehicle"/>
       <xs:enumeration value="lorry" />
       <xs:enumeration value="motorcycle" />
       <xs:enumeration value="trailer" />

@@ -13,7 +13,7 @@ stání). Vynechané části označuje komentář `<!-- … -->`. Úplný vzorek
 
 [source,xml]
 ----
-include::{samplesdir}/rest-area-vrazne.xml[lines=1..9]
+include::{samplesdir}/rest-area-vrazne.xml[lines=1..11]
 include::{samplesdir}/rest-area-vrazne.xml[tag=header]
 include::{samplesdir}/rest-area-vrazne.xml[tag=table-head]
 include::{samplesdir}/rest-area-vrazne.xml[tag=place-head]

@@ -8,5 +8,7 @@
 * Popis odpovídá datům poskytovaným ve verzi tabulky 2606 (síť GN 26.06):
 ** logická skupina pro dodávky se uvádí typem vozidla `van`,
 ** parkovací lokality mají bod pro zobrazení,
-** nové kategorie vybavení zapisované jako `other` s popisem (viz <<sluzby>>).
-* Změny formátu 2.1: typ vozidla `heavyVehicle`, kategorie vybavení `other` s popisem.
+** stání mohou být vyhrazena nebo určena skupinám uživatelů (`userGroup`),
+** služby a vybavení se dělí na body zájmu, služby a vybavení bodu zájmu a vybavení mimo bod zájmu
+   (viz <<sluzby>>), kategorie vybavení `other` mají pevný popis.
+* Změny formátu 2.1: hlavička zprávy (`@profileName`, `@profileVersion`, identifikátor zdroje ve `feedType`).

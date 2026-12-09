@@ -3,8 +3,11 @@
 
 == 2.1
 
-* Typ vozidla `heavyVehicle` (výčet `VehicleTypeEnum`).
-* Nové kategorie vybavení zapisované jako `other` s popisem v češtině a angličtině (lavička, směnárna, vysavač, cvičební prvky, el. přípojka 400 V a 230 V, dobíjecí kiosek, WC s přebalovacím koutkem).
+* Hlavička zprávy jednotně s ostatními formáty NDIC: formát identifikují atributy kořene `@profileName`
+  (`cz-ndic_d2-itp-table`) a `@profileVersion` (`2.1`), `feedType` nese identifikátor zdroje z registru NAP
+  (`x-source:cz-ndic_d2-itp-table-v2`), `feedDescription` se neuvádí. Schéma ani výběr se nemění.
+* Pevný seznam kategorií vybavení zapisovaných jako `other` s popisem v češtině a angličtině (lavička, směnárna,
+  vysavač, cvičební prvky, el. přípojka 400 V a 230 V, dobíjecí kiosek, přebalovací koutek, WC s přebalovacím koutkem).
 * Vzorek Vražné (P, L) podle GN 2026.06.
 
 == 2.0

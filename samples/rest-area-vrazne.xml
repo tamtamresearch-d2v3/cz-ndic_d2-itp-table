@@ -6,14 +6,11 @@
          xmlns="http://datex2.eu/schema/3/d2Payload"
          lang="cs"
          modelBaseVersion="3"
+         profileName="cz-ndic_d2-itp-table"
+         profileVersion="2.1"
          xsi:type="prk:ParkingTablePublication">
 	<!-- tag::header[] -->
-	<com:feedDescription>
-		<com:values>
-			<com:value lang="cs">x-source:cz-ndic_d2-itp-table-v2.1</com:value>
-		</com:values>
-	</com:feedDescription>
-	<com:feedType>x-format:cz-ndic_d2-itp-table-v2.1</com:feedType>
+	<com:feedType>x-source:cz-ndic_d2-itp-table-v2</com:feedType>
 	<com:publicationTime>2026-08-06T09:41:58.817752</com:publicationTime>
 	<com:publicationCreator>
 		<com:country>cz</com:country>

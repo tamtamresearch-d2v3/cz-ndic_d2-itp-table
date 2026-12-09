@@ -15,8 +15,8 @@ model:
   version: '3.4'
   publication: ParkingTablePublication
   extensions: []
-# Formát identifikuje feedType (x-format:…), ne @profileName/@profileVersion – hlavička dodavatele.
-identification: feedType
+# Formát identifikují atributy kořene @profileName/@profileVersion; feedType nese identifikátor zdroje.
+identification: profile
 schema:
   dir: schema
   entry: DATEXII_3_D2Payload.xsd
