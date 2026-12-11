@@ -432,6 +432,10 @@ Odpočívka, která má v lokační tabulce ALERT-C <<ISO14819-3>> vlastní bodo
 IMPORTANT: Význam `alertCDirectionCoded` je opačný než význam bitu `direction` v RDS-TMC, který slouží
 k dohledání sekundární lokace.
 
+Význam `alertCDirectionCoded` a `alertCAffectedDirection` s obrázky pro všechny kombinace hodnot (bodové
+i liniové lokace) uvádí dokumentace DATEX II:
+https://docs.datex2.eu/levels/mastering/location/alertc/[Alert-C – DATEX II Docs].
+
 Kladný směr lokační tabulky (pořadí lokací) určuje lokační tabulka pro každou komunikaci zvlášť a nemusí
 souhlasit se směrem staničení. Na D1, D8, D10, D11, D35 a D46 souhlasí, na D2, D3, D4, D5, D6, D48, D52, D55 a D56
 je opačný. Směr vjezdu vůči staničení (`directionRelativeAtPoint`, viz <<polohy>>) a kódovaný směr ALERT-C proto
