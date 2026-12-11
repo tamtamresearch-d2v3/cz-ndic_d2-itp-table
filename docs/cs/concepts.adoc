@@ -168,6 +168,9 @@ Logické skupiny se uvádějí pro všech sedm typů vždy, i když odpočívka 
 (`spacesTotal` = `0`). Počet míst logické skupiny je součtem fyzických skupin téhož typu na odpočívce.
 Typy vozidel `anyVehicle`, `heavyVehicle` a `trailer` se nepoužívají.
 
+.Statistická lokalita a logické skupiny parkovacích míst
+image::odpocivka-pocty-mist.svg[Statistická lokalita a logické skupiny,width=640,align="center"]
+
 .Statistická lokalita a logická skupina (vzorek `rest-area-vrazne.xml`)
 [source,xml]
 ----
@@ -255,6 +258,9 @@ restaurace nebo lékárna uvnitř čerpací stanice
 `restArea-<GN odpočívky>-equip-<pořadí>` |koš, místo pro piknik, kompresor na pneumatiky, dětské hřiště,
 voda, WC, automat
 |===
+
+.Tři role služeb a vybavení a jejich poloha
+image::odpocivka-sluzby-role.svg[Role služeb a vybavení,width=640,align="center"]
 
 Bod zájmu uvádí navíc:
 
@@ -386,6 +392,9 @@ staničení)
 |parkovací stání |`coordinatesForDisplay` – přibližný střed stání; `pointByCoordinates` – vjezd na stání
 promítnutý na síť GN
 |===
+
+.Polohy objektů tabulky odpočívek
+image::odpocivka-polohy.svg[Polohy objektů,width=560,align="center"]
 
 [[alertc]]
 === Popis polohy pomocí ALERT-C

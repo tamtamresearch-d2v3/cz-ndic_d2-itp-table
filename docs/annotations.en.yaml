@@ -16,4 +16,28 @@
 # _enum:                # překlady hodnot výčtů pro celý formát (přepisují sdílený slovník kitu)
 #   ProbabilityEnum.certain: jistá
 # _unused_types: [LinearLocation]   # třídy, které schéma připouští, ale formát nepoužívá (ve výčtech variant se neuvádějí)
-{}
+
+ParkingTable:
+  _: The single table of rest areas `CzechParkingTableRSD`.
+  versionTime:
+    ndic: Release time of the Global Network version from which the table content is derived.
+  informationManager:
+    ndic: Creator of the table content.
+HierarchyElementGeneral:
+  layer:
+    ndic: Level in the hierarchy – 0 rest area, 1 access and parking site, 2 group of parking spaces, 3 parking space.
+  parentId:
+    ndic: Reference to the parent object (identifier and version); not given for the rest area.
+FacilityObject:
+  externalIdentifier:
+    ndic: Identifier of the rest area in the ŘSD register of objects; a parking site gives the identifier of its rest area. It is not the GN identifier used in `@id`.
+  lastUpdated:
+    ndic: Release time of the GN version from which the object data are derived; for an unchanged rest area the time of the first release.
+  supplementalFacility:
+    ndic: Services and equipment are given only for the rest area.
+SubplaceElement:
+  subplaceType:
+    ndic: The statistical parking site has `statisticsOnly`; not given for parking sites.
+Characteristics:
+  spacesTotal:
+    ndic: Number of spaces for one vehicle type; for a logical group the total for the rest area, 0 is also given.
