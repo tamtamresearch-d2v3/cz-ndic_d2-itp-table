@@ -368,20 +368,15 @@ a stání (viz <<zpracovani>>). Odkazy v tabulce i ze stavové publikace ukazuje
   identifikátoru i verze; polohu, počet míst a typ vozidla bere odběratel z tabulky. Odkazuje-li stavová
   publikace na jinou verzi tabulky, než má odběratel načtenou, má odběratel načíst aktuální tabulku; stav
   objektu, který v tabulce není, nelze spárovat.
-* *Neznámé hodnoty:* služby a vybavení typu `other` nesou popis česky a anglicky (viz <<sluzby>>); hodnoty
-  výčtů mimo popis v této dokumentaci (včetně `_extended`) má odběratel bez chyby přeskočit nebo zobrazit
-  obecně.
+* *Popisy „jiné“:* služby a vybavení typu `other` nesou popis česky a anglicky (viz <<sluzby>>).
 * *Polohy* jsou bodové (viz <<polohy>>); pro zobrazení odpočívky stačí `coordinatesForDisplay`, pro navázání na
   dopravní informace kód ALERT-C, pokud ho odpočívka má.
+include::{kitdir}/shared/cs/zpracovani.adoc[]
 
 [[validace]]
 === Validace
 
-Strukturu zprávy ověřuje W3C XML schéma z balíčku specifikace `{schema-uri}.zip`; vstupním souborem je
-`schema/DATEXII_3_D2Payload.xsd`. Schéma ověří strukturu, datové typy a povolené hodnoty výčtů. Neověří
-pravidla tohoto formátu, která musí zkontrolovat poskytovatel (a může zkontrolovat odběratel):
-
-* hlavičku: `@profileName` = `cz-ndic_d2-itp-table`, `@profileVersion` = `2.1`, `feedType` = identifikátor zdroje,
+include::{kitdir}/shared/cs/validace.adoc[]
 * jedinečnost dvojice identifikátor a verze u objektů tabulky (odpočívky, jejich části, služby a vybavení) a tvar
   identifikátorů (viz <<identifikace>>); popis provozovatele (`operator`) vložený do odpočívky se mezi objekty
   tabulky nepočítá,
