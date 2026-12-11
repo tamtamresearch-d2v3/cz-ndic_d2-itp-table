@@ -2,7 +2,7 @@
 
 Formát poskytuje dlouhodobě platný (statický) popis dálničních odpočívek a parkovišť pro nákladní vozidla:
 uspořádání odpočívky, vjezdy, počty parkovacích míst podle typu vozidla, jednotlivá parkovací stání, služby
-a vybavení. Aktuální stav a obsazenost poskytuje samostatný formát `x-format:cz-ndic_d2-itp-situation-v2.0`,
+a vybavení. Aktuální stav a obsazenost poskytuje samostatný formát `x-format:cz-ndic_d2-itp-status-v2.0`,
 který na tabulku odpočívek odkazuje.
 
 Formát vychází z DATEX II publikace `prk:ParkingTablePublication` <<TS16157-6>>; služby a vybavení popisuje
@@ -15,7 +15,7 @@ V přehledu:
   159 odpočívek); počty míst pro sedm typů vozidel (viz <<statistika>>).
 * *Aktualizace:* nová verze tabulky vzniká s každým vydáním sítě GN, tj. zpravidla dvakrát ročně (viz
   <<identifikace>>). Každá publikace obsahuje celou tabulku; zdroj poskytuje vždy aktuální verzi.
-* *Vazba na stav:* stavová publikace `x-format:cz-ndic_d2-itp-situation-v2.0` odkazuje na tabulku a její objekty
+* *Vazba na stav:* stavová publikace `x-format:cz-ndic_d2-itp-status-v2.0` odkazuje na tabulku a její objekty
   identifikátorem a verzí (viz <<zpracovani>>).
 * *Přístup:* zdroje dat v tomto formátu, jejich přístupové body a podmínky užití uvádí registr národního
   přístupového bodu <<nap>> (zdroj `x-source:cz-ndic_d2-itp-table-v2`).
@@ -82,7 +82,7 @@ Publikace obsahuje jednu tabulku odpočívek `parkingTable` s identifikátorem `
 * `informationManager` – tvůrce obsahu tabulky (kód země a zkratka),
 * `hierarchyElementGeneral` – objekty odpočívek (viz <<hierarchie>>).
 
-Na identifikátor a verzi tabulky odkazuje stavová publikace (`x-format:cz-ndic_d2-itp-situation-v2.0`).
+Na identifikátor a verzi tabulky odkazuje stavová publikace (`x-format:cz-ndic_d2-itp-status-v2.0`).
 
 .Tabulka odpočívek (vzorek `rest-area-vrazne.xml`)
 [source,xml]
@@ -357,7 +357,7 @@ image::odpocivka-odkazy.svg[Odkazy mezi objekty,width=100%,align="center"]
 * *Nová verze tabulky:* každá publikace obsahuje celou tabulku. Objekty se porovnávají podle identifikátoru
   a verze: stejný identifikátor s vyšší verzí nahrazuje původní objekt, nový identifikátor je nový objekt,
   objekt, který v nové verzi tabulky chybí, se zrušil. Nezměněné objekty si ponechávají identifikátor i verzi.
-* *Stavová publikace* (`x-format:cz-ndic_d2-itp-situation-v2.0`) odkazuje na identifikátor a verzi tabulky
+* *Stavová publikace* (`x-format:cz-ndic_d2-itp-status-v2.0`) odkazuje na identifikátor a verzi tabulky
   (`parkingTableReference`) a každým stavovým záznamem (`parkingStatusInformation/reference`) na jeden objekt
   tabulky jeho identifikátorem a verzí: na odpočívku (záznam `prk:PlaceStatus`), logickou skupinu, fyzickou
   skupinu (`prk:ParkingStatusInformation`) a stání (`prk:SpaceStatus`). Na vjezdy, parkovací lokality,
