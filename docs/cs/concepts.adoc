@@ -394,7 +394,7 @@ promítnutý na síť GN
 |===
 
 .Polohy objektů tabulky odpočívek
-image::odpocivka-polohy.svg[Polohy objektů,width=560,align="center"]
+image::odpocivka-polohy.svg[Polohy objektů,width=640,align="center"]
 
 [[alertc]]
 === Popis polohy pomocí ALERT-C
