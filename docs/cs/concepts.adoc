@@ -121,10 +121,10 @@ objekt je v tabulce vždy uveden před podřízenými. Úroveň v hierarchii ud�
 * *Parkovací stání* je jedno místo pro jedno vozidlo, vyznačené vodorovným značením.
 
 .Hierarchie parkovacích objektů a struktura identifikátorů
-image::parking-identifiers.png[Hierarchie objektů a identifikátory,width=640,align="center"]
+image::parking-identifiers.png[Hierarchie objektů a identifikátory,width=100%,align="center"]
 
 .Rozdělení odpočívky na parkovací lokality (příklad)
-image::odpocivka-lokality.png[Rozdělení odpočívky na parkovací lokality,width=640,align="center"]
+image::odpocivka-lokality.png[Rozdělení odpočívky na parkovací lokality,width=100%,align="center"]
 
 .Odpočívka – úvod a provozovatel (vzorek `rest-area-vrazne.xml`)
 [source,xml]
@@ -169,7 +169,7 @@ Logické skupiny se uvádějí pro všech sedm typů vždy, i když odpočívka 
 Typy vozidel `anyVehicle`, `heavyVehicle` a `trailer` se nepoužívají.
 
 .Statistická lokalita a logické skupiny parkovacích míst
-image::odpocivka-pocty-mist.svg[Statistická lokalita a logické skupiny,width=640,align="center"]
+image::odpocivka-pocty-mist.svg[Statistická lokalita a logické skupiny,width=100%,align="center"]
 
 .Statistická lokalita a logická skupina (vzorek `rest-area-vrazne.xml`)
 [source,xml]
@@ -216,7 +216,7 @@ Poloha stání má dva body (konvence NDIC): `coordinatesForDisplay` je přibli�
 `pointByCoordinates` vjezd na stání promítnutý na síť GN (viz <<polohy>>).
 
 .Rozdělení odpočívky na skupiny parkovacích míst a stání (příklad; písmena označují typ vozidla)
-image::odpocivka-skupiny-stani.png[Skupiny parkovacích míst a stání,width=640,align="center"]
+image::odpocivka-skupiny-stani.png[Skupiny parkovacích míst a stání,width=100%,align="center"]
 
 .Parkovací lokalita, fyzická skupina a stání (vzorek `rest-area-vrazne.xml`)
 [source,xml]
@@ -260,7 +260,7 @@ voda, WC, automat
 |===
 
 .Tři role služeb a vybavení a jejich poloha
-image::odpocivka-sluzby-role.svg[Role služeb a vybavení,width=640,align="center"]
+image::odpocivka-sluzby-role.svg[Role služeb a vybavení,width=100%,align="center"]
 
 Bod zájmu uvádí navíc:
 
@@ -288,7 +288,7 @@ Služby a vybavení, pro které číselník DATEX II nemá hodnotu, se uváděj�
 |===
 
 .Body zájmu, jejich služby a vybavení a vybavení mimo bod zájmu (příklad)
-image::odpocivka-sluzby.png[Služby a vybavení odpočívky,width=640,align="center"]
+image::odpocivka-sluzby.png[Služby a vybavení odpočívky,width=100%,align="center"]
 
 .Bod zájmu, jeho vybavení a vybavení mimo bod zájmu (vzorek `rest-area-vrazne.xml`)
 [source,xml]
@@ -395,7 +395,7 @@ promítnutý na síť GN
 |===
 
 .Polohy objektů tabulky odpočívek
-image::odpocivka-polohy.svg[Polohy objektů,width=640,align="center"]
+image::odpocivka-polohy.svg[Polohy objektů,width=100%,align="center"]
 
 [[alertc]]
 === Popis polohy pomocí ALERT-C
