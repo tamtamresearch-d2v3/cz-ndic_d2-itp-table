@@ -120,8 +120,9 @@ objekt je v tabulce vždy uveden před podřízenými. Úroveň v hierarchii ud�
   parkování a uvádí jejich počet.
 * *Parkovací stání* je jedno místo pro jedno vozidlo, vyznačené vodorovným značením.
 
-.Hierarchie parkovacích objektů a struktura identifikátorů
-image::parking-identifiers.png[Hierarchie objektů a identifikátory,width=100%,align="center"]
+[[obr-hierarchie]]
+.Hierarchie objektů odpočívky, třídy DATEX II, identifikátory a odkazy
+image::odpocivka-hierarchie.svg[Hierarchie objektů, identifikátory a odkazy,width=100%,align="center"]
 
 .Rozdělení odpočívky na parkovací lokality (příklad)
 image::odpocivka-lokality.png[Rozdělení odpočívky na parkovací lokality,width=100%,align="center"]
@@ -345,10 +346,7 @@ version="1"/>`. Odkaz platí jen pro uvedenou verzi cíle. `@targetClass` je u o
 `fac:FacilityObject`; druh objektu se pozná z identifikátoru. V tabulce odkazují `parentId` (na nadřízený objekt)
 a `associatedFacility/facilityReference` (služba bodu zájmu na bod zájmu); služby a vybavení jsou v odpočívce
 vnořené a na ni neodkazují. Stavová publikace odkazuje na tabulku a na odpočívky, logické a fyzické skupiny
-a stání (viz <<zpracovani>>).
-
-.Odkazy mezi objekty tabulky a ze stavové publikace
-image::odpocivka-odkazy.svg[Odkazy mezi objekty,width=100%,align="center"]
+a stání (viz <<zpracovani>>). Odkazy v tabulce i ze stavové publikace ukazuje <<obr-hierarchie>>.
 
 [[zpracovani]]
 === Zpracování u odběratele
