@@ -324,6 +324,11 @@ objektů:
 Pořadí ve fyzické skupině rozlišuje skupiny téže řady v síti GN podle typu vozidla. Vybavení mimo bod zájmu
 nemá v síti GN vlastní identifikátor, proto se váže na odpočívku.
 
+Identifikátory odpočívek, logických a fyzických skupin a stání, na které odkazuje stavová publikace (viz
+<<zpracovani>>), jsou mezi verzemi tabulky stálé: objekt si identifikátor ponechává, dokud trvá, a pořadí fyzické
+skupiny se nepřečíslovává (ani když jiná skupina téže řady zanikne). Identifikátor zrušeného objektu se znovu
+nepoužije pro jiný objekt.
+
 Pravidla verzování:
 
 * Nová verze objektu (stejný identifikátor, verze o jedna vyšší) vzniká jen při trvalé změně objektu; změna
