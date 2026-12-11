@@ -446,10 +446,8 @@ https://docs.datex2.eu/levels/mastering/location/alertc/[Alert-C – DATEX II Do
 Kladný směr lokační tabulky (pořadí lokací) určuje lokační tabulka pro každou komunikaci zvlášť a nemusí
 souhlasit se směrem staničení. Na D1, D8, D10, D11, D35 a D46 souhlasí, na D2, D3, D4, D5, D6, D48, D52, D55 a D56
 je opačný. Směr vjezdu vůči staničení (`directionRelativeAtPoint`, viz <<polohy>>) a kódovaný směr ALERT-C proto
-u téže odpočívky mohou mít „opačné“ hodnoty:
-
-.Kladný směr ALERT-C, staničení a vjezd na odpočívku
-image::odpocivka-alertc-smer.svg[Směr ALERT-C a staničení,width=100%,align="center"]
+u téže odpočívky mohou mít „opačné“ hodnoty. Směr kódování ALERT-C podrobněji vysvětluje dokumentace formátu
+`x-format:cz-ndic_d2-common-v2.0` (kapitola Popis polohy pomocí ALERT-C).
 
 Kód ALERT-C nemají odpočívky, které v lokační tabulce nejsou (ve verzi tabulky 2606 jde o 34 ze 159 odpočívek);
 jejich polohu popisují jen souřadnice.
