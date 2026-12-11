@@ -354,7 +354,7 @@
 			              version="1"/>
 			<prk:characteristics>
 				<prk:structureType>offStreetSurface</prk:structureType>
-				<prk:spacesTotal>0</prk:spacesTotal>
+				<prk:spacesTotal>58</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
 		<!-- tag::logical[] -->
@@ -371,7 +371,7 @@
 			              version="1"/>
 			<prk:characteristics>
 				<prk:structureType>offStreetSurface</prk:structureType>
-				<prk:spacesTotal>0</prk:spacesTotal>
+				<prk:spacesTotal>39</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
 		<!-- end::logical[] -->
@@ -388,7 +388,7 @@
 			              version="1"/>
 			<prk:characteristics>
 				<prk:structureType>offStreetSurface</prk:structureType>
-				<prk:spacesTotal>0</prk:spacesTotal>
+				<prk:spacesTotal>4</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
 		<prk:hierarchyElementGeneral id="restArea-10001-statisticalGroup-caravan"
@@ -452,7 +452,7 @@
 			              version="1"/>
 			<prk:characteristics>
 				<prk:structureType>offStreetSurface</prk:structureType>
-				<prk:spacesTotal>0</prk:spacesTotal>
+				<prk:spacesTotal>6</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
 		<!-- tag::parking[] -->
@@ -3417,7 +3417,7 @@
 			              version="1"/>
 			<prk:characteristics>
 				<prk:structureType>offStreetSurface</prk:structureType>
-				<prk:spacesTotal>0</prk:spacesTotal>
+				<prk:spacesTotal>31</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
 		<prk:hierarchyElementGeneral id="restArea-10002-statisticalGroup-lorry"
@@ -3433,7 +3433,7 @@
 			              version="1"/>
 			<prk:characteristics>
 				<prk:structureType>offStreetSurface</prk:structureType>
-				<prk:spacesTotal>0</prk:spacesTotal>
+				<prk:spacesTotal>37</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
 		<prk:hierarchyElementGeneral id="restArea-10002-statisticalGroup-bus"
@@ -3449,7 +3449,7 @@
 			              version="1"/>
 			<prk:characteristics>
 				<prk:structureType>offStreetSurface</prk:structureType>
-				<prk:spacesTotal>0</prk:spacesTotal>
+				<prk:spacesTotal>4</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
 		<prk:hierarchyElementGeneral id="restArea-10002-statisticalGroup-caravan"
@@ -3513,7 +3513,7 @@
 			              version="1"/>
 			<prk:characteristics>
 				<prk:structureType>offStreetSurface</prk:structureType>
-				<prk:spacesTotal>0</prk:spacesTotal>
+				<prk:spacesTotal>6</prk:spacesTotal>
 			</prk:characteristics>
 		</prk:hierarchyElementGeneral>
 		<prk:hierarchyElementGeneral id="parking-100002"

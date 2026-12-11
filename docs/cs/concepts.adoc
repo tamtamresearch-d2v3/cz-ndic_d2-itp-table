@@ -345,7 +345,8 @@ Strukturu zprávy ověřuje W3C XML schéma z balíčku specifikace `{schema-uri
 pravidla tohoto formátu, která musí zkontrolovat poskytovatel (a může zkontrolovat odběratel):
 
 * hlavičku: `@profileName` = `cz-ndic_d2-itp-table`, `@profileVersion` = `2.1`, `feedType` = identifikátor zdroje,
-* jedinečnost dvojice identifikátor a verze a tvar identifikátorů (viz <<identifikace>>),
+* jedinečnost dvojice identifikátor a verze objektů tabulky a tvar identifikátorů (viz <<identifikace>>); provozovatel
+  (`operator`) se u každé odpočívky opakuje se stejným identifikátorem a verzí,
 * existenci objektu, na který odkazuje `parentId` nebo `associatedFacility`, včetně verze,
 * úrovně (`layer`) a druhy objektů (`type`) podle hierarchie (viz <<hierarchie>>),
 * u každé odpočívky alespoň jeden vjezd, jednu statistickou lokalitu se sedmi logickými skupinami a shodu počtu
