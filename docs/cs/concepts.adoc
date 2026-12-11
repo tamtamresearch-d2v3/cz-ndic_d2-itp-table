@@ -334,6 +334,17 @@ Pravidla verzování:
   identifikátor i verzi. Předchozí verze tabulky se už nemění.
 * Krátkodobé změny (uzavření, stavba, obsazenost) nejsou součástí tabulky; poskytuje je stavová publikace.
 
+Odkazy mezi objekty mají vždy tvar odkazu DATEX II na verzovaný objekt: prázdný element s atributy `@id`,
+`@version` a `@targetClass`, např. `<prk:parentId targetClass="fac:FacilityObject" id="parkingGroup-100074-0"
+version="1"/>`. Odkaz platí jen pro uvedenou verzi cíle. `@targetClass` je u objektů tabulky vždy
+`fac:FacilityObject`; druh objektu se pozná z identifikátoru. V tabulce odkazují `parentId` (na nadřízený objekt)
+a `associatedFacility/facilityReference` (služba bodu zájmu na bod zájmu); služby a vybavení jsou v odpočívce
+vnořené a na ni neodkazují. Stavová publikace odkazuje na tabulku a na odpočívky, logické a fyzické skupiny
+a stání (viz <<zpracovani>>).
+
+.Odkazy mezi objekty tabulky a ze stavové publikace
+image::odpocivka-odkazy.svg[Odkazy mezi objekty,width=100%,align="center"]
+
 [[zpracovani]]
 === Zpracování u odběratele
 
@@ -347,8 +358,13 @@ Pravidla verzování:
   a verze: stejný identifikátor s vyšší verzí nahrazuje původní objekt, nový identifikátor je nový objekt,
   objekt, který v nové verzi tabulky chybí, se zrušil. Nezměněné objekty si ponechávají identifikátor i verzi.
 * *Stavová publikace* (`x-format:cz-ndic_d2-itp-situation-v2.0`) odkazuje na identifikátor a verzi tabulky
-  a na objekty tabulky jejich identifikátorem a verzí. Odkazuje-li na jinou verzi tabulky, než má odběratel
-  načtenou, má odběratel načíst aktuální tabulku; stav objektu, který v tabulce není, nelze spárovat.
+  (`parkingTableReference`) a každým stavovým záznamem (`parkingStatusInformation/reference`) na jeden objekt
+  tabulky jeho identifikátorem a verzí: na odpočívku (záznam `prk:PlaceStatus`), logickou skupinu, fyzickou
+  skupinu (`prk:ParkingStatusInformation`) a stání (`prk:SpaceStatus`). Na vjezdy, parkovací lokality,
+  statistickou lokalitu, služby a vybavení neodkazuje. Záznam se páruje s objektem tabulky podle shody
+  identifikátoru i verze; polohu, počet míst a typ vozidla bere odběratel z tabulky. Odkazuje-li stavová
+  publikace na jinou verzi tabulky, než má odběratel načtenou, má odběratel načíst aktuální tabulku; stav
+  objektu, který v tabulce není, nelze spárovat.
 * *Neznámé hodnoty:* služby a vybavení typu `other` nesou popis česky a anglicky (viz <<sluzby>>); hodnoty
   výčtů mimo popis v této dokumentaci (včetně `_extended`) má odběratel bez chyby přeskočit nebo zobrazit
   obecně.
@@ -416,8 +432,16 @@ Odpočívka, která má v lokační tabulce ALERT-C <<ISO14819-3>> vlastní bodo
 IMPORTANT: Význam `alertCDirectionCoded` je opačný než význam bitu `direction` v RDS-TMC, který slouží
 k dohledání sekundární lokace.
 
+Kladný směr lokační tabulky (pořadí lokací) určuje lokační tabulka pro každou komunikaci zvlášť a nemusí
+souhlasit se směrem staničení. Na D1, D8, D10, D11, D35 a D46 souhlasí, na D2, D3, D4, D5, D6, D48, D52, D55 a D56
+je opačný. Směr vjezdu vůči staničení (`directionRelativeAtPoint`, viz <<polohy>>) a kódovaný směr ALERT-C proto
+u téže odpočívky mohou mít „opačné“ hodnoty:
+
+.Kladný směr ALERT-C, staničení a vjezd na odpočívku
+image::odpocivka-alertc-smer.svg[Směr ALERT-C a staničení,width=100%,align="center"]
+
 Kód ALERT-C nemají odpočívky, které v lokační tabulce nejsou (ve verzi tabulky 2606 jde o 34 ze 159 odpočívek);
 jejich polohu popisují jen souřadnice.
 
-// TODO (9. 12. 2026): význam alertCAffectedDirection ověřit u CEDA – v datech odpovídá vždy alertCDirectionCoded
-// (positive → aligned, negative → opposite); dokumentace 2.0.2 jej vztahovala ke směru prvku GN.
+// TODO (11. 12. 2026): alertCAffectedDirection – podle DATEX II směr vůči zakódovanému směru (u odpočívky vždy
+// aligned); data a text výše uvádějí opposite u negative. Rozhodnout podle dozor/itp-table/otazky-ceda-2026-12-11.md (1).
