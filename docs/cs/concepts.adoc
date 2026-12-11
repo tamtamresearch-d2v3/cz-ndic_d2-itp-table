@@ -421,7 +421,8 @@ Odpočívka, která má v lokační tabulce ALERT-C <<ISO14819-3>> vlastní bodo
 
 * Lokační tabulku určují:
 ** `alertCLocationCountryCode` – kód země podle IEC 62106, pro ČR vždy `2`,
-** `alertCLocationTableNumber` – číslo lokační tabulky (TABCD), pro lokační tabulku ČR `25`,
+** `alertCLocationTableNumber` – číslo lokační tabulky TABCD; ČR má přidělený rozsah 25–28, platná lokační tabulka
+   má `25` (nejde o CID, který je pro ČR vždy 11),
 ** `alertCLocationTableVersion` – verze lokační tabulky, se kterou byla poloha zakódována (např. `11.0`).
 * `alertCMethod2PrimaryPointLocation/alertCLocation/specificLocation` – kód lokace odpočívky v lokační tabulce.
 * `alertCDirection/alertCDirectionCoded` – směr jízdy, ze kterého je odpočívka přístupná, vůči směru kódování
