@@ -1,5 +1,10 @@
 # Ruční texty k tabulkám elementů – viz popis klíčů v kitu (annotations.cs.yaml).
 
+# Určení hodnot výčtů, které se odchylují od slovníku kitu (ČSN P CEN/TS 16157-6 uvádí „Odpočívadlo“, „Servisní zóna“)
+_enum:
+  ParkingUsageScenarioEnum.restArea: Odpočívka
+  ParkingUsageScenarioEnum.serviceArea: Odpočívka se službami
+
 ParkingTable:
   _: Jediná tabulka odpočívek `CzechParkingTableRSD`.
   versionTime:

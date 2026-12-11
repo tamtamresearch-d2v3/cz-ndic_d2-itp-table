@@ -9,6 +9,18 @@ Formát vychází z DATEX II publikace `prk:ParkingTablePublication` <<TS16157-6
 třídami jmenného prostoru `fac` (Facilities). Obsah tabulky je odvozen z databáze silniční sítě Global Network
 (dále GN), ze které pochází i identifikátory objektů.
 
+V přehledu:
+
+* *Pokrytí:* dálniční odpočívky a parkoviště pro nákladní vozidla na celém území ČR (ve verzi tabulky 2606
+  159 odpočívek); počty míst pro sedm typů vozidel (viz <<statistika>>).
+* *Aktualizace:* nová verze tabulky vzniká s každým vydáním sítě GN, tj. zpravidla dvakrát ročně (viz
+  <<identifikace>>). Každá publikace obsahuje celou tabulku; zdroj poskytuje vždy aktuální verzi.
+* *Vazba na stav:* stavová publikace `x-format:cz-ndic_d2-itp-situation-v2.0` odkazuje na tabulku a její objekty
+  identifikátorem a verzí (viz <<zpracovani>>).
+* *Přístup:* zdroje dat v tomto formátu, jejich přístupové body a podmínky užití uvádí registr národního
+  přístupového bodu <<nap>> (zdroj `x-source:cz-ndic_d2-itp-table-v2`).
+* *Známá omezení:* 34 odpočívek nemá kód polohy ALERT-C (viz <<alertc>>).
+
 [[pojmy]]
 === Pojmy
 

@@ -11,6 +11,7 @@
 ** stání mohou být vyhrazena nebo určena skupinám uživatelů (`userGroup`),
 ** služby a vybavení se dělí na body zájmu, služby a vybavení bodu zájmu a vybavení mimo bod zájmu
    (viz <<sluzby>>), kategorie vybavení `other` mají pevný popis.
-* Doplněny kapitoly Pojmy, Zpracování u odběratele a Validace a obrázky z dokumentace 2.0.2.
+* Doplněn přehled formátu (pokrytí, aktualizace, vazba na stav, přístup, známá omezení), kapitoly Pojmy,
+  Zpracování u odběratele a Validace a obrázky z dokumentace 2.0.2.
 * Změny formátu 2.1: hlavička zprávy (`@profileName`, `@profileVersion`, identifikátor zdroje ve `feedType`)
   a profil zúžený na publikovaný obsah; tabulky elementů v kapitole 4 popisují celý zúžený profil.
