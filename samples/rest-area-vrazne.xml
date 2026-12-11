@@ -54,7 +54,7 @@
 				</loc:coordinatesForDisplay>
 				<loc:alertCPoint xsi:type="loc:AlertCMethod2Point">
 					<loc:alertCLocationCountryCode>2</loc:alertCLocationCountryCode>
-					<loc:alertCLocationTableNumber>11</loc:alertCLocationTableNumber>
+					<loc:alertCLocationTableNumber>25</loc:alertCLocationTableNumber>
 					<loc:alertCLocationTableVersion>11.0</loc:alertCLocationTableVersion>
 					<loc:alertCDirection>
 						<loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
@@ -3165,7 +3165,7 @@
 				</loc:coordinatesForDisplay>
 				<loc:alertCPoint xsi:type="loc:AlertCMethod2Point">
 					<loc:alertCLocationCountryCode>2</loc:alertCLocationCountryCode>
-					<loc:alertCLocationTableNumber>11</loc:alertCLocationTableNumber>
+					<loc:alertCLocationTableNumber>25</loc:alertCLocationTableNumber>
 					<loc:alertCLocationTableVersion>11.0</loc:alertCLocationTableVersion>
 					<loc:alertCDirection>
 						<loc:alertCDirectionCoded>negative</loc:alertCDirectionCoded>
