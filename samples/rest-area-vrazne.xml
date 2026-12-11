@@ -3169,7 +3169,7 @@
 					<loc:alertCLocationTableVersion>11.0</loc:alertCLocationTableVersion>
 					<loc:alertCDirection>
 						<loc:alertCDirectionCoded>negative</loc:alertCDirectionCoded>
-						<loc:alertCAffectedDirection>opposite</loc:alertCAffectedDirection>
+						<loc:alertCAffectedDirection>aligned</loc:alertCAffectedDirection>
 					</loc:alertCDirection>
 					<loc:alertCMethod2PrimaryPointLocation>
 						<loc:alertCLocation>

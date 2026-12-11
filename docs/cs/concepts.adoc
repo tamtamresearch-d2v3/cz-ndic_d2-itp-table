@@ -427,8 +427,9 @@ Odpočívka, která má v lokační tabulce ALERT-C <<ISO14819-3>> vlastní bodo
 * `alertCMethod2PrimaryPointLocation/alertCLocation/specificLocation` – kód lokace odpočívky v lokační tabulce.
 * `alertCDirection/alertCDirectionCoded` – směr jízdy, ze kterého je odpočívka přístupná, vůči směru kódování
   lokací v tabulce: `positive` v kladném směru (lokace následují podle kladných offsetů), `negative` v záporném.
-* `alertCDirection/alertCAffectedDirection` – vztah polohy ke směru kódování: `aligned` u odpočívek přístupných
-  v kladném směru, `opposite` u odpočívek přístupných v záporném směru.
+* `alertCDirection/alertCAffectedDirection` – kterého směru jízdy se poloha týká vůči směru popsanému polohou
+  (`alertCDirectionCoded`): u odpočívky vždy `aligned`, protože odpočívka je přístupná právě ze směru, ve kterém je
+  poloha zakódována. Hodnota `opposite` (protější jízdní pás) se nepoužívá.
 
 IMPORTANT: Význam `alertCDirectionCoded` je opačný než význam bitu `direction` v RDS-TMC, který slouží
 k dohledání sekundární lokace.
@@ -447,6 +448,3 @@ image::odpocivka-alertc-smer.svg[Směr ALERT-C a staničení,width=100%,align="c
 
 Kód ALERT-C nemají odpočívky, které v lokační tabulce nejsou (ve verzi tabulky 2606 jde o 34 ze 159 odpočívek);
 jejich polohu popisují jen souřadnice.
-
-// TODO (11. 12. 2026): alertCAffectedDirection – podle DATEX II směr vůči zakódovanému směru (u odpočívky vždy
-// aligned); data a text výše uvádějí opposite u negative. Rozhodnout podle dozor/itp-table/otazky-ceda-2026-12-11.md (1).
