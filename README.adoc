@@ -40,7 +40,7 @@ Bez make (Windows PowerShell):
 
 [source,powershell]
 ----
-docker run --rm -v "${PWD}:/work" -w /work ghcr.io/tamtamresearch-d2v3/ndic-docs-kit:0.6.9 d2doc build .
+docker run --rm -v "${PWD}:/work" -w /work ghcr.io/tamtamresearch-d2v3/ndic-docs-kit:0.6.10 d2doc build .
 ----
 
 Postup psaní dokumentace a pravidla verzování viz README v repozitáři `ndic-docs-kit`.
