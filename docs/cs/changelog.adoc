@@ -16,7 +16,7 @@
   s identifikátory a odkazy, počtů míst, rolí služeb a poloh objektů (nahrazují obr. 1, 4, 5 a 8 dokumentace
   2.0.2).
 * Doplněn tvar odkazů mezi objekty (`@id`, `@version`, `@targetClass`), odkazy ze stavové publikace
-  `x-format:cz-ndic_d2-itp-status-v2.0` a stálost identifikátorů, na které stavová publikace odkazuje (viz
+  `x-format:cz-ndic_d2-itp-status-v2.1` a stálost identifikátorů, na které stavová publikace odkazuje (viz
   <<identifikace>>, <<zpracovani>>).
 * Upřesněn popis ALERT-C (viz <<alertc>>): číslo lokační tabulky TABCD (`25`), `alertCAffectedDirection` u odpočívky
   vždy `aligned`, vztah kladného směru lokační tabulky ke staničení.

@@ -7,7 +7,7 @@ author:                       # autoři dokumentace (může se lišit od správc
     company: TamTam Research s.r.o.
   - name: Radim Krchňáček
     company: CEDA Maps a.s.
-perex: 'Tento dokument popisuje datový formát, používaný pro poskytování statického popisu dálničních odpočívek a parkovišť pro nákladní vozidla. Na tabulku odpočívek se odkazují zprávy formátu x-format:cz-ndic_d2-itp-status-v2.0 s aktuálním stavem a obsazeností. Formát vychází z publikace prk:ParkingTablePublication modelu DATEX II 3.4.'
+perex: 'Tento dokument popisuje datový formát, používaný pro poskytování statického popisu dálničních odpočívek a parkovišť pro nákladní vozidla. Na tabulku odpočívek se odkazují zprávy formátu x-format:cz-ndic_d2-itp-status-v2.1 s aktuálním stavem a obsazeností. Formát vychází z publikace prk:ParkingTablePublication modelu DATEX II 3.4.'
 keywords: DATEX II, NDIC, ParkingTablePublication, odpočívky, parkování nákladních vozidel
 tables:
   scope: all                  # all = tabulky všech tříd profilu, samples = jen tříd ze vzorků
